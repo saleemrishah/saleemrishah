@@ -41,7 +41,7 @@
 
       setDataEn('.hero .tc span[data-en]', h.eyebrow_de, h.eyebrow_en);
       setBi('.hero h1', h.headline_de, h.headline_en);
-      setBi('.hero .lead', h.lead_de, h.lead_en);
+      setDataEn('.hero .lead span', h.lead_de, h.lead_en);
       setDataEn('.hero .status span[data-en]', h.status_de, h.status_en);
 
       /* If current language is English, re-apply after update */

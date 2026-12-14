@@ -1,9 +1,9 @@
 {
-  "order": 30,
-  "title_de": "Julia Kallas Bot",
-  "title_en": "Julia Kallas Bot",
-  "summary_de": "Der Interaktions-Layer für die KI-Persona Julia Kallas: beantwortet automatisch Kommentare und Nachrichten auf Instagram, exakt in Julias Stimme und Persönlichkeit, mit fester Obergrenze pro Lauf, damit die Illusion konsistent bleibt.",
-  "summary_en": "The interaction layer for the AI persona Julia Kallas: automatically replies to comments and messages on Instagram, exactly in Julia's voice and personality, with a fixed cap per run to keep the illusion consistent.",
+  "order": 10,
+  "title_de": "Instagram-Antworten",
+  "title_en": "Instagram replies",
+  "summary_de": "Mein n8n-Workflow beantwortet Kommentare und Nachrichten für Julia Kallas.",
+  "summary_en": "My n8n workflow handles comments and messages for Julia Kallas.",
   "cover": "assets/uploads/gallery/automation/cover-julia-kallas-bot.jpg",
   "chips": [
     "n8n",
@@ -11,8 +11,8 @@
     "Google Sheets",
     "Instagram API"
   ],
-  "body_de": "Direkt verbunden mit dem Julia-Kallas-Projekt im AI-Bereich: dieselbe Persona, jetzt mit einem System, das sie rund um die Uhr am Leben hält.",
-  "body_en": "Directly tied to the Julia Kallas project in the AI section: the same persona, now with a system that keeps her alive around the clock.",
+  "body_de": "Die Antworten sollen zur Stimme der Figur passen. Die redaktionelle Freigabe der Reels bleibt bei mir.",
+  "body_en": "Replies need to sound like the presenter. I retain editorial approval of the Reels.",
   "gallery": [
     {
       "image": "assets/uploads/gallery/automation/IG.jpg",

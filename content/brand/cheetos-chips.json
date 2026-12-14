@@ -1,17 +1,35 @@
 {
   "order": 5,
-  "title_de": "Markenidentität und Verpackungsdesign für eine Chips-Linie",
-  "title_en": "Brand Identity and Packaging Design for a Chips Line",
-  "summary_de": "Master-Logo, eigenständige Sub-Logos für drei Geschmacksrichtungen und vollständiges Verpackungsdesign für eine Chips-Marke, inszeniert in fotorealistischen Social-Media-Postings.",
-  "summary_en": "A master logo, standalone sub-logos for three flavors, and full packaging design for a chips brand, staged in photorealistic social media posts.",
+  "title_de": "Eine Marke, drei Sorten",
+  "title_en": "One snack brand, three flavours",
+  "summary_de": "Für eine Chipsserie habe ich ein Hauptlogo, Sortenzeichen und drei Verpackungen gestaltet.",
+  "summary_en": "I designed a master logo, supporting marks and three packs for a snack range.",
   "cover": "assets/uploads/gallery/cheetos-chips/Pizza.png",
-  "chips": ["Illustrator", "Photoshop", "Brand Identity", "Packaging", "Social Media"],
-  "body_de": "Für diese Chips-Marke war der Auftrag mehrstufig: ein Master-Logo für die Dachmarke, eigenständige Sub-Logos für drei Geschmacksrichtungen, und das komplette Verpackungsdesign jeder Tüte.",
-  "body_en": "This chips brand needed a layered system: a master logo for the umbrella brand, standalone sub-logos for three flavors, and the full packaging design for every bag.",
+  "chips": [
+    "Illustrator",
+    "Photoshop",
+    "Brand Identity",
+    "Packaging",
+    "Social Media"
+  ],
+  "body_de": "Die Sorten müssen im Regal unterscheidbar bleiben. Das Hauptlogo verbindet die Serie, während eigene Schriftzüge und Farben Pizza, Zwiebel und die scharfe Variante kennzeichnen.",
+  "body_en": "Shoppers need to tell the flavours apart. I kept the master mark in place and changed the lettering and colours for pizza, onion and the spicy variety.",
   "gallery": [
-    {"image": "assets/uploads/gallery/cheetos-chips/Cheetos_package_Preview.jpg", "aspect_ratio": "4:3", "size": "full"},
-    {"image": "assets/uploads/gallery/cheetos-chips/TeuflischScharf.png", "aspect_ratio": "1:1", "size": "1"},
-    {"image": "assets/uploads/gallery/cheetos-chips/Zwiebel.png", "aspect_ratio": "1:1", "size": "1"}
+    {
+      "image": "assets/uploads/gallery/cheetos-chips/Cheetos_package_Preview.jpg",
+      "aspect_ratio": "4:3",
+      "size": "full"
+    },
+    {
+      "image": "assets/uploads/gallery/cheetos-chips/TeuflischScharf.png",
+      "aspect_ratio": "1:1",
+      "size": "1"
+    },
+    {
+      "image": "assets/uploads/gallery/cheetos-chips/Zwiebel.png",
+      "aspect_ratio": "1:1",
+      "size": "1"
+    }
   ],
   "link_url": "",
   "link_label": "",
@@ -30,7 +48,9 @@
       "title_en": "Three flavor worlds",
       "text_de": "Pizza bekam ein freches Mashup-Maskottchen in Rot und Gold, verspielt und einladend. Teuflisch Scharf nutzt einen Teufel-Charakter in Blau-Schwarz mit Feuerrot, klar als Schärfe-Warnung lesbar. Zwiebel bricht bewusst mit dem Comic-Stil: ein Samurai-Zwiebel-Charakter in Gelb-Grün, ernster im Ton.",
       "text_en": "Pizza got a playful mashup mascot in red and gold, fun and inviting. Teuflisch Scharf (Devilishly Hot) uses a devil character in blue-black with fiery red, reading clearly as a heat warning. Zwiebel (Onion) deliberately breaks from the comic style: a samurai onion character in yellow-green, more serious in tone.",
-      "chips": ["Illustrator"]
+      "chips": [
+        "Illustrator"
+      ]
     },
     {
       "id": "Track 03 · Verpackung",
@@ -38,7 +58,10 @@
       "title_en": "Bag packaging",
       "text_de": "Vollständiges Verpackungsdesign jeder Tüte inklusive Markenführung, Geschmacksangabe und Produktillustration, abgestimmt auf die jeweilige Geschmackswelt.",
       "text_en": "Full packaging design for each bag including brand lockup, flavor callout and product illustration, matched to its flavor world.",
-      "chips": ["Illustrator", "Photoshop"]
+      "chips": [
+        "Illustrator",
+        "Photoshop"
+      ]
     },
     {
       "id": "Track 04 · Inszenierung",
@@ -46,7 +69,9 @@
       "title_en": "Social media composites",
       "text_de": "Freistellen der fertigen Tüten und Compositing in realistische, zur Geschmacksrichtung passende Umgebungen (Pizzeria-Holzofen, Flammen und Chili, Zwiebelschneidebrett), fertig zum direkten Posten.",
       "text_en": "Cutting out the finished bags and compositing them into realistic, flavor-matched environments (a wood-fired pizzeria, flames and chili, an onion cutting board), ready to post directly.",
-      "chips": ["Photoshop"]
+      "chips": [
+        "Photoshop"
+      ]
     }
   ]
 }

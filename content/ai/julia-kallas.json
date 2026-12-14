@@ -1,6 +1,6 @@
 {
-  "summary_en": "A fully AI-generated persona, grown from zero to 12,000 real, active followers in three months. Not a stock filter, but a custom LoRA, a local ComfyUI workflow and an n8n automation that replies like a human.",
-  "body_en": "Julia Kallas is a 100 percent AI-generated persona in a podcast format on Instagram (@juliakallas.de), built to answer one question: can you grow a believable influencer from zero to micro-influencer in three months without the identity ever breaking.",
+  "summary_en": "I created an independent virtual presenter who needs to stay recognisable from shot to shot.",
+  "body_en": "Julia needs to look like the same person in different light. I trained a custom LoRA and generate images and video locally in ComfyUI. I select the shots, edit the Reel and approve the final cut myself. n8n automates community replies.",
   "chips": [
     "ComfyUI (local)",
     "Custom LoRA",
@@ -19,18 +19,18 @@
   "tracks": [
     {
       "id": "Track 01 · Brief",
-      "title_de": "Zielgruppe & kommerzielles Ziel",
-      "title_en": "Audience & commercial goal",
-      "text_de": "Zielgruppe ist die internationale „Cat Community“ in den USA, Kanada und Europa, Sprache bewusst Englisch für maximale Reichweite. Ziel klar gestaffelt: zuerst Katzenprodukte, dann Mode, getragen von Julia selbst.",
-      "text_en": "The audience is the international “cat community” across the USA, Canada and Europe, English chosen deliberately for maximum reach within it. The commercial goal is clearly tiered: first cat products, then fashion, worn by Julia herself.",
+      "title_de": "Zielgruppe und Konzept",
+      "title_en": "Audience and concept",
+      "text_de": "Julia moderiert englischsprachige Instagram-Reels für Katzenfans in Nordamerika und Europa. Als mögliche spätere Anwendungen habe ich zunächst Katzenprodukte und danach Mode vorgesehen.",
+      "text_en": "I chose English for Julia’s Instagram Reels to reach cat owners in North America and Europe. I developed the character with two potential uses in mind, starting with pet products and later modelling clothing.",
       "chips": []
     },
     {
       "id": "Track 02 · Methode",
-      "title_de": "Konsistenz statt Zufallstreffer",
-      "title_en": "Consistency, not a lucky roll",
-      "text_de": "Julia ist kein „Nano Banana“-Output. Ein eigens trainierter LoRA für ihre Gesichtszüge, kombiniert mit einem referenzbild-gesteuerten ComfyUI-Workflow, hält die Identität über Licht, Winkel und Outfits hinweg stabil. Größtenteils lokal umgesetzt für Kosten, Datenschutz und kreative Kontrolle.",
-      "text_en": "Julia is not a “Nano Banana” output. A custom-trained LoRA for her facial features, combined with a reference-image-driven ComfyUI workflow, keeps her identity stable across lighting, angles and outfits. Mostly run locally for cost, privacy and creative control.",
+      "title_de": "Wiedererkennbarkeit",
+      "title_en": "Keeping Julia recognisable",
+      "text_de": "Bei einem Wechsel von Licht, Perspektive oder Kleidung soll Julia erkennbar bleiben. Für die Kontrolle über Bildgestaltung, Daten und Kosten habe ich den Großteil der Bildproduktion lokal eingerichtet.",
+      "text_en": "The challenge was to keep Julia recognisable when the lighting, camera angle or wardrobe changed. Running most of the image workflow locally gave me control over the look, the reference material and production costs.",
       "chips": [
         "ComfyUI",
         "Custom LoRA"
@@ -38,10 +38,10 @@
     },
     {
       "id": "Track 03 · Bewegtbild",
-      "title_de": "Hybride Pipeline für Stimme & Bewegung",
-      "title_en": "Hybrid pipeline for voice & motion",
-      "text_de": "Animation aus lokalen ComfyUI-Modellen und Online-Modellen wie Kling und Runway, je nach Bedarf. Stimme über ein eigenes Voice-Model mit ElevenLabs, Lip-Sync via HeyGen. Ergebnis: eine Figur, die konsistent „performt“.",
-      "text_en": "Animation drawn from local ComfyUI models and online models like Kling and Runway, depending on the shot. Voice built on a dedicated model with ElevenLabs, lip-sync through HeyGen. The result performs consistently, not just looks right.",
+      "title_de": "Bewegung und Sprache planen",
+      "title_en": "Planning movement around speech",
+      "text_de": "Für jede Einstellung entscheide ich, welche Bewegungen das Bild braucht und wann die Lippen zur Stimme passen müssen. Davon hängt ab, welche Schritte ich lokal und welche ich mit externen Modellen umsetze.",
+      "text_en": "For each shot I separate the motion the scene needs from the mouth movements that have to match the voice. That distinction guides my choice of local and hosted tools.",
       "chips": [
         "Kling",
         "Runway",
@@ -51,10 +51,10 @@
     },
     {
       "id": "Track 04 · Wachstum",
-      "title_de": "Automatisierung & Community",
-      "title_en": "Automation & community",
-      "text_de": "n8n-Automatisierung mit eigenen Skripten und Claude: ein trainierter Agent antwortet in Echtzeit als Julia. Stärkster Effekt: plus 110.000 Follower in 24 Stunden, Gesamtreichweite 1,5 Millionen.",
-      "text_en": "An n8n automation with custom scripts and Claude runs a trained agent that replies in real time as Julia. Strongest single effect: plus 110,000 followers in 24 hours, total reach 1.5 million.",
+      "title_de": "Redaktion und Community",
+      "title_en": "Editorial control and community replies",
+      "text_de": "Ich wähle das Material aus und gebe das fertige Reel selbst frei. Für Kommentare und Nachrichten habe ich einen separaten Workflow entwickelt, der in Julias Ton antwortet.",
+      "text_en": "I select the material and approve the finished Reel myself. I built a separate workflow to answer comments and messages in Julia’s voice.",
       "chips": [
         "n8n",
         "Claude"
@@ -62,10 +62,10 @@
     },
     {
       "id": "Track 05 · Identity",
-      "title_de": "Identität & LoRA-Training",
-      "title_en": "Identity & LoRA training",
-      "text_de": "Identität und LoRA-Training. Aufbau eines eigenen LoRA für Julias Gesichtszüge als Fundament für stabile Konsistenz.",
-      "text_en": "Identity and LoRA training. Building a custom LoRA for Julia's facial features as the foundation for stable consistency.",
+      "title_de": "Eigene LoRA trainieren",
+      "title_en": "Training a custom LoRA",
+      "text_de": "Ich habe Referenzbilder von Julia für das Training einer eigenen LoRA zusammengestellt. Damit kann ich ihre Gesichtszüge in neuen Szenen gezielt wiedergeben.",
+      "text_en": "I assembled a reference dataset and trained a custom LoRA to reproduce Julia’s facial features in new scenes.",
       "chips": [
         "Custom LoRA",
         "Reference Dataset"
@@ -73,10 +73,10 @@
     },
     {
       "id": "Track 06 · Workflow",
-      "title_de": "Referenzgesteuerter ComfyUI-Workflow",
-      "title_en": "Reference-driven ComfyUI workflow",
-      "text_de": "Referenzgesteuerter ComfyUI-Workflow. Ein lokaler Workflow mit Referenzbild hält die Identität über Licht, Winkel und Outfits hinweg konstant.",
-      "text_en": "Reference-driven ComfyUI workflow. A local workflow with a reference image keeps the identity constant across lighting, angles and outfits.",
+      "title_de": "Referenzbilder in ComfyUI",
+      "title_en": "Working from references in ComfyUI",
+      "text_de": "In meinem lokalen ComfyUI-Workflow kombiniere ich die LoRA mit einem Referenzbild. Anhand der verschiedenen Ansichten prüfe ich, ob Julia auch im Profil und bei anderem Licht erkennbar bleibt.",
+      "text_en": "I combine the LoRA with a reference image in my local ComfyUI workflow. The reference sheet lets me check Julia’s profile and facial proportions as the lighting changes.",
       "chips": [
         "ComfyUI",
         "Local Pipeline"
@@ -84,10 +84,10 @@
     },
     {
       "id": "Track 07 · Motion",
-      "title_de": "Hybride Video-Generierung",
-      "title_en": "Hybrid video generation",
-      "text_de": "Hybride Video-Generierung. Bewegtbild aus lokalen Modellen in ComfyUI kombiniert mit Online-Modellen wie Kling und Runway.",
-      "text_en": "Hybrid video generation. Motion produced from local models in ComfyUI combined with online models such as Kling and Runway.",
+      "title_de": "Bewegung erzeugen",
+      "title_en": "Generating motion",
+      "text_de": "Ich animiere ausgewählte Motive mit lokalen Modellen in ComfyUI oder mit Kling und Runway. Für den Schnitt wähle ich die Varianten aus, bei denen Bewegung und Gesicht über die Einstellung hinweg zusammenpassen.",
+      "text_en": "I animate selected images using local models in ComfyUI or hosted tools such as Kling and Runway. For the edit I choose takes where the movement feels natural and Julia’s features hold throughout the shot.",
       "chips": [
         "Kling",
         "Runway",
@@ -96,10 +96,10 @@
     },
     {
       "id": "Track 08 · Voice",
-      "title_de": "Stimme & Lippensynchronisation",
-      "title_en": "Voice & lip-sync",
-      "text_de": "Stimme und Lippensynchronisation. Eigenes Voice-Model mit ElevenLabs für konstanten Tonfall, Lip-Sync über HeyGen.",
-      "text_en": "Voice and lip-sync. A dedicated voice model with ElevenLabs for consistent tone, lip-sync through HeyGen.",
+      "title_de": "Stimme und Lippensynchronität",
+      "title_en": "Voice and lip sync",
+      "text_de": "Für einen einheitlichen Klang nutze ich ein eigenes Stimmmodell in ElevenLabs. Die fertige Sprachaufnahme dient in HeyGen als Grundlage für die Lippenbewegungen.",
+      "text_en": "I use a dedicated ElevenLabs voice model to keep the tone consistent across episodes. The finished recording drives the lip sync in HeyGen.",
       "chips": [
         "ElevenLabs",
         "HeyGen"
@@ -107,10 +107,10 @@
     },
     {
       "id": "Track 09 · Post",
-      "title_de": "Schnitt & Motion Design",
-      "title_en": "Edit & motion design",
-      "text_de": "Schnitt und Motion Design. Postproduktion in Premiere Pro, Lower Thirds und Animation in After Effects.",
-      "text_en": "Edit and motion design. Post-production in Premiere Pro, lower thirds and animation in After Effects.",
+      "title_de": "Schnitt und Motion Design",
+      "title_en": "Editing and motion design",
+      "text_de": "In Premiere Pro schneide ich die Aufnahmen auf den Sprachrhythmus. Bauchbinden und animierte Texte gestalte ich in After Effects und stimme ihre Dauer auf die jeweilige Aussage ab.",
+      "text_en": "I cut the shots to the cadence of the voice in Premiere Pro. In After Effects I design lower thirds and animated text, timing each graphic to the line it supports.",
       "chips": [
         "Premiere Pro",
         "After Effects"
@@ -118,20 +118,20 @@
     },
     {
       "id": "Track 10 · Brand",
-      "title_de": "Visuelle Markenidentität",
-      "title_en": "Visual brand identity",
-      "text_de": "Visuelle Markenidentität. Logo in Illustrator, eine eigene Farbwelt mit charakteristischem Farbverlauf für Julias Vibe.",
-      "text_en": "Visual brand identity. Logo in Illustrator, a dedicated color world with a signature gradient for Julia's vibe.",
+      "title_de": "Visuelle Identität",
+      "title_en": "Visual identity",
+      "text_de": "Das Logo habe ich in Illustrator entwickelt. Eine eigene Farbpalette mit einem wiederkehrenden Verlauf verbindet die Grafiken über mehrere Beiträge hinweg.",
+      "text_en": "I designed the logo in Illustrator and built the graphics around a shared palette and signature gradient so that separate posts feel like part of the same series.",
       "chips": [
         "Illustrator"
       ]
     },
     {
       "id": "Track 11 · Publish",
-      "title_de": "Automatisierung & Community",
-      "title_en": "Automation & community",
-      "text_de": "Automatisierung und Community. n8n-Automatisierung mit eigenen Skripten und Claude, ein Agent in Julias Persönlichkeit antwortet in Echtzeit. Stärkster Effekt: plus 110.000 in 24 Stunden, Gesamtreichweite 1,5 Millionen.",
-      "text_en": "Automation and community. An n8n automation with custom scripts and Claude, an agent in Julia's personality replying in real time. Strongest effect: plus 110,000 in 24 hours, total reach 1.5 million.",
+      "title_de": "Antworten und Auswertung",
+      "title_en": "Community workflow and review",
+      "text_de": "In n8n verbinde ich eigene Skripte mit Claude und prüfe über Google Sheets, welche Kommentare bereits beantwortet wurden. Die Instagram-Statistik dokumentiert die Aktivität im abgebildeten Zeitraum.",
+      "text_en": "I connect custom scripts to Claude in n8n and use Google Sheets to check which comments already have a reply. The Instagram screenshot records account activity for the period shown.",
       "chips": [
         "n8n",
         "Claude",
@@ -139,11 +139,11 @@
       ]
     }
   ],
-  "title_de": "Julia Kallas: KI-Persona von Null zur Mikro-Influencerin",
+  "title_de": "Julia Kallas",
   "link_url": "https://www.instagram.com/juliakallas.de/",
-  "order": 10,
+  "order": 4,
   "link_label": "@juliakallas.de · Instagram ↗",
-  "title_en": "Julia Kallas: Building a Micro-Influencer From Zero",
+  "title_en": "Julia Kallas",
   "gallery": [
     {
       "image": "assets/uploads/julia-kallas-1.jpg",
@@ -167,9 +167,9 @@
     }
   ],
   "cover": "assets/uploads/notegpt_image_20260607041247.png",
-  "summary_de": "Eine vollständig KI-generierte Persona, in drei Monaten von Null auf 12.000 echte, aktive Follower aufgebaut. Kein Stockfilter, sondern ein eigener LoRA, ein lokaler ComfyUI-Workflow und eine n8n-Automatisierung, die wie ein Mensch antwortet.",
+  "summary_de": "Für mein eigenes Projekt habe ich eine virtuelle Moderatorin entwickelt, die über mehrere Einstellungen hinweg erkennbar bleibt.",
   "video": "https://www.instagram.com/reel/DZUyMkNji2w/embed/",
   "aspect_ratio": "9:16",
   "media_width": "medium",
-  "body_de": "Julia Kallas ist eine zu 100 Prozent KI-generierte Persona im Podcast-Format auf Instagram (@juliakallas.de), entstanden um eine Frage zu beantworten: Kann man eine glaubwürdige Influencerin von Null in drei Monaten zur Mikro-Influencerin entwickeln, ohne dass die Identität bricht."
+  "body_de": "Auch bei wechselndem Licht muss Julia dieselbe Person bleiben. Ich habe eine eigene LoRA trainiert und erzeuge Bilder und Videos lokal in ComfyUI. Für das fertige Reel wähle ich die Einstellungen aus, schneide sie und gebe den Beitrag selbst frei. n8n automatisiert Antworten an die Community."
 }

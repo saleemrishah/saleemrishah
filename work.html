@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arbeiten — Saleem Rishah</title>
-<meta name="description" content="Ausgewählte Projekte: Julia Kallas (KI-Persona), AI & Generative Design, Motion & Videoproduktion, Social Media & Brand Identity.">
+<title>Projekte · Saleem Rishah</title>
+<meta name="description" content="Fußballanalyse, MORGENKANTE, Julia Kallas und Verpackungsdesign." data-description-en="Football analysis, MORGENKANTE, Julia Kallas and packaging design.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.saleemrishah.com/work.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Projekte · Saleem Rishah">
+<meta property="og:description" content="Fußballanalyse, MORGENKANTE, Julia Kallas und Verpackungsdesign.">
+<meta property="og:image" content="https://www.saleemrishah.com/assets/uploads/gallery/cheetos-chips/Pizza.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Projekte · Saleem Rishah">
+<meta name="twitter:description" content="Fußballanalyse, MORGENKANTE, Julia Kallas und Verpackungsdesign.">
+<meta name="twitter:image" content="https://www.saleemrishah.com/assets/uploads/gallery/cheetos-chips/Pizza.png">
 <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +22,7 @@
 <link rel="stylesheet" href="assets/style.css">
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
-<body data-title-de="Arbeiten — Saleem Rishah" data-title-en="Work — Saleem Rishah" class="de">
+<body data-title-de="Projekte · Saleem Rishah" data-title-en="Work · Saleem Rishah" class="de">
 
 <div class="playhead" aria-hidden="true"></div>
 
@@ -34,28 +44,21 @@
 </header>
 
 <main>
-
-  <!-- INTRO -->
-  <section class="work-intro">
-    <div class="wrap">
-      <h2>
-        <span class="only-de">Ausgewählte Arbeiten.</span>
-        <span class="only-en">Selected Work.</span>
-      </h2>
-      <p class="lead">
-        <span class="only-de">Vom Konzept über die Produktion bis zur Veröffentlichung. Klick auf ein Projekt, um Details, Bilder und Videos zu sehen.</span>
-        <span class="only-en">From concept through production to publishing. Click a project to see details, images and videos.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- الأقسام والكروت تُبنى تلقائياً من work-data.js -->
-  <div id="work-sections"></div>
-
+<section class="work-intro wrap">
+  <h1 data-en="Selected work">Ausgewählte Projekte</h1>
+  <nav class="filters" aria-label="Projektfilter / Project filters">
+    <a href="work.html" data-track="all" data-en="All">Alle</a>
+    <a href="?track=video" data-track="video" data-en="Video &amp; AI">Video &amp; KI</a>
+    <a href="?track=automation" data-track="automation" data-en="Automation">Automatisierung</a>
+    <a href="?track=design" data-track="design" data-en="Graphic &amp; Media Design">Grafik- und Mediendesign</a>
+  </nav>
+  <span class="downloads"></span>
+</section>
+<div id="work-sections"></div>
 </main>
 
 <!-- نافذة تفاصيل العمل (modal) -->
-<div class="work-modal" id="work-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="wm-title">
+<div class="work-modal" id="work-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="wm-title-inner">
   <div class="wm-backdrop" data-close></div>
   <div class="wm-panel" role="document">
     <button class="wm-close" type="button" data-close aria-label="Schließen / Close">✕</button>
@@ -65,7 +68,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <p>© 2026 Saleem Rishah · Media Design Specialist &amp; AI Creative</p>
+    <p>© 2026 Saleem Rishah · Video Editor &amp; Media Design Specialist</p>
     <nav aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html" data-en="Privacy Policy">Datenschutz</a>
@@ -73,9 +76,10 @@
   </div>
 </footer>
 
-<script src="assets/work-data.js"></script>
+
 <script src="assets/work.js"></script>
 <script src="assets/branding.js"></script>
+<script src="assets/cvs.js"></script>
 <script src="assets/main.js"></script>
 <script>
   if (window.netlifyIdentity) {

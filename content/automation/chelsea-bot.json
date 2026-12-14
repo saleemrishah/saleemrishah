@@ -1,9 +1,9 @@
 {
-  "order": 20,
-  "title_de": "Chelsea Bot",
-  "title_en": "Chelsea Bot",
-  "summary_de": "Ein Interaktions-Bot, kein Publishing-Bot: beantwortet automatisch Kommentare auf der Facebook-Seite zu Chelsea- und Fußballinhalten, in meiner eigenen Stimme als Fan und Analyst, mit fester Obergrenze pro Lauf gegen Spam-Verhalten.",
-  "summary_en": "An interaction bot, not a publishing bot: automatically replies to comments on the Facebook page for Chelsea and football content, in my own voice as a fan and analyst, with a hard cap per run against spam-like behavior.",
+  "order": 11,
+  "title_de": "Facebook-Kommentare",
+  "title_en": "Facebook comments",
+  "summary_de": "Für meinen Fußballkanal habe ich Antworten auf Kommentare automatisiert.",
+  "summary_en": "I automated comment replies for my football page.",
   "cover": "assets/uploads/gallery/automation/cover-chelsea-bot.jpg",
   "chips": [
     "n8n",
@@ -11,8 +11,8 @@
     "Google Sheets",
     "Facebook API"
   ],
-  "body_de": "Wie der News Bot ein Hobbyprojekt aus Zeitgründen entstanden, nicht als kommerzielle Dienstleistung.",
-  "body_en": "Like the News Bot, born out of a hobby and a time constraint, not a commercial service.",
+  "body_de": "Der Workflow reagiert auf bestehende Diskussionen und erstellt keine eigenen Beiträge.",
+  "body_en": "I limited the workflow to existing discussions so that replies stay separate from new posts.",
   "gallery": [
     {
       "image": "assets/uploads/gallery/automation/fb.jpg",

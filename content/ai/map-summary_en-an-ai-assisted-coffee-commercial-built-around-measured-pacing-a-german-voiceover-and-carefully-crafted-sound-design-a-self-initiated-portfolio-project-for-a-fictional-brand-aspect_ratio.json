@@ -1,5 +1,5 @@
 {
-  "summary_en": "An AI-assisted coffee commercial built around measured pacing, a German voiceover and carefully crafted sound design. A self-initiated portfolio project for a fictional brand.",
+  "summary_en": "A self-initiated commercial for a fictional coffee brand. I built the edit and sound around a morning routine.",
   "aspect_ratio": "9:16",
   "body_en": "The idea\nYour phone is already demanding attention before your first coffee is ready. MORGENKANTE turns that familiar moment into a simple everyday story: take a moment for yourself before taking on the day.\n\nThe creative approach\nThe spot was designed to appeal to a broad audience without rapid cuts or distracting effects. Clear visual storytelling, subtle text animation and the sounds of brewing coffee set the pace. Sound design connects the scenes and brings the morning routine to life.\n\nMy role\nConcept development, visual development of the fictional brand, AI-assisted image and video production, and creation of the German AI voiceover. I handled editing and sound design in Premiere Pro, using a text-animation MOGRT I had previously created in After Effects.",
   "chips": [
@@ -46,10 +46,10 @@
       ]
     }
   ],
-  "title_de": "MORGENKANTE – Erst Kaffee. Dann der Rest.",
+  "title_de": "MORGENKANTE",
   "media_width": "medium",
-  "order": 10,
-  "title_en": "MORGENKANTE – Coffee First. Everything Else Later.",
+  "order": 1,
+  "title_en": "MORGENKANTE",
   "gallery": [
     {
       "aspect_ratio": "auto",
@@ -58,7 +58,7 @@
     }
   ],
   "cover": "assets/uploads/exec-9adcf104-4009-45e0-a4b2-3711324f13a8.png",
-  "summary_de": "Ein KI-gestützter Kaffeespot mit ruhigem Erzählrhythmus, deutscher Sprecherstimme und gezieltem Sounddesign. Ein selbst initiiertes Portfolio-Projekt für eine fiktive Marke.",
+  "summary_de": "Ein eigener Werbespot für eine fiktive Kaffeemarke. Schnitt und Sounddesign folgen dem Rhythmus eines Morgens.",
   "video": "https://player.vimeo.com/video/1241870606",
   "body_de": "Die Idee\nDas Smartphone fordert schon Aufmerksamkeit, bevor der erste Kaffee fertig ist. MORGENKANTE macht daraus eine kleine Alltagsgeschichte: erst einen Moment für sich finden, dann in den Tag starten.\n\nDie Gestaltung\nDer Spot sollte ein breites Publikum ansprechen und ohne hektische Schnitte oder dominante Effekte funktionieren. Nachvollziehbare Bildfolgen, dezente Textanimationen und die Geräusche der Kaffeezubereitung bestimmen den Rhythmus. Das Sounddesign verbindet die Szenen und macht den morgendlichen Ablauf erlebbar.\n\nMein Beitrag\nKonzept, visuelle Entwicklung der fiktiven Marke, KI-gestützte Bild- und Videoproduktion sowie Gestaltung der deutschen KI-Sprecherstimme. Schnitt und Sounddesign entstanden in Premiere Pro. Für die Textanimationen nutzte ich eine selbst erstellte After-Effects-MOGRT innerhalb von Premiere Pro."
 }

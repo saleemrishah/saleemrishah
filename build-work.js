@@ -1,11 +1,3 @@
-#!/usr/bin/env node
-/* ============================================================
-   build-work.js — collects content folder files into one file
-   data/work.json read by the site. Netlify runs it automatically on every
-   deploy (build command), so no manual run needed.
-   ------------------------------------------------------------
-   Manual run (optional, local testing): node build-work.js
-   ============================================================ */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -15,48 +7,16 @@ const CONTENT = path.join(ROOT, 'content');
 const OUT_DIR = path.join(ROOT, 'data');
 const OUT = path.join(OUT_DIR, 'work.json');
 
-/* Static section data (titles and intros).
-   Used to rebuild content/sections.json. */
-const SECTION_META = {
-  ai: {
-    eyebrow_de: "01 · KI & Generative", eyebrow_en: "01 · AI & Generative",
-    title_de: "KI & Generative Produktion", title_en: "AI & Generative Production",
-    intro_de: "Markenfiguren und visuelle Konzepte der nächsten Generation, gebaut mit KI-Pipelines und Prompt Engineering.",
-    intro_en: "Next-generation brand characters and visual concepts, built with AI pipelines and prompt engineering."
-  },
-  motion: {
-    eyebrow_de: "02 · Motion & Video", eyebrow_en: "02 · Motion & Video",
-    title_de: "Motion & Videoproduktion", title_en: "Motion & Video Production",
-    intro_de: "Strategisches Visual Storytelling, vom Schnitt über Motion Graphics bis zum Color Grading, gebaut für Aufmerksamkeit und Reichweite.",
-    intro_en: "Strategic visual storytelling, from edit through motion graphics to color grading, built for attention and reach."
-  },
-  brand: {
-    eyebrow_de: "03 · Brand & Social", eyebrow_en: "03 · Brand & Social",
-    title_de: "Social Media & Brand Identity", title_en: "Social Media & Brand Identity",
-    intro_de: "Markenidentitäten, Logos und maßgeschneiderte visuelle Systeme für Social-Media-Kanäle, von Start-ups bis Content Creators.",
-    intro_en: "Brand identities, logos and tailored visual systems for social media channels, from start-ups to content creators."
-  },
-  automation: {
-    eyebrow_de: "04 · KI-Automatisierung", eyebrow_en: "04 · AI Automation",
-    title_de: "KI-Automatisierung", title_en: "AI Automation",
-    intro_de: "Selbst gebaute Bots und Workflows, die Publishing und Community-Interaktion automatisieren, von der Nachrichten-Pipeline bis zur Persona-Antwort in Echtzeit.",
-    intro_en: "Self-built bots and workflows that automate publishing and community interaction, from the news pipeline to persona replies in real time."
-  },
-  football: {
-    eyebrow_de: "05 · Proof · Reichweite", eyebrow_en: "05 · Proof · Reach",
-    title_de: "Eigenprojekte · Football Content", title_en: "Personal Projects · Football Content",
-    intro_de: "Seit Jahren produziere ich arabischsprachigen Fußball-Content in dokumentarischer Qualität: Skript, Schnitt, Thumbnails, Animationen und Publishing, alles aus einer Hand. Mein laufender Praxisbeweis für Full-Stack-Produktion mit Millionenreichweite.",
-    intro_en: "For years I have produced Arabic-language football content in documentary quality: script, edit, thumbnails, animations and publishing, all from one pair of hands. My ongoing real-world proof of full-stack production with reach in the millions."
-  }
-};
-
-const ORDER = ['ai', 'motion', 'brand', 'automation', 'football'];
-
-/* slug.json files that exist on disk but should never render on the live site */
-const EXCLUDE = { ai: ['motion-showcase'] };
-function isExcluded(secId, slug) {
-  return Array.isArray(EXCLUDE[secId]) && EXCLUDE[secId].indexOf(slug) !== -1;
-}
+const tracks = [
+  { id: 'video', sources: ['football','motion','ai'],
+    title: {de:'Video & KI', en:'Video & AI'},
+    intro: {"de": "Ich trainiere eigene LoRAs und kombiniere Modellgewichte und Adapter in lokalen Bild- und Video-Workflows. Über APIs verbinde ich Open-Source-Tools und lokale GPU-Inferenz mit Cloud-Diensten. Wiederkehrende Produktionsschritte automatisiere ich mit n8n. Mit KI-gestützter Programmierung entwickle ich Prototypen für Desktop-Tools und SaaS-Anwendungen.", "en": "I train custom LoRAs and combine model checkpoints and adapters in local image and video workflows. I connect open-source tools and local GPU inference to cloud APIs, then automate repeatable production steps with n8n. I also prototype desktop tools and SaaS applications with AI-assisted coding."} },
+  { id: 'automation', sources: ['automation'],
+    title: {de:'Automatisierung', en:'Automation'},
+    intro: {de:'Ich verbinde APIs, eigene Skripte und n8n. Hier zeige ich, wie ich Quellen prüfe, doppelte Antworten vermeide und die Zahl der Aktionen pro Durchlauf begrenze.', en:'I connect APIs, custom scripts and n8n. These projects show how I check sources, prevent duplicate replies and limit actions per run.'} },
+  { id: 'design', sources: ['brand'],
+    title: {de:'Grafik- und Mediendesign', en:'Graphic & Media Design'} }
+];
 
 function readJSON(p) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); }
@@ -65,7 +25,7 @@ function readJSON(p) {
 
 /* Flat CMS fields -> shape work.js understands */
 function shape(raw, slug) {
-  const it = { id: slug };
+  const it = { id: slug, compare: raw.compare, aspect_ratio: raw.aspect_ratio, media_width: raw.media_width };
   it.title = { de: raw.title_de || '', en: raw.title_en || raw.title_de || '' };
   it.summary = { de: raw.summary_de || '', en: raw.summary_en || raw.summary_de || '' };
   it.cover = raw.cover || '';
@@ -93,57 +53,91 @@ function shape(raw, slug) {
   return it;
 }
 
-const sections = [];
-ORDER.forEach(secId => {
-  const dir = path.join(CONTENT, secId);
-  if (!fs.existsSync(dir)) return;
-  const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
+// Only stage public site files. Source documents and unrelated uploads stay local.
+const dist = path.join(ROOT, 'dist');
+const files = new Set([
+  'index.html','about.html','work.html','contact.html','danke.html','impressum.html','datenschutz.html',
+  'assets/main.js','assets/work.js','assets/style.css','assets/branding.js','assets/favicon.svg',
+  'assets/favicon.png','assets/portrait.jpg','assets/uploads/my-logo.png','content/site/branding.json',
+  'admin/index.html','admin/config.yml','admin/preview.js','admin/preview-overrides.css'
+]);
+const home = readJSON(path.join(CONTENT,'site/home.json'));
+files.add('assets/home.js');
+files.add('content/site/home.json');
+if (home.portrait) files.add(home.portrait);
+const branding = readJSON(path.join(CONTENT,'site/branding.json'));
+for (const src of [branding.logo_image, branding.favicon]) if (src) files.add(src);
+
+const manifest = {};
+const projects = [];
+for (const source of ['football','ai','automation','brand','motion']) {
   const items = [];
-  files.forEach(f => {
-    const slug = f.replace(/\.json$/, '');
-    if (isExcluded(secId, slug)) return;
-    const raw = readJSON(path.join(dir, f));
-    if (!raw) return;
-    items.push(shape(raw, slug));
-  });
-  items.sort((a, b) => a._order - b._order);
-  items.forEach(i => { delete i._order; });
-  if (!items.length) return;
-  const meta = SECTION_META[secId] || {};
-  sections.push({
-    id: secId,
-    eyebrow: { de: meta.eyebrow_de || '', en: meta.eyebrow_en || '' },
-    title: { de: meta.title_de || '', en: meta.title_en || '' },
-    intro: { de: meta.intro_de || '', en: meta.intro_en || '' },
-    items: items
-  });
+  for (const file of fs.readdirSync(path.join(CONTENT,source)).sort()) {
+    if (!file.endsWith('.json') || ['orion-flooring.json','motion-showcase.json'].includes(file)) continue;
+    const slug = path.basename(file,'.json');
+    const raw = readJSON(path.join(CONTENT,source,file));
+    const item = shape(raw, slug.startsWith('map-summary_en-an-ai-assisted-coffee') ? 'morgenkante' : slug);
+    items.push(slug);
+    projects.push({source,item});
+    for (const src of [item.cover,item.video,item.compare?.before,item.compare?.after,
+      ...(item.gallery || []).map(g => g.src)]) {
+      if (src && !/^https?:/.test(src)) {
+        if (!/^assets\/[\s\S]+\.(png|jpe?g|webp|gif|mp4|avif)$/i.test(src)) throw Error(src);
+        files.add(src);
+      }
+    }
+    if (item.id === 'zahlen-gmbh') files.add('assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-infoblatt.pdf');
+  }
+  manifest[source] = {id:source,items};
+}
+const sections = tracks.map(({sources,...track},i) => {
+  const items = projects.filter(({source,item}) => {
+    if (item.id === 'morgenkante') return track.id === 'video';
+    return sources.includes(source);
+  }).map(p => p.item).sort((a,b) => a._order - b._order);
+  items.forEach(item => delete item._order);
+  return {...track,eyebrow:'0'+(i+1),items};
 });
-
-if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
-fs.writeFileSync(OUT, JSON.stringify({ sections }, null, 2));
-
-/* Update content/sections.json too, so the site (which reads content/ directly)
-   finds an up-to-date item list even if the CMS added an item without updating the manifest. */
-var manifest = {};
-ORDER.forEach(function (secId) {
-  var dir = path.join(CONTENT, secId);
-  if (!fs.existsSync(dir)) return;
-  var meta = SECTION_META[secId] || {};
-  var slugs = fs.readdirSync(dir).filter(function (f) { return f.endsWith('.json'); })
-    .map(function (f) { return f.replace(/\.json$/, ''); })
-    .filter(function (slug) { return !isExcluded(secId, slug); })
-    .map(function (slug) { return { slug: slug, order: (readJSON(path.join(dir, slug + '.json')) || {}).order }; })
-    .sort(function (a, b) { return (a.order == null ? 999 : a.order) - (b.order == null ? 999 : b.order); })
-    .map(function (x) { return x.slug; });
-  manifest[secId] = {
-    id: secId,
-    eyebrow_de: meta.eyebrow_de || '', eyebrow_en: meta.eyebrow_en || '',
-    title_de: meta.title_de || '', title_en: meta.title_en || '',
-    intro_de: meta.intro_de || '', intro_en: meta.intro_en || '',
-    items: slugs
-  };
-});
-fs.writeFileSync(path.join(CONTENT, 'sections.json'), JSON.stringify(manifest, null, 2));
-
-var totalItems = sections.reduce(function (n, s) { return n + s.items.length; }, 0);
-console.log('build-work: wrote ' + OUT + ' + content/sections.json with ' + sections.length + ' sections, ' + totalItems + ' items');
+const cvs = {};
+for (const role of ['General','Video','AI','Design']) {
+  cvs[role] = {};
+  for (const lang of ['DE','EN']) {
+    const src = 'assets/cv/Saleem-Rishah-'+role+'-'+lang+'.pdf';
+    const file = path.join(ROOT,src);
+    if (!fs.existsSync(file)) continue;
+    const pdf = fs.readFileSync(file);
+    if (!pdf.toString('ascii',0,5).startsWith('%PDF-') || !pdf.includes('%%EOF')) throw Error('Invalid PDF '+src);
+    files.add(src);
+    cvs[role][lang] = src;
+  }
+}
+fs.mkdirSync(OUT_DIR,{recursive:true});
+fs.writeFileSync(OUT, JSON.stringify({sections},null,2));
+fs.writeFileSync(path.join(CONTENT,'sections.json'),JSON.stringify(manifest,null,2));
+files.add('data/work.json');
+for (const src of files) {
+  if ((src.startsWith('assets/') && !/\.(?:js|css|jpg|jpeg|webp|png|gif|svg|mp4|avif)$/i.test(src)
+      && !/^assets\/cv\/Saleem-Rishah-(General|Video|AI|Design)-(DE|EN)\.pdf$/.test(src)
+      && src !== 'assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-infoblatt.pdf')
+      || src.includes('..') || src.includes('\\') || path.isAbsolute(src) || !fs.existsSync(path.join(ROOT,src))) throw Error('Check public asset '+src);
+}
+// Fail closed if a previous local build contains a withdrawn file.
+function verifyOutput(dir) {
+  for (const entry of fs.readdirSync(dir,{withFileTypes:true})) {
+    const file = path.join(dir,entry.name);
+    const relative = path.relative(dist,file).split(path.sep).join('/');
+    if (entry.isDirectory()) verifyOutput(file);
+    else if (entry.isSymbolicLink() || (!files.has(relative) && relative !== 'assets/cvs.js')) {
+      throw Error('Unexpected public file. Review before rebuilding: '+relative);
+    }
+  }
+}
+fs.mkdirSync(dist,{recursive:true});
+verifyOutput(dist);
+for (const src of files) {
+  const dest = path.join(dist,src);
+  fs.mkdirSync(path.dirname(dest),{recursive:true});
+  fs.copyFileSync(path.join(ROOT,src),dest);
+}
+fs.writeFileSync(path.join(dist,'assets/cvs.js'),'window.CVS = '+JSON.stringify(cvs)+';');
+console.log('Public build: '+projects.length+' projects, '+files.size+' files plus CV manifest');

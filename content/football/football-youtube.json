@@ -1,9 +1,9 @@
 {
-  "order": 10,
-  "title_de": "YouTube-Analysen · Taktische Breakdowns",
-  "title_en": "YouTube Breakdowns · Tactical Analysis",
-  "summary_de": "Arabischsprachige Fußball-Analyse im Querformat: Recherche, Skript, Schnitt, Thumbnail und Veröffentlichung, alles aus einer Hand. Ein Hobbyprojekt, das ich in meiner Freizeit produziere, weil ich Content-Erstellung liebe, nicht als Geschäft.",
-  "summary_en": "Arabic-language football analysis in widescreen format: research, script, edit, thumbnail and publishing, all from one pair of hands. A hobby project I produce in my free time because I love content creation, not as a business.",
+  "order": 0,
+  "title_de": "Fußballanalyse auf Arabisch",
+  "title_en": "Football analysis in Arabic",
+  "summary_de": "Für meinen YouTube-Kanal schreibe und schneide ich ausführliche Analysen im Querformat.",
+  "summary_en": "I write and edit long-form analysis for my Arabic YouTube channel.",
   "cover": "assets/uploads/gallery/football-colorgrade/cover-youtube-analytics.jpg",
   "chips": [
     "YouTube",
@@ -11,8 +11,8 @@
     "After Effects",
     "Analytics"
   ],
-  "body_de": "Beispiel: eine Halbzeitbilanz zum Chelsea-Transferfenster, mit derselben dokumentarischen Sorgfalt produziert wie jede andere Episode.",
-  "body_en": "Example: a mid-season review of Chelsea's transfer window, produced with the same documentary-level care as every other episode.",
+  "body_de": "Wie lässt sich ein Transferfenster zur Saisonmitte beurteilen? Im Video ordne ich die Wechsel mit meinem Kommentar ein. Für taktische Analysen schneide ich Spielszenen passend zur Erklärung.",
+  "body_en": "What can we tell about a transfer window halfway through the season? In this episode I review Chelsea’s signings. For tactical breakdowns I cut match footage to the commentary.",
   "video": "https://www.youtube.com/embed/JZPRQQ6n7Y8",
   "aspect_ratio": "16:9",
   "gallery": [],
@@ -56,10 +56,10 @@
     },
     {
       "id": "Track 04 · Algorithmus & Veröffentlichung",
-      "title_de": "Wie der Empfehlungsalgorithmus funktioniert und wie ich danach plane",
-      "title_en": "How the recommendation algorithm works, and how I plan around it",
-      "text_de": "YouTubes Algorithmus priorisiert Click-Through-Rate (wie viele Zuschauer auf das Thumbnail klicken, wenn sie es sehen) und durchschnittliche Wiedergabedauer, beide Werte zusammen entscheiden, wie oft ein Video weiter vorgeschlagen wird. Veröffentlichungszeiten richten sich nach den Aktivitätsspitzen der Zielgruppe in der Golfregion und der Levante (typischerweise Abendstunden nach lokaler Zeit), nicht nach einer pauschalen Faustregel. Titel und Beschreibung folgen einem festen Muster: Schlüsselwort vorne, klare Erwartung, keine Clickbait-Übertreibung, weil ein Erwartungsbruch die Watch-Time im Nachhinein senkt und damit die Reichweite des nächsten Videos schwächt.",
-      "text_en": "YouTube's algorithm prioritizes click-through rate (how many viewers click the thumbnail when they see it) and average view duration, together those two numbers determine how often a video keeps getting surfaced. Publish times are set around the audience's actual activity peaks in the Gulf region and the Levant (typically evening hours local time), not a generic rule of thumb. Titles and descriptions follow a fixed pattern: keyword up front, a clear and accurate expectation, no clickbait exaggeration, because a broken expectation lowers watch-time after the fact and weakens how far the next video reaches.",
+      "title_de": "Veröffentlichung planen",
+      "title_en": "Planning the release",
+      "text_de": "In YouTube Studio vergleiche ich die Klickrate der Vorschaubilder mit der durchschnittlichen Wiedergabedauer. Die Klickrate hilft mir bei Titel und Thumbnail, die Wiedergabedauer beim nächsten Schnitt. Für die Veröffentlichung prüfe ich, wann mein Publikum online ist.",
+      "text_en": "I review the thumbnail click-through rate alongside average view duration in YouTube Studio. The first helps me assess the title and thumbnail, the second guides my next edit. I also check when my audience is online before scheduling the episode.",
       "chips": [
         "CTR",
         "Watch Time",

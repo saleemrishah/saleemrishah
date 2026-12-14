@@ -1,9 +1,9 @@
 {
-  "order": 5,
-  "title_de": "Farbkorrektur: Von Sony S-Log3 zum fertigen Look",
-  "title_en": "Color Grading: From Sony S-Log3 to the Finished Look",
-  "summary_de": "Ein Vorher/Nachher-Vergleich derselben Aufnahme: rohes S-Log3-Footage einer Sony-Kamera gegenüber dem fertig gegradeten Ergebnis in Premiere Pro. Bewege den Regler, um den Unterschied direkt zu sehen.",
-  "summary_en": "A before/after comparison of the same shot: raw S-Log3 footage from a Sony camera against the finished, graded result in Premiere Pro. Drag the slider to see the difference directly.",
+  "order": 3,
+  "title_de": "Sony S-Log3 im Vergleich",
+  "title_en": "Grading Sony S-Log3",
+  "summary_de": "Eigene Farbstudie mit einem direkten Vergleich desselben Einzelbilds.",
+  "summary_en": "A personal grading study with a sliding comparison of the same frame.",
   "cover": "assets/uploads/gallery/football-colorgrade/cover-color-grading.jpg",
   "chips": [
     "Sony S-Log3",
@@ -19,11 +19,11 @@
     "label_before_en": "Raw (S-Log3)",
     "label_after_de": "Gegradet",
     "label_after_en": "Graded",
-    "caption_de": "Dieselbe Aufnahme, derselbe Frame. Links das rohe S-Log3-Material direkt von der Kamera, rechts das fertige Grade.",
-    "caption_en": "Same shot, same frame. Left is raw S-Log3 straight off the camera, right is the finished grade."
+    "caption_de": "Links die Farbkorrektur, rechts das S-Log3-Original.",
+    "caption_en": "Finished grade on the left, original S-Log3 on the right."
   },
-  "body_de": "Hinweis: Dieses Projekt ist keine kommerzielle Dienstleistung, sondern ein persönliches Hobby. Ich drehe und schneide Fußballinhalte in meiner Freizeit, weil ich Content-Produktion liebe, nicht als Geschäft. Jede Entscheidung unten ist technisch begründet, keine ist willkürlich.",
-  "body_en": "Note: this project is not a commercial service, it's a personal hobby. I shoot and edit football content in my free time because I love content production, not as a business. Every decision below is technically grounded, none of it is arbitrary.",
+  "body_de": "Im flachen Ausgangsbild liegen Haut und Hintergrund tonal nah beieinander. Ich habe Kontrast und Farbe angepasst. Der Regler legt die fertige Fassung von links frei.",
+  "body_en": "The flat source leaves little tonal separation between skin and background. I adjusted contrast and colour. Drag the divider to reveal the final grade from the left.",
   "gallery": [],
   "link_url": "",
   "link_label": "",
@@ -32,8 +32,8 @@
       "id": "Track 01 · Aufnahme",
       "title_de": "Warum S-Log3 statt eines normalen Profils",
       "title_en": "Why S-Log3 instead of a standard profile",
-      "text_de": "S-Log3 ist ein logarithmisches Gammaprofil von Sony, das den vollen Dynamikumfang des Sensors (rund 14+ Blendenstufen) in die Aufnahme presst, statt ihn wie ein Standardprofil schon im Rec.709-Kontrast \"wegzuschneiden\". Der Trade-off: das Rohbild sieht flach und blass aus, fast grau. Genau das ist beabsichtigt, denn jede Information, die in der Aufnahme steckt, bleibt für die Farbkorrektur verfügbar. Wer stattdessen mit einem fertigen Bildprofil dreht, hat in den Schatten und Lichtern oft schon Information verloren, bevor die Bearbeitung überhaupt beginnt.",
-      "text_en": "S-Log3 is a logarithmic gamma profile from Sony that compresses the sensor's full dynamic range (roughly 14+ stops) into the recording, instead of crushing it into Rec.709 contrast in-camera like a standard picture profile would. The trade-off: the raw image looks flat and pale, almost gray. That's intentional — every bit of information the sensor captured stays available for grading. Shooting with a baked-in picture profile instead often means losing detail in the shadows and highlights before editing has even started.",
+      "text_de": "Ich habe diese Einstellung in Sony S-Log3 aufgenommen, um bei der Bearbeitung von Lichtern und Schatten Spielraum zu haben. Die logarithmische Kurve lässt das Ausgangsbild kontrastarm wirken. Hier wollte ich Gesicht, weißes Shirt und Blattwerk klar voneinander abheben und zugleich die Zeichnung in den hellen Bereichen erhalten.",
+      "text_en": "I recorded this shot in Sony S-Log3 to leave room for grading the highlights and shadows. The log curve gives the uncorrected picture its low contrast. In this frame, the challenge was to bring back separation between the face, the white shirt and the foliage without losing texture in the brighter areas.",
       "chips": [
         "Sony S-Log3",
         "Dynamic Range"

@@ -7,122 +7,10 @@
   var mount = document.getElementById('work-sections');
   if (!mount) return;
 
-  /* ============================================================
-     Read content directly from content/ files (written by the CMS).
-     Any CMS edit shows immediately, with no build step and no cache.
-     Order: content/sections.json (sections + item list) then each item file.
-     On failure (e.g. local open without a server) fall back to
-     data/work.json then window.WORK_DATA.
-     ============================================================ */
-  var SECTION_ORDER = ['ai', 'automation', 'brand', 'football'];
-
-  /* Converts a CMS item (flat fields) into the shape init expects */
-  function shapeItem(raw, slug) {
-    var it = { id: slug };
-    it.title = { de: raw.title_de || '', en: raw.title_en || raw.title_de || '' };
-    it.summary = { de: raw.summary_de || '', en: raw.summary_en || raw.summary_de || '' };
-    it.cover = raw.cover || '';
-    it.chips = Array.isArray(raw.chips) ? raw.chips : [];
-    if (raw.body_de || raw.body_en) it.body = { de: raw.body_de || '', en: raw.body_en || raw.body_de || '' };
-    if (raw.video) it.video = raw.video;
-    if (raw.compare && raw.compare.before && raw.compare.after) {
-      it.compare = {
-        before: raw.compare.before,
-        after: raw.compare.after,
-        label_before_de: raw.compare.label_before_de || 'Vorher',
-        label_before_en: raw.compare.label_before_en || 'Before',
-        label_after_de: raw.compare.label_after_de || 'Nachher',
-        label_after_en: raw.compare.label_after_en || 'After',
-        caption_de: raw.compare.caption_de || '',
-        caption_en: raw.compare.caption_en || ''
-      };
-    }
-    if (Array.isArray(raw.gallery) && raw.gallery.length) {
-      it.gallery = raw.gallery.map(function (g) {
-        if (typeof g === 'string') return { src: g, ar: 'auto', size: '1' };
-        var src = (g && g.image) || '';
-        if (!src) return null;
-        return { src: src, ar: g.aspect_ratio || 'auto', size: g.size || '1' };
-      }).filter(function (x) { return x && x.src; });
-    }
-    if (raw.link_url) it.link = { url: raw.link_url, label_de: raw.link_label || raw.link_url, label_en: raw.link_label || raw.link_url };
-    if (Array.isArray(raw.tracks) && raw.tracks.length) {
-      it.tracks = raw.tracks.map(function (t) {
-        return {
-          id: t.id || '',
-          title: { de: t.title_de || '', en: t.title_en || t.title_de || '' },
-          text: { de: t.text_de || '', en: t.text_en || t.text_de || '' },
-          chips: Array.isArray(t.chips) ? t.chips : []
-        };
-      });
-    }
-    if (raw.aspect_ratio) it.aspect_ratio = raw.aspect_ratio;
-    if (raw.media_width) it.media_width = raw.media_width;
-    it._order = typeof raw.order === 'number' ? raw.order : 999;
-    return it;
-  }
-
-  function getJSON(path) {
-    return fetch(path, { cache: 'no-store' }).then(function (r) {
-      if (!r.ok) throw new Error('fetch failed: ' + path);
-      return r.json();
-    });
-  }
-
-  /* Builds data directly from content/ */
-  function buildFromContent() {
-    var visualFetches = SECTION_ORDER.map(function (id) {
-      return getJSON('content/site/section-visual-' + id + '.json').catch(function () { return {}; });
-    });
-    return Promise.all([getJSON('content/sections.json'), Promise.all(visualFetches)])
-      .then(function (results) {
-        var manifest = results[0];
-        var visuals = results[1];
-        SECTION_ORDER.forEach(function (id, i) {
-          if (manifest[id]) manifest[id].feature_image = (visuals[i] && visuals[i].feature_image) || '';
-        });
-        return manifest;
-      })
-      .then(function (manifest) {
-      var sectionPromises = SECTION_ORDER.filter(function (id) { return manifest[id]; }).map(function (id) {
-        var sec = manifest[id];
-        var itemIds = Array.isArray(sec.items) ? sec.items : [];
-        var itemPromises = itemIds.map(function (slug) {
-          return getJSON('content/' + id + '/' + slug + '.json')
-            .then(function (raw) { return shapeItem(raw, slug); })
-            .catch(function () { return null; });
-        });
-        return Promise.all(itemPromises).then(function (items) {
-          items = items.filter(function (x) { return x; });
-          items.sort(function (a, b) { return a._order - b._order; });
-          items.forEach(function (i) { delete i._order; });
-          return {
-            id: id,
-            feature_image: sec.feature_image || '',
-            eyebrow: { de: sec.eyebrow_de || '', en: sec.eyebrow_en || '' },
-            title: { de: sec.title_de || '', en: sec.title_en || '' },
-            intro: { de: sec.intro_de || '', en: sec.intro_en || '' },
-            items: items
-          };
-        });
-      });
-      return Promise.all(sectionPromises).then(function (sections) {
-        return { sections: sections.filter(function (s) { return s.items.length; }) };
-      });
-    });
-  }
-
-  function boot() {
-    if (!window.fetch) { init(window.WORK_DATA); return; }
-    buildFromContent()
-      .then(function (d) { init(d && d.sections && d.sections.length ? d : window.WORK_DATA); })
-      .catch(function () {
-        /* fallback: data/work.json then window.WORK_DATA */
-        getJSON('data/work.json')
-          .then(function (d) { init(d && d.sections ? d : window.WORK_DATA); })
-          .catch(function () { init(window.WORK_DATA); });
-      });
-  }
+  fetch('data/work.json').then(response => response.json()).then(init).catch(error => {
+    mount.textContent = document.documentElement.lang === 'en' ? 'Could not load projects.' : 'Projekte konnten nicht geladen werden.';
+    console.error(error);
+  });
 
   function init(DATA) {
     if (!DATA || !DATA.sections) return;
@@ -176,8 +64,8 @@
       html += '<span class="pad">';
       html += '<span class="wc-title">' + bi(it.title) + '</span>';
       html += '<span class="wc-sum">' + bi(it.summary) + '</span>';
-      html += chipsHTML(it.chips);
-      html += '<span class="wc-more"><span data-en="View project">Projekt ansehen</span> →</span>';
+
+      html += '<span class="wc-more"><span data-de="Projekt ansehen" data-en="View project">Projekt ansehen</span> →</span>';
       html += '</span>';
       html += '</button>';
     });
@@ -209,10 +97,10 @@
     var isIg = src.indexOf('instagram.com/reel') !== -1;
     if (isIg) {
       return '<div class="ig-clip"><iframe class="ig-frame" src="' + src +
-        '" title="Video" scrolling="no" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
+        '" title="Video" scrolling="no" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
     }
     return '<div class="' + cls + '"><iframe src="' + src +
-      '" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
+      '" title="Video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
   }
 
   var cmpIdSeq = 0;
@@ -253,11 +141,11 @@
 
   function tracksHTML(it) {
     if (!it.tracks || !it.tracks.length) return '';
-    var t = '<div class="pipeline wm-pipeline">';
-    it.tracks.forEach(function (tr) {
+    var t = '<h3 class="process-heading" tabindex="-1">' + bi({de:'So habe ich das Projekt umgesetzt',en:'How I made it'}) + '</h3><div class="pipeline wm-pipeline">';
+    it.tracks.forEach(function (tr,index) {
       t += '<div class="track">';
-      t += '<p class="t-id">' + (tr.id || '') + '</p>';
-      t += '<h3>' + bi(tr.title) + '</h3>';
+      t += '<p class="t-id">' + (it.id === 'print-editorial' ? tr.id : 'Track ' + String(index+1).padStart(2,'0')) + '</p>';
+      t += '<h4>' + bi(tr.title) + '</h4>';
       if (tr.text) t += '<p>' + bi(tr.text) + '</p>';
       t += chipsHTML(tr.chips);
       t += '</div>';
@@ -276,17 +164,23 @@
 
   function buildModal(it) {
     var h = '';
-    h += '<p class="tc">' + bi(it.title) + '</p>';
+
     h += '<h2 id="wm-title-inner">' + bi(it.title) + '</h2>';
-    h += videoHTML(it);
-    if (!it.video && it.cover) {
+    if (it.summary) h += '<p class="lead">' + bi(it.summary) + '</p>';
+    h += '<div class="case-actions">';
+    if (it.video) h += '<button type="button" class="btn btn-primary" data-watch>▶ ' + bi({de:'Video ansehen',en:'Watch video'}) + '</button>';
+    if (it.tracks?.length) h += '<button type="button" class="btn btn-ghost" data-process>' + bi({de:'Zum Produktionsablauf',en:'View production process'}) + ' ↓</button>';
+    h += '</div><div class="case-player"></div>';
+    if (!it.video && !it.compare && it.cover) {
       var coverCls = 'wm-cover' + arClass(it.aspect_ratio) + wClass(it.media_width);
       h += '<div class="' + coverCls + '"><img src="' + img(it.cover) + '" alt=""></div>';
     }
-    if (it.summary) h += '<p class="lead">' + bi(it.summary) + '</p>';
     h += compareHTML(it);
+    if (it.video && !it.gallery?.length) h += '<div class="wm-cover"><img src="' + img(it.cover) + '" alt=""></div>';
+
     if (it.body) h += '<div class="wm-text">' + bi(it.body) + '</div>';
     h += chipsHTML(it.chips);
+
     h += galleryHTML(it);
     h += linkHTML(it);
     h += tracksHTML(it);
@@ -315,9 +209,20 @@
       var handle = box.querySelector('[data-cmp-handle]');
       if (!after || !handle) return;
       var dragging = false;
+      handle.tabIndex = 0;
+      handle.setAttribute('role','slider');
+      handle.setAttribute('aria-label',document.documentElement.lang === 'de' ? 'Anteil Farbkorrektur' : 'Graded portion');
+      handle.addEventListener('keydown', function(e) {
+        const current = Number(handle.getAttribute('aria-valuenow'));
+        const value = {ArrowLeft:current-5,ArrowDown:current-5,ArrowRight:current+5,ArrowUp:current+5,Home:0,End:100}[e.key];
+        if (typeof value !== 'number') return;
+        e.preventDefault();
+        setPct(value);
+      });
 
       function setPct(pct) {
         pct = Math.max(0, Math.min(100, pct));
+        handle.setAttribute('aria-valuenow',Math.round(pct));
         after.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
         handle.style.left = pct + '%';
       }
@@ -363,6 +268,33 @@
     if (!it) return;
     modalBody.innerHTML = buildModal(it);
     syncLang();
+    const lang = document.documentElement.lang;
+    const title = it.title[lang];
+    const labels = {
+      'julia-kallas': [
+        ['Porträt im Seitenlicht','Portrait in side light'],
+        ['Julia mit einer Tasse in der Küche','Julia holding a cup in the kitchen'],
+        ['Gesichtsansichten und Posen als Referenz','Reference angles and poses'],
+        ['Instagram Insights zur Kontoaktivität','Instagram Insights showing account activity']
+      ],
+      'cheetos-chips': [
+        ['Pizza-Verpackung','Pizza pack'],['Übersicht der Serie','Packaging line-up'],
+        ['Teuflisch scharf','Spicy pack'],['Zwiebel','Onion pack']
+      ],
+      'passion-cafe': [['Logo und Wortmarke auf zwei Kaffeebechern','Mark and lettering on two coffee cups']],
+      'print-editorial': [['Titelseite mit Fotocollage','Cover with a photo collage']],
+      'zahlen-gmbh': [['Infoblatt im Überblick','Information sheet overview'],['Seiten mit Diagrammen','Pages with charts']]
+    };
+    modalBody.querySelectorAll('img,iframe').forEach((el,i) => {
+      if (el.tagName === 'IFRAME') el.title = title;
+      else if (it.compare) el.alt = it.compare[(i ? 'label_after_' : 'label_before_') + lang];
+      else {
+        const description = labels[it.id]?.[i]?.[Number(lang === 'en')];
+        el.alt = title + ' · ' + (description || (lang === 'en' ? 'Project view ' : 'Projektansicht ') + (i+1));
+      }
+    });
+    if (it.id === 'zahlen-gmbh' && lang === 'en') modalBody.querySelector('.btn').textContent = 'View PDF';
+    document.querySelectorAll('main,header,footer').forEach(el => el.inert = true);
     initCompareSliders(modalBody);
     modal.hidden = false;
     modal.setAttribute('aria-hidden', 'false');
@@ -370,16 +302,62 @@
     lastFocus = document.activeElement;
     var closeBtn = modal.querySelector('.wm-close');
     if (closeBtn) closeBtn.focus();
-    modalBody.scrollTop = 0;
+    modal.querySelector('.wm-panel').scrollTop = 0;
+    modalBody.querySelector('[data-process]')?.addEventListener('click', () => {
+      const heading = modalBody.querySelector('.process-heading');
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:'start'});
+    });
+    modalBody.querySelector('[data-watch]')?.addEventListener('click', e => {
+      const player = modalBody.querySelector('.case-player');
+      player.innerHTML = videoHTML(it);
+      const media = player.querySelector('iframe,video');
+      media.title = title;
+      e.currentTarget.hidden = true;
+      player.tabIndex = -1;
+      player.focus({preventScroll:true});
+      player.scrollIntoView({block:'nearest'});
+    });
   }
 
-  function closeWork() {
+  function closeWork(navigating) {
+    document.querySelectorAll('main,header,footer').forEach(el => el.inert = false);
     modal.hidden = true;
     modal.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('modal-open');
     modalBody.innerHTML = '';
+    if (!navigating && Object.hasOwn(byId,location.hash.slice(1))) history.replaceState(null,'',location.pathname+location.search);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
+
+  const filters = document.querySelector('.filters');
+  function filterWork() {
+    const url = new URL(location.href);
+    const hash = url.hash.slice(1);
+    const legacy = {football:'video',motion:'video',brand:'design',ai:'video'};
+    const key = url.searchParams.get('track') || hash;
+    const requested = legacy[key] || key;
+    const track = DATA.sections.some(s => s.id === requested) ? requested : 'all';
+    filters.querySelectorAll('a').forEach(link => {
+      if (link.dataset.track === track) link.setAttribute('aria-current','page');
+      else link.removeAttribute('aria-current');
+    });
+    for (const section of mount.children) section.hidden = track !== 'all' && track !== section.id;
+    window.dispatchEvent(new Event('trackchange'));
+    if (!modal.hidden) closeWork(true);
+    const target = document.getElementById(legacy[hash] || hash);
+    if (target && mount.contains(target)) target.scrollIntoView();
+    if (Object.hasOwn(byId,hash)) openWork(hash);
+  }
+  filters.addEventListener('click',e => {
+    const link = e.target.closest('a');
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    history.pushState(null,'',link.href);
+    filterWork();
+  });
+  window.addEventListener('popstate',filterWork);
+  filterWork();
 
   mount.addEventListener('click', function (e) {
     var card = e.target.closest('[data-work]');
@@ -402,5 +380,5 @@
   });
   } /* end init */
 
-  boot();
+
 })();

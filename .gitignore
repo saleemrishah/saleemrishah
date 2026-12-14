@@ -1,0 +1,15 @@
+/dist/
+**/*Master-CV*
+**/Astra-Portfolio-Update.txt
+/output/
+*.zip
+/assets/cv/*
+!/assets/cv/.gitkeep
+!/assets/cv/Saleem-Rishah-General-DE.pdf
+!/assets/cv/Saleem-Rishah-General-EN.pdf
+!/assets/cv/Saleem-Rishah-Video-DE.pdf
+!/assets/cv/Saleem-Rishah-Video-EN.pdf
+!/assets/cv/Saleem-Rishah-AI-DE.pdf
+!/assets/cv/Saleem-Rishah-AI-EN.pdf
+!/assets/cv/Saleem-Rishah-Design-DE.pdf
+!/assets/cv/Saleem-Rishah-Design-EN.pdf

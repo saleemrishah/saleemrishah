@@ -1,9 +1,9 @@
 {
-  "order": 10,
-  "title_de": "Chelsea News Bot",
-  "title_en": "Chelsea News Bot",
-  "summary_de": "Vollautomatische Nachrichten-Pipeline für Chelsea-News: 8 Quellen, KI-Textproduktion und ein selbst entwickelter Design-Engine, die jede Meldung wie ein handgemachtes Grafik-Design aussehen lässt, veröffentlicht ohne manuellen Eingriff auf Telegram.",
-  "summary_en": "A fully automated news pipeline for Chelsea coverage: 8 sources, AI-written copy and a self-built design engine that makes every post look hand-designed, published without manual intervention on Telegram.",
+  "order": 12,
+  "title_de": "Chelsea-Nachrichten",
+  "title_en": "Chelsea news",
+  "summary_de": "Ein eigener Workflow für Fußballmeldungen aus mehreren Quellen.",
+  "summary_en": "A personal workflow for football news from multiple sources.",
   "cover": "assets/uploads/gallery/automation/cover-chelsea-news-bot.jpg",
   "chips": [
     "n8n",
@@ -12,8 +12,8 @@
     "Google Sheets",
     "Telegram API"
   ],
-  "body_de": "Ein Hobbyprojekt, kein kommerzieller Dienst: gebaut, weil manuelles Nachrichten-Publishing zu viel Zeit gekostet hat, die ich lieber in Inhalt statt in Routinearbeit stecke.",
-  "body_en": "A hobby project, not a commercial service: built because manual news publishing was eating up time I'd rather spend on content than on repetitive routine work.",
+  "body_de": "Um Meldungen einheitlich aufzubereiten, verbinde ich die Quellenauswahl mit einer Vorlage für Text und Bild.",
+  "body_en": "I connected source selection to a reusable text and image layout to give stories a consistent format.",
   "gallery": [
     {
       "image": "assets/uploads/gallery/automation/news.jpg",

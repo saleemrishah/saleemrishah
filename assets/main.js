@@ -20,6 +20,29 @@
     }
   });
 
+  function updateDownloads() {
+    const track = document.querySelector('[data-track][aria-current]')?.dataset.track;
+    const role = {video:'Video',automation:'AI',design:'Design'}[track] || 'General';
+    const lang = root.lang;
+    for (const slot of document.querySelectorAll('.downloads')) {
+      slot.replaceChildren();
+      for (const code of lang === 'en' ? ['EN','DE'] : ['DE','EN']) {
+        const url = window.CVS?.[role]?.[code];
+        if (!url) continue;
+        const a = document.createElement('a');
+        a.className = 'btn btn-ghost';
+        a.href = url;
+        a.download = url.split('/').pop();
+        a.hreflang = code.toLowerCase();
+        a.textContent = (lang === 'en' ? 'Download CV' : 'Lebenslauf herunterladen') + ' · ' + code;
+        slot.append(a);
+      }
+    }
+  }
+  window.addEventListener('trackchange',updateDownloads);
+  window.addEventListener('cvready',updateDownloads);
+  var description = document.querySelector('[data-description-en]');
+  var german = description && description.content;
   function setLang(lang) {
     root.classList.remove('de', 'en');
     root.classList.add(lang);
@@ -40,6 +63,16 @@
     document.querySelectorAll('.lang-switch button').forEach(function (btn) {
       btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
     });
+    if (description) {
+      description.content = lang === 'en' ? description.dataset.descriptionEn : german;
+      document.querySelector('[property="og:locale"]').content = lang === 'en' ? 'en_GB' : 'de_DE';
+      document.querySelectorAll('[property="og:title"],[name="twitter:title"]').forEach(el => el.content = document.title);
+      document.querySelectorAll('[property="og:description"],[name="twitter:description"]').forEach(el => el.content = description.content);
+      document.querySelector('.nav-toggle').ariaLabel = lang === 'en' ? 'Menu' : 'Menü';
+      document.querySelector('.nav').ariaLabel = lang === 'en' ? 'Navigation' : 'Hauptnavigation';
+      document.querySelectorAll('.lang-switch button').forEach(el => el.setAttribute('aria-pressed',el.dataset.lang === lang));
+      updateDownloads();
+    }
     storeLang(lang);
   }
 

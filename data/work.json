@@ -1,29 +1,458 @@
 {
   "sections": [
     {
-      "id": "ai",
-      "eyebrow": {
-        "de": "01 · KI & Generative",
-        "en": "01 · AI & Generative"
-      },
+      "id": "video",
       "title": {
-        "de": "KI & Generative Produktion",
-        "en": "AI & Generative Production"
+        "de": "Video & KI",
+        "en": "Video & AI"
       },
       "intro": {
-        "de": "Markenfiguren und visuelle Konzepte der nächsten Generation, gebaut mit KI-Pipelines und Prompt Engineering.",
-        "en": "Next-generation brand characters and visual concepts, built with AI pipelines and prompt engineering."
+        "de": "Ich trainiere eigene LoRAs und kombiniere Modellgewichte und Adapter in lokalen Bild- und Video-Workflows. Über APIs verbinde ich Open-Source-Tools und lokale GPU-Inferenz mit Cloud-Diensten. Wiederkehrende Produktionsschritte automatisiere ich mit n8n. Mit KI-gestützter Programmierung entwickle ich Prototypen für Desktop-Tools und SaaS-Anwendungen.",
+        "en": "I train custom LoRAs and combine model checkpoints and adapters in local image and video workflows. I connect open-source tools and local GPU inference to cloud APIs, then automate repeatable production steps with n8n. I also prototype desktop tools and SaaS applications with AI-assisted coding."
       },
+      "eyebrow": "01",
       "items": [
         {
-          "id": "julia-kallas",
+          "id": "football-youtube",
+          "aspect_ratio": "16:9",
           "title": {
-            "de": "Julia Kallas: KI-Persona von Null zur Mikro-Influencerin",
-            "en": "Julia Kallas: Building a Micro-Influencer From Zero"
+            "de": "Fußballanalyse auf Arabisch",
+            "en": "Football analysis in Arabic"
           },
           "summary": {
-            "de": "Eine vollständig KI-generierte Persona, in drei Monaten von Null auf 12.000 echte, aktive Follower aufgebaut. Kein Stockfilter, sondern ein eigener LoRA, ein lokaler ComfyUI-Workflow und eine n8n-Automatisierung, die wie ein Mensch antwortet.",
-            "en": "A fully AI-generated persona, grown from zero to 12,000 real, active followers in three months. Not a stock filter, but a custom LoRA, a local ComfyUI workflow and an n8n automation that replies like a human."
+            "de": "Für meinen YouTube-Kanal schreibe und schneide ich ausführliche Analysen im Querformat.",
+            "en": "I write and edit long-form analysis for my Arabic YouTube channel."
+          },
+          "cover": "assets/uploads/gallery/football-colorgrade/cover-youtube-analytics.jpg",
+          "chips": [
+            "YouTube",
+            "Premiere Pro",
+            "After Effects",
+            "Analytics"
+          ],
+          "body": {
+            "de": "Wie lässt sich ein Transferfenster zur Saisonmitte beurteilen? Im Video ordne ich die Wechsel mit meinem Kommentar ein. Für taktische Analysen schneide ich Spielszenen passend zur Erklärung.",
+            "en": "What can we tell about a transfer window halfway through the season? In this episode I review Chelsea’s signings. For tactical breakdowns I cut match footage to the commentary."
+          },
+          "video": "https://www.youtube.com/embed/JZPRQQ6n7Y8",
+          "link": {
+            "url": "https://www.youtube.com/@saleem.rishah",
+            "label_de": "YouTube @saleem.rishah ↗",
+            "label_en": "YouTube @saleem.rishah ↗"
+          },
+          "tracks": [
+            {
+              "id": "Track 01 · Format",
+              "title": {
+                "de": "Warum Querformat und warum Arabisch",
+                "en": "Why widescreen, and why Arabic"
+              },
+              "text": {
+                "de": "Das Querformat 16:9 ist die native Auflösung für YouTube-Wiedergabe auf TV, Desktop und in der mobilen App im Querformat, dort findet Langform-Sehverhalten überwiegend statt. Die Sprache Arabisch ist keine Lokalisierungsentscheidung, sondern die Zielgruppe selbst: arabischsprachige Chelsea- und Premier-League-Fans, eine Community mit hoher Wiedergabedauer für taktische Tiefenanalyse, aber wenig vergleichbarem Angebot in dieser Qualität und Sprache.",
+                "en": "Widescreen 16:9 is the native resolution for YouTube playback on TV, desktop, and the mobile app in landscape, where long-form viewing behavior mostly happens. Arabic isn't a localization choice, it's the audience itself: Arabic-speaking Chelsea and Premier League fans, a community with high watch-time appetite for tactical deep-dives but comparatively little supply at this quality and in this language."
+              },
+              "chips": [
+                "16:9",
+                "Audience"
+              ]
+            },
+            {
+              "id": "Track 02 · Technische Specs",
+              "title": {
+                "de": "Auflösung, Framerate und Audio nach YouTube-Vorgaben",
+                "en": "Resolution, frame rate and audio to YouTube spec"
+              },
+              "text": {
+                "de": "Export erfolgt in 1080p (oder 4K bei Bedarf) mit H.264, 25 oder 50 fps passend zur Quellaufnahme, da ein Framerate-Wechsel in der Post zu Ruckeln oder unnötigem Interpolations-Artefakt führt. Audio wird auf -14 LUFS normalisiert, dem von YouTube verwendeten Referenzwert, damit die Lautstärke nicht automatisch abgesenkt wird und im Vergleich zu anderen Kanälen konsistent bleibt. Das Thumbnail wird separat in 1280×720 exportiert, hochkontrastig und mit großer, gut lesbarer Typografie, weil es auf kleinen mobilen Vorschaubildern funktionieren muss.",
+                "en": "Export runs at 1080p (or 4K when warranted) in H.264, 25 or 50fps matching the source footage, because changing frame rate in post causes stutter or unnecessary interpolation artifacts. Audio is normalized to -14 LUFS, YouTube's reference loudness target, so the platform doesn't auto-duck the volume and it stays consistent against other channels. The thumbnail is exported separately at 1280×720, high-contrast with large, legible type, because it has to read clearly at small mobile preview sizes."
+              },
+              "chips": [
+                "1080p/4K",
+                "-14 LUFS",
+                "Thumbnail 1280×720"
+              ]
+            },
+            {
+              "id": "Track 03 · Struktur & Retention",
+              "title": {
+                "de": "Aufbau für Verweildauer, nicht nur für den Klick",
+                "en": "Structure built for retention, not just the click"
+              },
+              "text": {
+                "de": "Die ersten 15 Sekunden enthalten immer den stärksten Aussagepunkt der Episode (den sogenannten Hook), weil YouTube Analytics zeigt, dass der größte Zuschauerabfall in genau diesem Fenster passiert. Danach folgt eine klare Kapitelstruktur, jedes Kapitel beantwortet eine einzelne, im Titel angedeutete Frage, statt offen zu mäandern. Über YouTube Studio wird die Audience-Retention-Kurve jeder Episode geprüft: Einbrüche an bestimmten Zeitstempeln zeigen, welche Abschnitte zu lang oder zu redundant waren, und fließen direkt in den Schnitt der nächsten Episode ein.",
+                "en": "The first 15 seconds always carry the episode's strongest point (the hook), because YouTube Analytics consistently shows the steepest audience drop happens exactly in that window. After that comes a clear chapter structure, each chapter answers one specific question hinted at in the title, instead of wandering openly. The audience retention curve for every episode gets checked in YouTube Studio: drops at specific timestamps reveal which sections ran too long or felt redundant, and that directly informs how the next episode gets cut."
+              },
+              "chips": [
+                "Hook",
+                "Retention Curve",
+                "YouTube Studio"
+              ]
+            },
+            {
+              "id": "Track 04 · Algorithmus & Veröffentlichung",
+              "title": {
+                "de": "Veröffentlichung planen",
+                "en": "Planning the release"
+              },
+              "text": {
+                "de": "In YouTube Studio vergleiche ich die Klickrate der Vorschaubilder mit der durchschnittlichen Wiedergabedauer. Die Klickrate hilft mir bei Titel und Thumbnail, die Wiedergabedauer beim nächsten Schnitt. Für die Veröffentlichung prüfe ich, wann mein Publikum online ist.",
+                "en": "I review the thumbnail click-through rate alongside average view duration in YouTube Studio. The first helps me assess the title and thumbnail, the second guides my next edit. I also check when my audience is online before scheduling the episode."
+              },
+              "chips": [
+                "CTR",
+                "Watch Time",
+                "Publish Timing"
+              ]
+            },
+            {
+              "id": "Track 05 · Wettbewerbsanalyse",
+              "title": {
+                "de": "Benchmarking gegenüber ähnlichen Kanälen",
+                "en": "Benchmarking against similar channels"
+              },
+              "text": {
+                "de": "Die eigene Performance wird regelmäßig gegen vergleichbare arabischsprachige Fußballkanäle benchmarkt, unter anderem über die Insights in Facebook Business Suite, die Reichweite und Interaktion im Vergleich zu ähnlichen Seiten zeigen. Stärken liegen meist in der inhaltlichen Tiefe und der visuellen Qualität, während andere Kanäle oft auf reine Veröffentlichungsfrequenz setzen, daraus ergibt sich die bewusste Entscheidung, auf Qualität statt Quantität zu setzen statt täglich zu posten.",
+                "en": "Performance gets benchmarked regularly against comparable Arabic-language football channels, including through the insights in Facebook Business Suite, which show reach and engagement relative to similar pages. Strengths usually show up in content depth and visual quality, while other channels often lean on raw publishing frequency, which is what drives the deliberate choice to prioritize quality over quantity instead of posting daily."
+              },
+              "chips": [
+                "Benchmarking",
+                "Facebook Business Suite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "morgenkante",
+          "aspect_ratio": "9:16",
+          "media_width": "medium",
+          "title": {
+            "de": "MORGENKANTE",
+            "en": "MORGENKANTE"
+          },
+          "summary": {
+            "de": "Ein eigener Werbespot für eine fiktive Kaffeemarke. Schnitt und Sounddesign folgen dem Rhythmus eines Morgens.",
+            "en": "A self-initiated commercial for a fictional coffee brand. I built the edit and sound around a morning routine."
+          },
+          "cover": "assets/uploads/exec-9adcf104-4009-45e0-a4b2-3711324f13a8.png",
+          "chips": [
+            "ChatGPT",
+            "Kling",
+            "ElevenLabs",
+            "Premiere Pro",
+            "After Effects (MOGRT)"
+          ],
+          "body": {
+            "de": "Die Idee\nDas Smartphone fordert schon Aufmerksamkeit, bevor der erste Kaffee fertig ist. MORGENKANTE macht daraus eine kleine Alltagsgeschichte: erst einen Moment für sich finden, dann in den Tag starten.\n\nDie Gestaltung\nDer Spot sollte ein breites Publikum ansprechen und ohne hektische Schnitte oder dominante Effekte funktionieren. Nachvollziehbare Bildfolgen, dezente Textanimationen und die Geräusche der Kaffeezubereitung bestimmen den Rhythmus. Das Sounddesign verbindet die Szenen und macht den morgendlichen Ablauf erlebbar.\n\nMein Beitrag\nKonzept, visuelle Entwicklung der fiktiven Marke, KI-gestützte Bild- und Videoproduktion sowie Gestaltung der deutschen KI-Sprecherstimme. Schnitt und Sounddesign entstanden in Premiere Pro. Für die Textanimationen nutzte ich eine selbst erstellte After-Effects-MOGRT innerhalb von Premiere Pro.",
+            "en": "The idea\nYour phone is already demanding attention before your first coffee is ready. MORGENKANTE turns that familiar moment into a simple everyday story: take a moment for yourself before taking on the day.\n\nThe creative approach\nThe spot was designed to appeal to a broad audience without rapid cuts or distracting effects. Clear visual storytelling, subtle text animation and the sounds of brewing coffee set the pace. Sound design connects the scenes and brings the morning routine to life.\n\nMy role\nConcept development, visual development of the fictional brand, AI-assisted image and video production, and creation of the German AI voiceover. I handled editing and sound design in Premiere Pro, using a text-animation MOGRT I had previously created in After Effects."
+          },
+          "video": "https://player.vimeo.com/video/1241870606",
+          "gallery": [
+            {
+              "src": "assets/uploads/exec-9adcf104-4009-45e0-a4b2-3711324f13a8.png",
+              "ar": "auto",
+              "size": "2"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "1",
+              "title": {
+                "de": "Konzept & visuelle Richtung",
+                "en": "Concept & visual direction"
+              },
+              "text": {
+                "de": "Das Smartphone macht schon Stress, bevor der erste Kaffee fertig ist. Aus diesem Alltagsmoment entwickelte ich einen klassischen Kaffeespot für die fiktive Marke MORGENKANTE. Die kreative Entscheidung: eine verständliche Geschichte, ruhiges Tempo und ein klarer Produktfokus für ein breites Publikum.",
+                "en": "Your phone is already demanding attention before your first coffee is ready. I developed this everyday moment into a classic coffee commercial for the fictional brand MORGENKANTE. The creative direction focused on a clear story, measured pacing and a strong product presence for a broad audience."
+              },
+              "chips": [
+                "Concept Development",
+                "Art Direction"
+              ]
+            },
+            {
+              "id": "2",
+              "title": {
+                "de": "KI-Bilder, Bewegung & Stimme",
+                "en": "AI imagery, motion & voice"
+              },
+              "text": {
+                "de": "Ich entwickelte die visuellen Grundlagen der Marke und die Szenenbilder mit ChatGPT und animierte ausgewählte Bilder mit Kling. Dabei standen eine wiedererkennbare Figur, konsistente Verpackung und zusammenhängende Bildfolgen im Fokus. Die deutsche KI-Sprecherstimme gestaltete ich mit ElevenLabs passend zum alltäglichen, leicht humorvollen Ton.",
+                "en": "I developed the brand visuals and scene images with ChatGPT, then animated selected images with Kling. The focus was on a recognizable character, consistent packaging and coherent visual sequences. I created the German AI voiceover with ElevenLabs to match the conversational, lightly humorous tone."
+              },
+              "chips": [
+                "ChatGPT",
+                "Kling",
+                "ElevenLabs"
+              ]
+            },
+            {
+              "id": "3",
+              "title": {
+                "de": "Schnitt & Sounddesign",
+                "en": "Editing & sound design"
+              },
+              "text": {
+                "de": "In Premiere Pro führte ich die generierten Szenen, Sprecherstimme und Geräusche zu einem zusammenhängenden Spot zusammen. Das Sounddesign trägt den Rhythmus und macht die Kaffeezubereitung spürbar. Dezente Textanimationen aus einer selbst erstellten After-Effects-MOGRT ergänzen die Bilder, ohne vom Produkt abzulenken.",
+                "en": "In Premiere Pro, I brought the generated scenes, voiceover and sound effects together into a cohesive commercial. Sound design carries the rhythm and gives the coffee-making sequence a tactile quality. Subtle text animations from a MOGRT I had previously created in After Effects support the imagery without distracting from the product."
+              },
+              "chips": [
+                "Premiere Pro",
+                "After Effects (MOGRT)",
+                "Sound Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "football-social",
+          "aspect_ratio": "9:16",
+          "media_width": "small",
+          "title": {
+            "de": "Taktik im Hochformat auf Englisch",
+            "en": "Tactics in English, in portrait"
+          },
+          "summary": {
+            "de": "Für meine englischen Kurzvideos verdichte ich eine taktische Frage auf einen Clip im Format 9:16.",
+            "en": "For my English shorts I narrow each edit to a single tactical question in a 9:16 frame."
+          },
+          "cover": "assets/uploads/gallery/football-colorgrade/cover-ai-clone-reels.jpg",
+          "chips": [
+            "HeyGen",
+            "ElevenLabs",
+            "Premiere Pro",
+            "After Effects"
+          ],
+          "body": {
+            "de": "Im Clip geht es um Enzo Marescas Spielidee. Die KI-Version meiner Stimme führt durch die Szene. Ich setze den Schnitt auf den beschriebenen Spielzug und lasse im Ton Platz für die Erklärung. Auch der Moderator ist ein KI-Abbild von mir.",
+            "en": "This clip looks at Enzo Maresca’s tactics. A clone of my voice introduces the point. I cut to the play as the narration reaches it and leave room in the mix for the explanation. The presenter is also an AI version of me."
+          },
+          "video": "https://www.youtube.com/embed/zmD-jQdIhkk",
+          "link": {
+            "url": "https://www.tiktok.com/@saleemrisheh",
+            "label_de": "TikTok @saleemrisheh ↗",
+            "label_en": "TikTok @saleemrisheh ↗"
+          },
+          "tracks": [
+            {
+              "id": "Track 01 · Der AI-Klon",
+              "title": {
+                "de": "Kein Auftritt vor der Kamera, ein Klon meiner selbst",
+                "en": "Not a camera appearance, a clone of myself"
+              },
+              "text": {
+                "de": "Wichtig vorab: Die Person, die in diesen Clips spricht, bin technisch nicht ich live vor der Kamera, sondern ein AI-generierter Klon meines Gesichts und meiner Stimme. Das Gesicht entsteht über HeyGen aus einem kurzen Referenzvideo von mir, die Plattform erzeugt daraus eine fotorealistische, lippensynchrone Video-Persona für beliebigen neuen Text. Die Stimme wird separat über ElevenLabs geklont, ein eigenes Stimmenmodell aus aufgenommenen Sprachproben, das jeden neuen Skripttext in meiner Stimme synthetisiert. Beide Klone werden anschließend in der Post zusammengeführt.",
+                "en": "Important context up front: the person speaking in these clips isn't, technically, me live on camera, it's an AI-generated clone of my face and voice. The face is built through HeyGen from a short reference video of me, the platform generates a photorealistic, lip-synced video persona from that for any new script text. The voice is cloned separately through ElevenLabs, a dedicated voice model trained on recorded speech samples that synthesizes any new script in my voice. Both clones get combined together afterward in post."
+              },
+              "chips": [
+                "HeyGen",
+                "Face Clone"
+              ]
+            },
+            {
+              "id": "Track 02 · Warum ein Klon",
+              "title": {
+                "de": "Der technische Grund: Tempo und Skalierung",
+                "en": "The technical reason: speed and scale"
+              },
+              "text": {
+                "de": "Kurzform-Plattformen verlangen hohe Veröffentlichungsfrequenz, um in der Empfehlungslogik relevant zu bleiben. Ein Klon-Workflow entkoppelt die Produktionszeit von Drehterminen, Skripte lassen sich schreiben und vertonen, ohne dass jedes Mal ein neuer Dreh mit Kamera, Licht und Ton nötig ist. Das ist eine bewusste technische Entscheidung für Konsistenz und Tempo, kein Ersatz für die echte Präsenz in den Querformat-Dokumentationen, wo ich tatsächlich selbst vor der Kamera stehe.",
+                "en": "Short-form platforms demand high publishing frequency to stay relevant in the recommendation logic. A clone workflow decouples production time from filming sessions, scripts can be written and voiced without a fresh shoot involving camera, lighting and sound every time. That's a deliberate technical choice for consistency and speed, not a replacement for the real, in-person presence in the widescreen documentaries, where I genuinely stand in front of the camera myself."
+              },
+              "chips": [
+                "Production Speed",
+                "Consistency"
+              ]
+            },
+            {
+              "id": "Track 03 · Stimme: ElevenLabs",
+              "title": {
+                "de": "Wie die Stimmklonung funktioniert",
+                "en": "How the voice clone actually works"
+              },
+              "text": {
+                "de": "ElevenLabs trainiert aus einigen Minuten saubereren Sprachaufnahmen ein Modell, das Tonfall, Sprechrhythmus und Akzentfärbung erfasst. Jeder neue Skripttext wird dann text-to-speech über dieses Modell erzeugt, statt jede Zeile selbst einzusprechen. Entscheidend ist die Nachbearbeitung: Tempo, Betonung und Pausen werden manuell pro Satz angepasst, eine unbearbeitete Sprachsynthese klingt monoton, das Nachjustieren ist der Schritt, der den Unterschied zwischen „hörbar synthetisch“ und „klingt wie ein echtes Voiceover“ ausmacht.",
+                "en": "ElevenLabs trains a model from a few minutes of clean voice recordings, capturing tone, speech rhythm and accent character. Every new script line then gets generated as text-to-speech through that model, instead of recording each line live. The decisive part is the post-processing: pacing, emphasis and pauses get manually adjusted per sentence, an unedited synthesis output sounds flat, that manual tuning is what separates “audibly synthetic” from “sounds like a real voiceover.”"
+              },
+              "chips": [
+                "ElevenLabs",
+                "Voice Clone",
+                "TTS"
+              ]
+            },
+            {
+              "id": "Track 04 · Schnitt: Premiere & After Effects",
+              "title": {
+                "de": "Vom HeyGen-Render zum fertigen vertikalen Clip",
+                "en": "From HeyGen render to finished vertical clip"
+              },
+              "text": {
+                "de": "Der HeyGen-Export kommt als flacher Talking-Head-Clip, in Premiere Pro wird er in das 9:16-Format eingepasst, mit Taktiktafeln, Statistik-Einblendungen und B-Roll aus dem Spielmaterial kombiniert. After Effects übernimmt die Bewegtgrafiken: animierte Pfeile für Laufwege, eingeblendete Spielerstatistiken, Lower Thirds. Untertitel werden grundsätzlich fest eingebrannt, weil ein Großteil der Kurzform-Zuschauer mit ausgeschaltetem Ton scrollt, ohne eingebrannte Untertitel würde die Kernaussage in genau diesem Konsumverhalten verloren gehen.",
+                "en": "The HeyGen export comes out as a flat talking-head clip, in Premiere Pro it gets fit into the 9:16 frame, combined with tactic boards, stat overlays and B-roll from match footage. After Effects handles the motion graphics: animated arrows for player runs, on-screen stat callouts, lower thirds. Subtitles are always burned in, because a large share of short-form viewers scroll with sound off, without burned-in captions the core point would get lost entirely in that exact viewing behavior."
+              },
+              "chips": [
+                "Premiere Pro",
+                "After Effects",
+                "Burned-in Captions"
+              ]
+            },
+            {
+              "id": "Track 05 · Plattform-Specs",
+              "title": {
+                "de": "Auflösung, Framerate und Audio je Plattform",
+                "en": "Resolution, frame rate and audio per platform"
+              },
+              "text": {
+                "de": "Export erfolgt durchgehend in 1080×1920 (9:16), H.264, 30 fps, dem von TikTok, Instagram Reels und YouTube Shorts gemeinsam unterstützten Standard, damit eine einzige Exportdatei auf allen drei Plattformen ohne Qualitätsverlust funktioniert. Audio wird auf -16 bis -14 LUFS normalisiert, abgestimmt auf mobile Lautsprecher-Wiedergabe, der häufigsten Wiedergabeumgebung für dieses Format. Die ersten 1-2 Sekunden enthalten immer eine visuelle oder textliche Kernaussage, da auf diesen Plattformen die Wischgeschwindigkeit, mit der ein Zuschauer weiterscrollt, der entscheidende Frühindikator für den Algorithmus ist.",
+                "en": "Export runs consistently at 1080×1920 (9:16), H.264, 30fps, the standard shared by TikTok, Instagram Reels and YouTube Shorts, so a single export file works across all three without quality loss. Audio is normalized to -16 to -14 LUFS, tuned for mobile speaker playback, the most common listening environment for this format. The first 1-2 seconds always carry a visual or text-based core message, because on these platforms the scroll-away speed is the earliest signal the algorithm reads."
+              },
+              "chips": [
+                "1080×1920",
+                "30fps",
+                "Mobile Audio"
+              ]
+            },
+            {
+              "id": "Track 06 · Wettbewerbsanalyse",
+              "title": {
+                "de": "Was ähnliche Konten richtig und falsch machen",
+                "en": "What similar accounts get right and wrong"
+              },
+              "text": {
+                "de": "Vergleichbare englischsprachige Taktik-Kurzclips analysiere ich regelmäßig über die TikTok- und Reels-eigenen Analytics: Profile mit hoher Bindung kombinieren meist eine klare visuelle Marke (Wiedererkennbares Intro, feste Farbgebung) mit kurzen, einzelfokussierten Aussagen statt mehrerer Punkte pro Clip. Häufige Schwäche bei ähnlichen Kanälen ist ein zu langer Einstieg vor dem eigentlichen Taktikpunkt, genau das fließt als bewusste Gegenmaßnahme in Track 05 oben ein.",
+                "en": "I analyze comparable English-language tactical short clips regularly through TikTok's and Reels' own analytics: high-retention accounts usually combine a clear visual brand (a recognizable intro, consistent color treatment) with short, single-focus statements instead of cramming several points into one clip. A common weakness among similar accounts is a slow wind-up before the actual tactical point lands, which is exactly the deliberate countermeasure built into Track 05 above."
+              },
+              "chips": [
+                "TikTok Analytics",
+                "Reels Analytics",
+                "Benchmarking"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "color-grading",
+          "compare": {
+            "before": "assets/uploads/gallery/football-colorgrade/before.jpg",
+            "after": "assets/uploads/gallery/football-colorgrade/after.jpg",
+            "label_before_de": "Roh (S-Log3)",
+            "label_before_en": "Raw (S-Log3)",
+            "label_after_de": "Gegradet",
+            "label_after_en": "Graded",
+            "caption_de": "Links die Farbkorrektur, rechts das S-Log3-Original.",
+            "caption_en": "Finished grade on the left, original S-Log3 on the right."
+          },
+          "title": {
+            "de": "Sony S-Log3 im Vergleich",
+            "en": "Grading Sony S-Log3"
+          },
+          "summary": {
+            "de": "Eigene Farbstudie mit einem direkten Vergleich desselben Einzelbilds.",
+            "en": "A personal grading study with a sliding comparison of the same frame."
+          },
+          "cover": "assets/uploads/gallery/football-colorgrade/cover-color-grading.jpg",
+          "chips": [
+            "Sony S-Log3",
+            "Premiere Pro",
+            "Lumetri Color",
+            "Color Science",
+            "Lighting Design"
+          ],
+          "body": {
+            "de": "Im flachen Ausgangsbild liegen Haut und Hintergrund tonal nah beieinander. Ich habe Kontrast und Farbe angepasst. Der Regler legt die fertige Fassung von links frei.",
+            "en": "The flat source leaves little tonal separation between skin and background. I adjusted contrast and colour. Drag the divider to reveal the final grade from the left."
+          },
+          "tracks": [
+            {
+              "id": "Track 01 · Aufnahme",
+              "title": {
+                "de": "Warum S-Log3 statt eines normalen Profils",
+                "en": "Why S-Log3 instead of a standard profile"
+              },
+              "text": {
+                "de": "Ich habe diese Einstellung in Sony S-Log3 aufgenommen, um bei der Bearbeitung von Lichtern und Schatten Spielraum zu haben. Die logarithmische Kurve lässt das Ausgangsbild kontrastarm wirken. Hier wollte ich Gesicht, weißes Shirt und Blattwerk klar voneinander abheben und zugleich die Zeichnung in den hellen Bereichen erhalten.",
+                "en": "I recorded this shot in Sony S-Log3 to leave room for grading the highlights and shadows. The log curve gives the uncorrected picture its low contrast. In this frame, the challenge was to bring back separation between the face, the white shirt and the foliage without losing texture in the brighter areas."
+              },
+              "chips": [
+                "Sony S-Log3",
+                "Dynamic Range"
+              ]
+            },
+            {
+              "id": "Track 02 · Kameraeinstellungen",
+              "title": {
+                "de": "Belichtung, Blende und Framerate bewusst gewählt",
+                "en": "Exposure, aperture and frame rate, chosen deliberately"
+              },
+              "text": {
+                "de": "Bei Log-Material wird bewusst etwas überbelichtet (\"expose to the right\"), weil Log-Kurven in den Schatten stärker rauschen als in den Lichtern, das Rauschen lässt sich in der Post leichter aus überbelichteten als aus unterbelichteten Bereichen entfernen. Die Blende steuert dabei die Schärfentiefe: eine offenere Blende isoliert die Person im Vordergrund von einem unscharfen Hintergrund, was bei Interviewaufnahmen im Freien hilft, visuelle Unruhe zu reduzieren. Die Framerate richtet sich nach dem Verwendungszweck: 25 oder 50 fps für die übliche europäische Bildwiederholrate, höhere Werte nur, wenn eine Zeitlupe geplant ist, da unnötig hohe Framerates ohne Bedarf nur Speicherplatz und Schärfe (durch kürzere Verschlusszeiten) kosten.",
+                "en": "With Log footage, you deliberately overexpose a touch (\"expose to the right\"), because Log curves carry more noise in the shadows than in the highlights, and noise is far easier to clean out of overexposed footage than underexposed footage in post. Aperture controls depth of field: a wider aperture isolates the subject from a soft background, which helps reduce visual clutter on outdoor interview shots. Frame rate is chosen by intended use: 25 or 50fps for standard European playback, higher only when a slow-motion shot is planned, since unnecessarily high frame rates only cost storage and sharpness (through shorter shutter speeds) without benefit."
+              },
+              "chips": [
+                "Aperture",
+                "Frame Rate",
+                "Exposure"
+              ]
+            },
+            {
+              "id": "Track 03 · Lichtsetzung",
+              "title": {
+                "de": "Key Light, Fill Light und das Mischen von Tageslicht mit Kunstlicht",
+                "en": "Key light, fill light, and mixing daylight with artificial light"
+              },
+              "text": {
+                "de": "Das Key Light ist die Hauptlichtquelle, die Form und Kontrast im Gesicht definiert, bei Außenaufnahmen ist das oft die Sonne selbst oder ein Reflektor, der sie lenkt. Das Fill Light gleicht die Schatten aus, die das Key Light wirft, ohne sie ganz zu beseitigen, sonst wirkt das Bild flach. Schwieriger wird es, wenn Tageslicht (ca. 5600K, bläulich) mit künstlichem Licht (oft 3200K, warm) im selben Bild gemischt wird: ohne Abgleich entstehen Farbstiche, ein Gesicht kann auf einer Seite warm und auf der anderen kühl wirken. Die Lösung ist entweder, beide Lichtquellen auf dieselbe Farbtemperatur zu bringen (z. B. mit Farbfolien vor einer Kunstlichtquelle), oder den Unterschied bewusst als Stilmittel zu nutzen und ihn erst in der Farbkorrektur gezielt auszugleichen oder zu verstärken.",
+                "en": "Key light is the main light source shaping the contrast and form on a face, on outdoor shoots that's often the sun itself or a reflector redirecting it. Fill light softens the shadows the key light casts without removing them entirely, otherwise the image goes flat. The harder part is mixing daylight (around 5600K, cool/blue) with artificial light (often 3200K, warm) in the same frame: left unmatched, this creates color casts, a face can look warm on one side and cool on the other. The fix is either to bring both sources to the same color temperature (gel filters on the artificial source, for instance), or to use the mismatch deliberately as a style choice and balance or amplify it intentionally later in the grade."
+              },
+              "chips": [
+                "Key Light",
+                "Fill Light",
+                "Color Temperature"
+              ]
+            },
+            {
+              "id": "Track 04 · Color Science",
+              "title": {
+                "de": "Warum Color Science mehr ist als \"schöner machen\"",
+                "en": "Why color science is more than just \"making it pretty\""
+              },
+              "text": {
+                "de": "Color Science beschreibt, wie eine Kamera Licht in Farbwerte übersetzt, jeder Sensor und jedes Log-Profil hat eine eigene Farbcharakteristik. Der erste Schritt in der Bearbeitung ist deshalb nie der kreative Look, sondern die technische Normalisierung: ein LUT (Lookup Table), der für genau dieses Kameraprofil gebaut ist, übersetzt das Log-Signal zurück in einen realistischen, ausgewogenen Ausgangspunkt. Erst danach beginnt das eigentliche Grading, die kreative Entscheidung über Stimmung, Kontrast und Farbtonalität, weil sie auf einer technisch korrekten Basis aufbaut statt auf einem zufällig wirkenden Rohbild.",
+                "en": "Color science describes how a camera translates light into color values, every sensor and every Log profile has its own color character. The first step in editing is therefore never the creative look, it's technical normalization: a LUT (lookup table) built specifically for that camera profile translates the Log signal back into a realistic, balanced starting point. Only after that does the actual grading begin, the creative decision about mood, contrast and color tonality, because it's built on a technically correct base instead of a randomly flat raw image."
+              },
+              "chips": [
+                "LUT",
+                "Lumetri Color"
+              ]
+            },
+            {
+              "id": "Track 05 · Grading",
+              "title": {
+                "de": "Vom flachen Log-Bild zum fertigen Look in Premiere Pro",
+                "en": "From flat Log image to finished look in Premiere Pro"
+              },
+              "text": {
+                "de": "In Premiere Pro läuft die Korrektur in Lumetri Color in klarer Reihenfolge: zuerst die technische Basiskorrektur (Weißabgleich, Belichtung, Kontrast über die Kurven), dann die kreative Schicht (Farbräder für Schatten/Mitten/Lichter, Sättigung, Vignette). Hautton bleibt dabei die wichtigste Referenz, jede Korrektur wird gegen einen natürlich wirkenden Hautton geprüft, denn ein Zuschauer erkennt einen falschen Hautton sofort, selbst ohne die Abweichung benennen zu können. Das Ergebnis im Vergleichsregler oben ist genau dieser Prozess in einem Schritt sichtbar gemacht: ein Bild, das im Rohzustand absichtlich \"langweilig\" aussieht, und ein Bild, das gezielt zu einem fertigen, konsistenten Look geführt wurde.",
+                "en": "In Premiere Pro the correction runs through Lumetri Color in a clear order: first the technical base correction (white balance, exposure, contrast via the curves), then the creative layer (color wheels for shadows/mids/highlights, saturation, vignette). Skin tone stays the most important reference throughout, every correction gets checked against a natural-looking skin tone, because a viewer spots a wrong skin tone instantly even without being able to name what's off. The slider above makes that exact process visible in one step: an image that's deliberately \"boring\" in its raw state, and an image that's been deliberately carried to a finished, consistent look."
+              },
+              "chips": [
+                "Premiere Pro",
+                "Lumetri Color",
+                "Skin Tone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "julia-kallas",
+          "aspect_ratio": "9:16",
+          "media_width": "medium",
+          "title": {
+            "de": "Julia Kallas",
+            "en": "Julia Kallas"
+          },
+          "summary": {
+            "de": "Für mein eigenes Projekt habe ich eine virtuelle Moderatorin entwickelt, die über mehrere Einstellungen hinweg erkennbar bleibt.",
+            "en": "I created an independent virtual presenter who needs to stay recognisable from shot to shot."
           },
           "cover": "assets/uploads/notegpt_image_20260607041247.png",
           "chips": [
@@ -42,8 +471,8 @@
             "Illustrator"
           ],
           "body": {
-            "de": "Julia Kallas ist eine zu 100 Prozent KI-generierte Persona im Podcast-Format auf Instagram (@juliakallas.de), entstanden um eine Frage zu beantworten: Kann man eine glaubwürdige Influencerin von Null in drei Monaten zur Mikro-Influencerin entwickeln, ohne dass die Identität bricht.",
-            "en": "Julia Kallas is a 100 percent AI-generated persona in a podcast format on Instagram (@juliakallas.de), built to answer one question: can you grow a believable influencer from zero to micro-influencer in three months without the identity ever breaking."
+            "de": "Auch bei wechselndem Licht muss Julia dieselbe Person bleiben. Ich habe eine eigene LoRA trainiert und erzeuge Bilder und Videos lokal in ComfyUI. Für das fertige Reel wähle ich die Einstellungen aus, schneide sie und gebe den Beitrag selbst frei. n8n automatisiert Antworten an die Community.",
+            "en": "Julia needs to look like the same person in different light. I trained a custom LoRA and generate images and video locally in ComfyUI. I select the shots, edit the Reel and approve the final cut myself. n8n automates community replies."
           },
           "video": "https://www.instagram.com/reel/DZUyMkNji2w/embed/",
           "gallery": [
@@ -77,24 +506,24 @@
             {
               "id": "Track 01 · Brief",
               "title": {
-                "de": "Zielgruppe & kommerzielles Ziel",
-                "en": "Audience & commercial goal"
+                "de": "Zielgruppe und Konzept",
+                "en": "Audience and concept"
               },
               "text": {
-                "de": "Zielgruppe ist die internationale „Cat Community“ in den USA, Kanada und Europa, Sprache bewusst Englisch für maximale Reichweite. Ziel klar gestaffelt: zuerst Katzenprodukte, dann Mode, getragen von Julia selbst.",
-                "en": "The audience is the international “cat community” across the USA, Canada and Europe, English chosen deliberately for maximum reach within it. The commercial goal is clearly tiered: first cat products, then fashion, worn by Julia herself."
+                "de": "Julia moderiert englischsprachige Instagram-Reels für Katzenfans in Nordamerika und Europa. Als mögliche spätere Anwendungen habe ich zunächst Katzenprodukte und danach Mode vorgesehen.",
+                "en": "I chose English for Julia’s Instagram Reels to reach cat owners in North America and Europe. I developed the character with two potential uses in mind, starting with pet products and later modelling clothing."
               },
               "chips": []
             },
             {
               "id": "Track 02 · Methode",
               "title": {
-                "de": "Konsistenz statt Zufallstreffer",
-                "en": "Consistency, not a lucky roll"
+                "de": "Wiedererkennbarkeit",
+                "en": "Keeping Julia recognisable"
               },
               "text": {
-                "de": "Julia ist kein „Nano Banana“-Output. Ein eigens trainierter LoRA für ihre Gesichtszüge, kombiniert mit einem referenzbild-gesteuerten ComfyUI-Workflow, hält die Identität über Licht, Winkel und Outfits hinweg stabil. Größtenteils lokal umgesetzt für Kosten, Datenschutz und kreative Kontrolle.",
-                "en": "Julia is not a “Nano Banana” output. A custom-trained LoRA for her facial features, combined with a reference-image-driven ComfyUI workflow, keeps her identity stable across lighting, angles and outfits. Mostly run locally for cost, privacy and creative control."
+                "de": "Bei einem Wechsel von Licht, Perspektive oder Kleidung soll Julia erkennbar bleiben. Für die Kontrolle über Bildgestaltung, Daten und Kosten habe ich den Großteil der Bildproduktion lokal eingerichtet.",
+                "en": "The challenge was to keep Julia recognisable when the lighting, camera angle or wardrobe changed. Running most of the image workflow locally gave me control over the look, the reference material and production costs."
               },
               "chips": [
                 "ComfyUI",
@@ -104,12 +533,12 @@
             {
               "id": "Track 03 · Bewegtbild",
               "title": {
-                "de": "Hybride Pipeline für Stimme & Bewegung",
-                "en": "Hybrid pipeline for voice & motion"
+                "de": "Bewegung und Sprache planen",
+                "en": "Planning movement around speech"
               },
               "text": {
-                "de": "Animation aus lokalen ComfyUI-Modellen und Online-Modellen wie Kling und Runway, je nach Bedarf. Stimme über ein eigenes Voice-Model mit ElevenLabs, Lip-Sync via HeyGen. Ergebnis: eine Figur, die konsistent „performt“.",
-                "en": "Animation drawn from local ComfyUI models and online models like Kling and Runway, depending on the shot. Voice built on a dedicated model with ElevenLabs, lip-sync through HeyGen. The result performs consistently, not just looks right."
+                "de": "Für jede Einstellung entscheide ich, welche Bewegungen das Bild braucht und wann die Lippen zur Stimme passen müssen. Davon hängt ab, welche Schritte ich lokal und welche ich mit externen Modellen umsetze.",
+                "en": "For each shot I separate the motion the scene needs from the mouth movements that have to match the voice. That distinction guides my choice of local and hosted tools."
               },
               "chips": [
                 "Kling",
@@ -121,12 +550,12 @@
             {
               "id": "Track 04 · Wachstum",
               "title": {
-                "de": "Automatisierung & Community",
-                "en": "Automation & community"
+                "de": "Redaktion und Community",
+                "en": "Editorial control and community replies"
               },
               "text": {
-                "de": "n8n-Automatisierung mit eigenen Skripten und Claude: ein trainierter Agent antwortet in Echtzeit als Julia. Stärkster Effekt: plus 110.000 Follower in 24 Stunden, Gesamtreichweite 1,5 Millionen.",
-                "en": "An n8n automation with custom scripts and Claude runs a trained agent that replies in real time as Julia. Strongest single effect: plus 110,000 followers in 24 hours, total reach 1.5 million."
+                "de": "Ich wähle das Material aus und gebe das fertige Reel selbst frei. Für Kommentare und Nachrichten habe ich einen separaten Workflow entwickelt, der in Julias Ton antwortet.",
+                "en": "I select the material and approve the finished Reel myself. I built a separate workflow to answer comments and messages in Julia’s voice."
               },
               "chips": [
                 "n8n",
@@ -136,12 +565,12 @@
             {
               "id": "Track 05 · Identity",
               "title": {
-                "de": "Identität & LoRA-Training",
-                "en": "Identity & LoRA training"
+                "de": "Eigene LoRA trainieren",
+                "en": "Training a custom LoRA"
               },
               "text": {
-                "de": "Identität und LoRA-Training. Aufbau eines eigenen LoRA für Julias Gesichtszüge als Fundament für stabile Konsistenz.",
-                "en": "Identity and LoRA training. Building a custom LoRA for Julia's facial features as the foundation for stable consistency."
+                "de": "Ich habe Referenzbilder von Julia für das Training einer eigenen LoRA zusammengestellt. Damit kann ich ihre Gesichtszüge in neuen Szenen gezielt wiedergeben.",
+                "en": "I assembled a reference dataset and trained a custom LoRA to reproduce Julia’s facial features in new scenes."
               },
               "chips": [
                 "Custom LoRA",
@@ -151,12 +580,12 @@
             {
               "id": "Track 06 · Workflow",
               "title": {
-                "de": "Referenzgesteuerter ComfyUI-Workflow",
-                "en": "Reference-driven ComfyUI workflow"
+                "de": "Referenzbilder in ComfyUI",
+                "en": "Working from references in ComfyUI"
               },
               "text": {
-                "de": "Referenzgesteuerter ComfyUI-Workflow. Ein lokaler Workflow mit Referenzbild hält die Identität über Licht, Winkel und Outfits hinweg konstant.",
-                "en": "Reference-driven ComfyUI workflow. A local workflow with a reference image keeps the identity constant across lighting, angles and outfits."
+                "de": "In meinem lokalen ComfyUI-Workflow kombiniere ich die LoRA mit einem Referenzbild. Anhand der verschiedenen Ansichten prüfe ich, ob Julia auch im Profil und bei anderem Licht erkennbar bleibt.",
+                "en": "I combine the LoRA with a reference image in my local ComfyUI workflow. The reference sheet lets me check Julia’s profile and facial proportions as the lighting changes."
               },
               "chips": [
                 "ComfyUI",
@@ -166,12 +595,12 @@
             {
               "id": "Track 07 · Motion",
               "title": {
-                "de": "Hybride Video-Generierung",
-                "en": "Hybrid video generation"
+                "de": "Bewegung erzeugen",
+                "en": "Generating motion"
               },
               "text": {
-                "de": "Hybride Video-Generierung. Bewegtbild aus lokalen Modellen in ComfyUI kombiniert mit Online-Modellen wie Kling und Runway.",
-                "en": "Hybrid video generation. Motion produced from local models in ComfyUI combined with online models such as Kling and Runway."
+                "de": "Ich animiere ausgewählte Motive mit lokalen Modellen in ComfyUI oder mit Kling und Runway. Für den Schnitt wähle ich die Varianten aus, bei denen Bewegung und Gesicht über die Einstellung hinweg zusammenpassen.",
+                "en": "I animate selected images using local models in ComfyUI or hosted tools such as Kling and Runway. For the edit I choose takes where the movement feels natural and Julia’s features hold throughout the shot."
               },
               "chips": [
                 "Kling",
@@ -182,12 +611,12 @@
             {
               "id": "Track 08 · Voice",
               "title": {
-                "de": "Stimme & Lippensynchronisation",
-                "en": "Voice & lip-sync"
+                "de": "Stimme und Lippensynchronität",
+                "en": "Voice and lip sync"
               },
               "text": {
-                "de": "Stimme und Lippensynchronisation. Eigenes Voice-Model mit ElevenLabs für konstanten Tonfall, Lip-Sync über HeyGen.",
-                "en": "Voice and lip-sync. A dedicated voice model with ElevenLabs for consistent tone, lip-sync through HeyGen."
+                "de": "Für einen einheitlichen Klang nutze ich ein eigenes Stimmmodell in ElevenLabs. Die fertige Sprachaufnahme dient in HeyGen als Grundlage für die Lippenbewegungen.",
+                "en": "I use a dedicated ElevenLabs voice model to keep the tone consistent across episodes. The finished recording drives the lip sync in HeyGen."
               },
               "chips": [
                 "ElevenLabs",
@@ -197,12 +626,12 @@
             {
               "id": "Track 09 · Post",
               "title": {
-                "de": "Schnitt & Motion Design",
-                "en": "Edit & motion design"
+                "de": "Schnitt und Motion Design",
+                "en": "Editing and motion design"
               },
               "text": {
-                "de": "Schnitt und Motion Design. Postproduktion in Premiere Pro, Lower Thirds und Animation in After Effects.",
-                "en": "Edit and motion design. Post-production in Premiere Pro, lower thirds and animation in After Effects."
+                "de": "In Premiere Pro schneide ich die Aufnahmen auf den Sprachrhythmus. Bauchbinden und animierte Texte gestalte ich in After Effects und stimme ihre Dauer auf die jeweilige Aussage ab.",
+                "en": "I cut the shots to the cadence of the voice in Premiere Pro. In After Effects I design lower thirds and animated text, timing each graphic to the line it supports."
               },
               "chips": [
                 "Premiere Pro",
@@ -212,12 +641,12 @@
             {
               "id": "Track 10 · Brand",
               "title": {
-                "de": "Visuelle Markenidentität",
-                "en": "Visual brand identity"
+                "de": "Visuelle Identität",
+                "en": "Visual identity"
               },
               "text": {
-                "de": "Visuelle Markenidentität. Logo in Illustrator, eine eigene Farbwelt mit charakteristischem Farbverlauf für Julias Vibe.",
-                "en": "Visual brand identity. Logo in Illustrator, a dedicated color world with a signature gradient for Julia's vibe."
+                "de": "Das Logo habe ich in Illustrator entwickelt. Eine eigene Farbpalette mit einem wiederkehrenden Verlauf verbindet die Grafiken über mehrere Beiträge hinweg.",
+                "en": "I designed the logo in Illustrator and built the graphics around a shared palette and signature gradient so that separate posts feel like part of the same series."
               },
               "chips": [
                 "Illustrator"
@@ -226,12 +655,12 @@
             {
               "id": "Track 11 · Publish",
               "title": {
-                "de": "Automatisierung & Community",
-                "en": "Automation & community"
+                "de": "Antworten und Auswertung",
+                "en": "Community workflow and review"
               },
               "text": {
-                "de": "Automatisierung und Community. n8n-Automatisierung mit eigenen Skripten und Claude, ein Agent in Julias Persönlichkeit antwortet in Echtzeit. Stärkster Effekt: plus 110.000 in 24 Stunden, Gesamtreichweite 1,5 Millionen.",
-                "en": "Automation and community. An n8n automation with custom scripts and Claude, an agent in Julia's personality replying in real time. Strongest effect: plus 110,000 in 24 hours, total reach 1.5 million."
+                "de": "In n8n verbinde ich eigene Skripte mit Claude und prüfe über Google Sheets, welche Kommentare bereits beantwortet wurden. Die Instagram-Statistik dokumentiert die Aktivität im abgebildeten Zeitraum.",
+                "en": "I connect custom scripts to Claude in n8n and use Google Sheets to check which comments already have a reply. The Instagram screenshot records account activity for the period shown."
               },
               "chips": [
                 "n8n",
@@ -242,116 +671,16 @@
           ]
         },
         {
-          "id": "orion-flooring",
-          "title": {
-            "de": "Orion Flooring: Vertikale Vinyl-Kampagne mit KI-Stimme",
-            "en": "Orion Flooring: A Vertical Vinyl Campaign With an AI Voice"
-          },
-          "summary": {
-            "de": "Eine Vinylboden-Werbung im vertikalen 9:16-Format für Orion Flooring, Kalifornien, beauftragt über eine Werbeagentur. Eine KI-Persona mit amerikanischem Vibe und akzentfreier amerikanischer Stimme trägt die Botschaft, bewusst reduziert auf Wunsch des Kunden.",
-            "en": "A vertical 9:16 vinyl flooring ad for Orion Flooring, California, commissioned through an advertising agency. An AI persona with an American vibe and an accent-free American voice carries the message, deliberately stripped back at the client's request."
-          },
-          "cover": "assets/uploads/orion-flooring-cover.png",
-          "chips": [
-            "Higgsfield",
-            "Nano Banana",
-            "ElevenLabs",
-            "Adobe Audition",
-            "Premiere Pro",
-            "After Effects"
-          ],
-          "body": {
-            "de": "Orion Flooring ist ein Bodenbelagsunternehmen in Kalifornien mit Standorten in Rialto, Anaheim und Hesperia. Der Auftrag kam über eine Werbeagentur, gedacht für ein vollständig amerikanisches Publikum.",
-            "en": "Orion Flooring is a flooring company based in California with locations in Rialto, Anaheim and Hesperia. The job came through an advertising agency, built for a fully American audience."
-          },
-          "video": "https://player.vimeo.com/video/1202644495?h=d287b78fd6&title=0&byline=0&portrait=0&dnt=1",
-          "link": {
-            "url": "https://orionflooring.com",
-            "label_de": "orionflooring.com ↗",
-            "label_en": "orionflooring.com ↗"
-          },
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Zielgruppe",
-                "en": "Brief and audience"
-              },
-              "text": {
-                "de": "Vinylboden-Werbung über eine Werbeagentur für Orion Flooring, Kalifornien, im vertikalen 9:16-Format. Diese Zielgruppe war der entscheidende Ausgangspunkt für jede kreative Entscheidung im Projekt.",
-                "en": "A vinyl flooring ad commissioned through an advertising agency for Orion Flooring, California, in a vertical 9:16 format. That audience was the deciding factor behind every creative choice on the project."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Persona & Stimme",
-              "title": {
-                "de": "Persona-Entwicklung",
-                "en": "Persona development"
-              },
-              "text": {
-                "de": "Statt eines neutralen Sprechers oder eines generischen KI-Gesichts: eine Figur mit klar amerikanischem Vibe, getragen von einer akzentfreien amerikanischen Stimme über ElevenLabs. Bei einem rein amerikanischen Publikum entscheidet genau dieses Detail, ob eine Werbung wie \"von hier\" wirkt oder wie ein importiertes Stockvideo.",
-                "en": "Instead of a neutral voiceover or a generic AI face: a character with a distinctly American vibe, carried by an accent-free American voice through ElevenLabs. For an audience that is entirely American, that single detail decides whether an ad feels like it belongs there or like an imported stock clip."
-              },
-              "chips": [
-                "ElevenLabs"
-              ]
-            },
-            {
-              "id": "Track 03 · Bild & Bewegtbild",
-              "title": {
-                "de": "Visuelle Grundlage",
-                "en": "Visual foundation"
-              },
-              "text": {
-                "de": "Higgsfield und Nano Banana für Bild- und Bewegtbild-Generierung der Persona. Die zweite prägende Entscheidung kam direkt vom Kunden: maximale Einfachheit, ohne überflüssige Bewegung oder Effekte, die vom Produkt ablenken.",
-                "en": "Higgsfield and Nano Banana for image and motion generation of the persona. The second defining decision came straight from the client: maximum simplicity, with no unnecessary movement or effects pulling attention away from the product."
-              },
-              "chips": [
-                "Higgsfield",
-                "Nano Banana"
-              ]
-            },
-            {
-              "id": "Track 04 · Audio",
-              "title": {
-                "de": "Audiobearbeitung",
-                "en": "Audio engineering"
-              },
-              "text": {
-                "de": "Saubere Sprachqualität und Tonmischung in Adobe Audition als Basis für eine glaubwürdige, ruhige Stimme, ohne dabei leblos zu wirken.",
-                "en": "Clean speech quality and audio mixing in Adobe Audition as the basis for a credible, calm voice that never feels lifeless."
-              },
-              "chips": [
-                "Adobe Audition"
-              ]
-            },
-            {
-              "id": "Track 05 · Schnitt",
-              "title": {
-                "de": "Schnitt und Finishing",
-                "en": "Edit and finishing"
-              },
-              "text": {
-                "de": "Montage in Premiere Pro, gezielte Bewegtbild-Akzente in After Effects. Das Ergebnis: eine vertikale Werbung, ruhig, glaubwürdig amerikanisch, ganz auf das Produkt fokussiert statt auf Inszenierung.",
-                "en": "Assembly in Premiere Pro, targeted motion accents in After Effects. The result: a vertical ad that's calm, credibly American, and entirely focused on the product rather than the staging."
-              },
-              "chips": [
-                "Premiere Pro",
-                "After Effects"
-              ]
-            }
-          ]
-        },
-        {
           "id": "chunky-rhino",
+          "aspect_ratio": "9:16",
+          "media_width": "medium",
           "title": {
-            "de": "Chunky Rhino: KI-Charakter für Edutainment",
-            "en": "Chunky Rhino: An AI Character for Edutainment"
+            "de": "Chunky Rhino",
+            "en": "Chunky Rhino"
           },
           "summary": {
-            "de": "Ein KI-Charakter, entwickelt für einen EdTech-Kunden. Ein liebenswert grobschlächtiges Nashorn, das komplexe KI-Themen in verständliche Tutorials übersetzt. Konzipiert, trainiert und produziert als fertiges Deliverable.",
-            "en": "An AI character built for an EdTech client. A lovably rough rhino that turns complex AI topics into approachable tutorials. Conceived, trained and produced as a finished deliverable."
+            "de": "Für einen Kunden im Bildungsbereich entwickelte ich eine KI-Figur für kurze Lernvideos.",
+            "en": "I developed an AI character for an education client’s short tutorials."
           },
           "cover": "assets/uploads/chunky-rhino-cover.png",
           "chips": [
@@ -366,8 +695,8 @@
             "Adobe Audition"
           ],
           "body": {
-            "de": "Chunky Rhino ist ein KI-Charakter für einen EdTech-Kunden: eine Figur, die technisches KI-Wissen vermittelt, ohne die Zielgruppe von der Komplexität des Themas abzuschrecken.",
-            "en": "Chunky Rhino is an AI character built for an EdTech client: a figure that teaches technical AI knowledge without putting the audience off with the complexity of the subject."
+            "de": "Damit technische Themen zugänglich bleiben, führt dieselbe Figur durch wechselnde Situationen im Reel.",
+            "en": "To keep technical topics approachable, I used a recurring guide in different situations throughout the Reel."
           },
           "video": "https://www.instagram.com/reel/DUD-ZtEDUcY/embed/",
           "gallery": [
@@ -507,660 +836,119 @@
       ]
     },
     {
-      "id": "motion",
-      "eyebrow": {
-        "de": "02 · Motion & Video",
-        "en": "02 · Motion & Video"
-      },
-      "title": {
-        "de": "Motion & Videoproduktion",
-        "en": "Motion & Video Production"
-      },
-      "intro": {
-        "de": "Strategisches Visual Storytelling, vom Schnitt über Motion Graphics bis zum Color Grading, gebaut für Aufmerksamkeit und Reichweite.",
-        "en": "Strategic visual storytelling, from edit through motion graphics to color grading, built for attention and reach."
-      },
-      "items": [
-        {
-          "id": "motion-showcase",
-          "title": {
-            "de": "Schnitt, Motion & Color Grading",
-            "en": "Edit, Motion & Color Grading"
-          },
-          "summary": {
-            "de": "Dokumentarischer Schnitt, Motion Graphics und filmisches Color Grading, das klassische Postproduktions-Handwerk hinter jeder Produktion.",
-            "en": "Documentary editing, motion graphics and cinematic color grading, the classic post-production craft behind every production."
-          },
-          "cover": "assets/work-motion.jpg",
-          "chips": [
-            "Premiere Pro",
-            "After Effects",
-            "DaVinci-Stil Grade"
-          ],
-          "body": {
-            "de": "Platzhalter-Projekt. Hier kommen Showreel-Videos, Vorher-Nachher-Grades und Motion-Beispiele hinein. Ersetze oder ergänze über die Inhalts-Verwaltung.",
-            "en": "Placeholder project. Showreel videos, before/after grades and motion examples go here. Replace or extend via the content manager."
-          }
-        }
-      ]
-    },
-    {
-      "id": "brand",
-      "eyebrow": {
-        "de": "03 · Brand & Social",
-        "en": "03 · Brand & Social"
-      },
-      "title": {
-        "de": "Social Media & Brand Identity",
-        "en": "Social Media & Brand Identity"
-      },
-      "intro": {
-        "de": "Markenidentitäten, Logos und maßgeschneiderte visuelle Systeme für Social-Media-Kanäle, von Start-ups bis Content Creators.",
-        "en": "Brand identities, logos and tailored visual systems for social media channels, from start-ups to content creators."
-      },
-      "items": [
-        {
-          "id": "cheetos-chips",
-          "title": {
-            "de": "Markenidentität und Verpackungsdesign für eine Chips-Linie",
-            "en": "Brand Identity and Packaging Design for a Chips Line"
-          },
-          "summary": {
-            "de": "Master-Logo, eigenständige Sub-Logos für drei Geschmacksrichtungen und vollständiges Verpackungsdesign für eine Chips-Marke, inszeniert in fotorealistischen Social-Media-Postings.",
-            "en": "A master logo, standalone sub-logos for three flavors, and full packaging design for a chips brand, staged in photorealistic social media posts."
-          },
-          "cover": "assets/uploads/gallery/cheetos-chips/Pizza.png",
-          "chips": [
-            "Illustrator",
-            "Photoshop",
-            "Brand Identity",
-            "Packaging",
-            "Social Media"
-          ],
-          "body": {
-            "de": "Für diese Chips-Marke war der Auftrag mehrstufig: ein Master-Logo für die Dachmarke, eigenständige Sub-Logos für drei Geschmacksrichtungen, und das komplette Verpackungsdesign jeder Tüte.",
-            "en": "This chips brand needed a layered system: a master logo for the umbrella brand, standalone sub-logos for three flavors, and the full packaging design for every bag."
-          },
-          "gallery": [
-            {
-              "src": "assets/uploads/gallery/cheetos-chips/Cheetos_package_Preview.jpg",
-              "ar": "4:3",
-              "size": "full"
-            },
-            {
-              "src": "assets/uploads/gallery/cheetos-chips/TeuflischScharf.png",
-              "ar": "1:1",
-              "size": "1"
-            },
-            {
-              "src": "assets/uploads/gallery/cheetos-chips/Zwiebel.png",
-              "ar": "1:1",
-              "size": "1"
-            }
-          ],
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Struktur",
-                "en": "Brief and structure"
-              },
-              "text": {
-                "de": "Master-Logo für die Dachmarke plus eigenständige Sub-Logos für drei Geschmacksrichtungen, jede mit eigener visueller Persönlichkeit innerhalb derselben Markenfamilie, ohne die Wiedererkennung der Hauptmarke zu verlieren.",
-                "en": "A master logo for the umbrella brand plus standalone sub-logos for three flavors, each with its own visual personality within the same brand family, without losing recognition of the main brand."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Sub-Logos",
-              "title": {
-                "de": "Drei Geschmackswelten",
-                "en": "Three flavor worlds"
-              },
-              "text": {
-                "de": "Pizza bekam ein freches Mashup-Maskottchen in Rot und Gold, verspielt und einladend. Teuflisch Scharf nutzt einen Teufel-Charakter in Blau-Schwarz mit Feuerrot, klar als Schärfe-Warnung lesbar. Zwiebel bricht bewusst mit dem Comic-Stil: ein Samurai-Zwiebel-Charakter in Gelb-Grün, ernster im Ton.",
-                "en": "Pizza got a playful mashup mascot in red and gold, fun and inviting. Teuflisch Scharf (Devilishly Hot) uses a devil character in blue-black with fiery red, reading clearly as a heat warning. Zwiebel (Onion) deliberately breaks from the comic style: a samurai onion character in yellow-green, more serious in tone."
-              },
-              "chips": [
-                "Illustrator"
-              ]
-            },
-            {
-              "id": "Track 03 · Verpackung",
-              "title": {
-                "de": "Tüten-Design",
-                "en": "Bag packaging"
-              },
-              "text": {
-                "de": "Vollständiges Verpackungsdesign jeder Tüte inklusive Markenführung, Geschmacksangabe und Produktillustration, abgestimmt auf die jeweilige Geschmackswelt.",
-                "en": "Full packaging design for each bag including brand lockup, flavor callout and product illustration, matched to its flavor world."
-              },
-              "chips": [
-                "Illustrator",
-                "Photoshop"
-              ]
-            },
-            {
-              "id": "Track 04 · Inszenierung",
-              "title": {
-                "de": "Social-Media-Composings",
-                "en": "Social media composites"
-              },
-              "text": {
-                "de": "Freistellen der fertigen Tüten und Compositing in realistische, zur Geschmacksrichtung passende Umgebungen (Pizzeria-Holzofen, Flammen und Chili, Zwiebelschneidebrett), fertig zum direkten Posten.",
-                "en": "Cutting out the finished bags and compositing them into realistic, flavor-matched environments (a wood-fired pizzeria, flames and chili, an onion cutting board), ready to post directly."
-              },
-              "chips": [
-                "Photoshop"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "passion-cafe",
-          "title": {
-            "de": "Visuelle Identität für eine Spezialitätenrösterei",
-            "en": "Visual Identity for a Specialty Coffee Roastery"
-          },
-          "summary": {
-            "de": "Eine maßgeschneiderte visuelle Identität für Passion Cafe, eine Destination für Kaffeekenner und Liebhaber der Röstkunst. Zentrales Element: ein meisterhaft konstruiertes Monogramm, das den Buchstaben P mit der Silhouette einer dampfenden Kaffeetasse verbindet.",
-            "en": "A tailored visual identity for Passion Cafe, a destination for coffee connoisseurs and lovers of the roasting craft. Central element: a masterfully constructed monogram that fuses the letter P with the silhouette of a steaming coffee cup."
-          },
-          "cover": "assets/uploads/passioncafe-brand-cover.png",
-          "chips": [
-            "Illustrator",
-            "Photoshop",
-            "Brand Identity",
-            "Packaging"
-          ],
-          "body": {
-            "de": "Passion Cafe ist eine exklusive Destination für Kaffeekenner. Die Aufgabe war eine vollständige visuelle Identität, die handwerkliche Wärme transportiert, ohne in Kaffeehaus-Klischees zu verfallen.",
-            "en": "Passion Cafe is an exclusive destination for coffee connoisseurs. The brief called for a complete visual identity that carries craft warmth without falling into coffee-house cliches."
-          },
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Zielsetzung",
-                "en": "Brief and objective"
-              },
-              "text": {
-                "de": "Vollständige visuelle Identität für eine Spezialitätenrösterei, gedacht für Kaffeekenner statt Massenpublikum, mit Anspruch auf handwerkliche Glaubwürdigkeit statt Kaffeehaus-Klischee.",
-                "en": "A complete visual identity for a specialty coffee roastery, built for connoisseurs rather than a mass audience, aiming for craft credibility instead of coffee-house cliche."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Konzept",
-              "title": {
-                "de": "Monogramm-Entwicklung",
-                "en": "Monogram development"
-              },
-              "text": {
-                "de": "Das P verschmilzt auf raffinierte Weise mit der Silhouette einer dampfenden Tasse und organischen Bohnenformen zu einem einzigen, eindeutigen Bildzeichen.",
-                "en": "The P fuses, in a refined way, with the silhouette of a steaming cup and organic bean shapes into a single, unmistakable mark."
-              },
-              "chips": [
-                "Illustrator"
-              ]
-            },
-            {
-              "id": "Track 03 · Farbe & Typografie",
-              "title": {
-                "de": "Palette und Schriftsystem",
-                "en": "Palette and type system"
-              },
-              "text": {
-                "de": "Bewusst reduzierte, monochrome braune Palette für die Röststufen, kombiniert mit einer eleganten Serifenschrift für Wärme und Verwurzelung in der Kaffeekultur.",
-                "en": "A deliberately restrained, monochrome brown palette for the roast levels, paired with an elegant serif typeface for warmth and roots in coffee culture."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 04 · Anwendung",
-              "title": {
-                "de": "Skalierung auf Produkten",
-                "en": "Scaling across products"
-              },
-              "text": {
-                "de": "Test und Feinschliff des Logos auf Tassen, Verpackungen und Ladenfronten, damit Linienführung im Kleinen und Wiedererkennung im Großen gleichzeitig funktionieren. Das Ergebnis: eine organische, zugleich anspruchsvolle visuelle Sprache.",
-                "en": "Testing and refining the logo across cups, packaging and storefronts so linework holds up small and recognition holds up large, at the same time. The result: an organic yet sophisticated visual language."
-              },
-              "chips": [
-                "Photoshop"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "physio-praxis",
-          "title": {
-            "de": "Brand Identity für eine Physiotherapie-Privatpraxis",
-            "en": "Brand Identity for a Private Physiotherapy Practice"
-          },
-          "summary": {
-            "de": "Eine ganzheitliche Markenidentität für eine moderne Privatpraxis für Physiotherapie und Personal Training. Im Zentrum steht ein abstraktes, fließend konstruiertes Logo, das die kollaborative Beziehung zwischen Therapeut und Patient symbolisiert.",
-            "en": "A holistic brand identity for a modern private physiotherapy and personal training practice. At its center is an abstract, fluidly constructed logo that symbolizes the collaborative relationship between therapist and patient."
-          },
-          "cover": "assets/uploads/physio-brand-cover.png",
-          "chips": [
-            "Illustrator",
-            "Photoshop",
-            "Brand Identity",
-            "Logo Design"
-          ],
-          "body": {
-            "de": "Für diese moderne Privatpraxis für Physiotherapie und Personal Training war die Aufgabe eine ganzheitliche Markenidentität, die sich bewusst von sterilen, klinischen Designs abhebt.",
-            "en": "For this modern private physiotherapy and personal training practice, the brief was a holistic brand identity that deliberately stands apart from sterile, clinical design."
-          },
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Zielsetzung",
-                "en": "Brief and objective"
-              },
-              "text": {
-                "de": "Ganzheitliche Markenidentität für eine private Physiotherapie- und Personal-Training-Praxis, mit dem Ziel, Wärme und Nähe statt klinischer Kälte zu vermitteln. Eine Physiotherapie-Praxis lebt von Vertrauen, nicht von kühler Distanz.",
-                "en": "A holistic brand identity for a private physiotherapy and personal training practice, aiming for warmth and closeness instead of clinical coldness. A physiotherapy practice runs on trust, not cool distance."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Konzept",
-              "title": {
-                "de": "Logo-Entwicklung",
-                "en": "Logo development"
-              },
-              "text": {
-                "de": "Zwei untrennbar fließend verbundene, abstrakte Figuren symbolisieren die kollaborative Beziehung zwischen Therapeut und Patient während des Heilungsprozesses.",
-                "en": "Two inseparably, fluidly connected, abstract figures symbolize the collaborative relationship between therapist and patient during the healing process."
-              },
-              "chips": [
-                "Illustrator"
-              ]
-            },
-            {
-              "id": "Track 03 · Farbe & Typografie",
-              "title": {
-                "de": "Palette und Schriftsystem",
-                "en": "Palette and type system"
-              },
-              "text": {
-                "de": "Tiefes Burgunderrot für Vitalität, professionelles Marineblau für Stabilität, klare serifenlose Typografie für medizinische Glaubwürdigkeit und Lesbarkeit über alle Medien.",
-                "en": "Deep burgundy for vitality, professional navy for stability, clear sans-serif type for medical credibility and legibility across every medium."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 04 · Anwendung",
-              "title": {
-                "de": "Vom Praxisschild zur Visitenkarte",
-                "en": "From practice sign to business card"
-              },
-              "text": {
-                "de": "Konsistente Anwendung über Praxisschild, Visitenkarte und digitale Touchpoints. Das Ergebnis: ein modernes, vertrauensvolles Corporate Design mit warmer, einladender Ausstrahlung, ohne an fachlicher Seriosität zu verlieren.",
-                "en": "Consistent application across the practice sign, business card and digital touchpoints. The result: a modern, trustworthy corporate design with a warm, welcoming character that never loses professional seriousness."
-              },
-              "chips": [
-                "Photoshop"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "alpha-zone",
-          "title": {
-            "de": "Logo-Design für Alpha Zone General Trading and Contracting Co",
-            "en": "Logo Design for Alpha Zone General Trading and Contracting Co"
-          },
-          "summary": {
-            "de": "Ein Wortmarken-Logo für ein Handels- und Bauunternehmen, das zwei Geschäftsfelder gleichzeitig abbilden musste: gewerblichen Hochbau und privaten Wohnungsbau.",
-            "en": "A wordmark logo for a trading and construction company that needed to represent two business lines at once: commercial high-rise construction and private home building."
-          },
-          "cover": "assets/uploads/alphazone-brand-cover.png",
-          "chips": [
-            "Illustrator",
-            "Photoshop",
-            "Logo Design"
-          ],
-          "body": {
-            "de": "Alpha Zone General Trading and Contracting Co braucht ein einziges, kohärentes Markenzeichen für zwei sehr unterschiedliche Geschäftsfelder.",
-            "en": "Alpha Zone General Trading and Contracting Co needed a single, coherent mark for two quite different business lines."
-          },
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Herausforderung",
-                "en": "Brief and challenge"
-              },
-              "text": {
-                "de": "Ein einziges Markenzeichen für zwei Geschäftsfelder: gewerblicher Hochbau und privater Wohnungsbau, ohne dass eines der beiden visuell untergeht.",
-                "en": "One single mark for two business lines: commercial high-rise construction and private home building, without either field disappearing visually."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Konzept",
-              "title": {
-                "de": "Verschachtelte Silhouette",
-                "en": "Nested silhouette"
-              },
-              "text": {
-                "de": "Ein Gewerbegebäude und ein Wohnhaus mit Satteldach werden ineinander verschachtelt zu einer einzigen, eindeutigen Bildmarke. Die metallisch-dunkle, reliefartige Oberfläche signalisiert die Solidität, die ein Bauunternehmen im B2B-Kontext braucht.",
-                "en": "A commercial building and a gable-roofed house are nested together into a single, unmistakable mark. The dark, metallic relief-style surface signals the solidity a construction company needs in a B2B context."
-              },
-              "chips": [
-                "Illustrator"
-              ]
-            },
-            {
-              "id": "Track 03 · Material & Typografie",
-              "title": {
-                "de": "Oberfläche und Schrift",
-                "en": "Finish and type"
-              },
-              "text": {
-                "de": "Metallisch-dunkle, reliefartige 3D-Oberfläche für Solidität, kombiniert mit kräftiger serifenloser Blockschrift für Lesbarkeit auf Baustellenschildern und Fahrzeugen.",
-                "en": "A dark, metallic relief-style 3D surface for solidity, paired with bold sans-serif block type for legibility on job-site signs and vehicle livery."
-              },
-              "chips": [
-                "Photoshop"
-              ]
-            },
-            {
-              "id": "Track 04 · Skalierung",
-              "title": {
-                "de": "Vom Favicon zur Fassade",
-                "en": "From favicon to facade"
-              },
-              "text": {
-                "de": "Test des Logos über den gesamten Größenbereich, vom winzigen Favicon bis zur großformatigen Anwendung auf einer Gebäudefassade. Das Ergebnis ist eine klare, unternehmerisch ernste Bildmarke, die ein diversifiziertes Bauunternehmen in einem Zeichen zusammenfasst.",
-                "en": "Testing the logo across the full size range, from a tiny favicon up to large-format application on a building facade. The result is a clear, business-serious mark that summarizes a diversified construction company in a single sign."
-              },
-              "chips": []
-            }
-          ]
-        },
-        {
-          "id": "print-editorial",
-          "title": {
-            "de": "Print & Editorial Design: Studienprojekte",
-            "en": "Print & Editorial Design: Case Studies"
-          },
-          "summary": {
-            "de": "Drei eigenständig konzipierte Studienprojekte zu Print-Layout, Editorial Design und Datenvisualisierung, jedes mit Bestnote (100%) abgeschlossen.",
-            "en": "Three independently conceived case studies in print layout, editorial design and data visualization, each completed with a top grade (100%)."
-          },
-          "cover": "assets/uploads/print-exercises-cover.png",
-          "chips": [
-            "InDesign",
-            "Illustrator",
-            "Photoshop",
-            "Typography",
-            "Editorial Layout"
-          ],
-          "body": {
-            "de": "Drei eigenständig konzipierte Studienprojekte aus meiner Ausbildung zu Print-Layout, Editorial Design und Datenvisualisierung, jedes mit voller gestalterischer Freiheit umgesetzt und mit Bestnote (100%) bewertet.",
-            "en": "Three independently conceived case studies from my training in print layout, editorial design and data visualization, each executed with full creative freedom and graded at the top mark (100%)."
-          },
-          "tracks": [
-            {
-              "id": "Studie 01 · Nike Magazin",
-              "title": {
-                "de": "Magazin-Cover-Nachbau · Bestnote 100%",
-                "en": "Magazine cover recreation · Top grade 100%"
-              },
-              "text": {
-                "de": "Nachbau einer Magazinseite für ein fiktives Nike-Sports-Cover im DIN-A4-Format. Fokus auf präziser Typografie-Nachbildung, korrektem CMYK-Farbmanagement für den Druck und exaktem Treffen einer bestehenden Bildsprache anhand einer niedrig aufgelösten Quelle. Abgeschlossen mit Bestnote (100%).",
-                "en": "Recreating a magazine page for a fictional Nike Sports cover in DIN A4 format. Focus on precise typography matching, correct CMYK color management for print, and accurately hitting an existing visual language based on a low-resolution source. Completed with a top grade (100%)."
-              },
-              "chips": [
-                "InDesign",
-                "Photoshop"
-              ]
-            },
-            {
-              "id": "Studie 02 · InDesign-Lehrmagazin",
-              "title": {
-                "de": "Editorial-Rastersystem · Bestnote 100%",
-                "en": "Editorial grid system · Top grade 100%"
-              },
-              "text": {
-                "de": "Editorial-Layout für ein fiktives Fachmagazin, das Einsteiger in InDesign unterrichtet. Aufbau eines konsistenten Rastersystems über ein-, zwei- und dreispaltige Layouts, klare typografische Hierarchie, bewusster Einsatz von Weißraum. Abgeschlossen mit Bestnote (100%).",
-                "en": "An editorial layout for a fictional trade magazine teaching InDesign beginners. Building a consistent grid system across one, two and three column layouts, a clear typographic hierarchy, and deliberate use of whitespace. Completed with a top grade (100%)."
-              },
-              "chips": [
-                "InDesign",
-                "Typography"
-              ]
-            },
-            {
-              "id": "Studie 03 · Zahlen GmbH",
-              "title": {
-                "de": "Daten-Infoblatt · Bestnote 100%",
-                "en": "Data infosheet · Top grade 100%"
-              },
-              "text": {
-                "de": "Mehrseitiges Infoblatt für die fiktive \"Zahlen GmbH\": eine Marktanalyse-Broschüre mit Kreis-, Balken- und Liniendiagrammen, eigenem Inhaltsverzeichnis und durchgehendem Layout-System. Schwerpunkt: abstrakte Zahlen in klar lesbare, visuell konsistente Grafiken übersetzen. Abgeschlossen mit Bestnote (100%).",
-                "en": "A multi-page infosheet for the fictional \"Zahlen GmbH\": a market analysis brochure with pie, bar and line charts, its own table of contents, and a consistent layout system throughout. Focus: translating abstract numbers into clearly legible, visually consistent graphics. Completed with a top grade (100%)."
-              },
-              "chips": [
-                "InDesign",
-                "Illustrator"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "zahlen-gmbh",
-          "title": {
-            "de": "Datenvisualisierung und Layout-Design für ein Infoblatt",
-            "en": "Data Visualization and Layout Design for an Infosheet"
-          },
-          "summary": {
-            "de": "Ein mehrseitiges Infoblatt für die fiktive Marktforschungsfirma \"Zahlen GmbH\": komplexe Umfragedaten in ein klares, durchgehendes Layout-System übersetzt. Abgeschlossen mit Bestnote (100%).",
-            "en": "A multi-page infosheet for the fictional market research firm \"Zahlen GmbH\": translating complex survey data into a clear, consistent layout system. Completed with a top grade (100%)."
-          },
-          "cover": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-mockup.cover.jpg",
-          "chips": [
-            "InDesign",
-            "Illustrator",
-            "Editorial Layout",
-            "Data Visualization"
-          ],
-          "body": {
-            "de": "Ein umfassendes, mehrseitiges Infoblatt für die Statistikfirma \"Zahlen GmbH\": komplexe Umfragedaten in ein klares, strukturiertes Layout übersetzt. Studienprojekt, abgeschlossen mit Bestnote (100%).",
-            "en": "A comprehensive, multi-page infosheet for the fictional statistics firm \"Zahlen GmbH\": translating complex survey data into a clear, structured layout. A case study completed with a top grade (100%)."
-          },
-          "gallery": [
-            {
-              "src": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-mockup.png",
-              "ar": "16:9",
-              "size": "full"
-            }
-          ],
-          "link": {
-            "url": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-infoblatt.pdf",
-            "label_de": "PDF ansehen",
-            "label_en": "PDF ansehen"
-          },
-          "tracks": [
-            {
-              "id": "Track 01 · Brief",
-              "title": {
-                "de": "Auftrag und Zielsetzung",
-                "en": "Brief and objective"
-              },
-              "text": {
-                "de": "Mehrseitiges Infoblatt für die fiktive \"Zahlen GmbH\", gedacht als Marktanalyse-Broschüre mit eigenem Inhaltsverzeichnis und durchgehendem Layout-System.",
-                "en": "A multi-page infosheet for the fictional \"Zahlen GmbH,\" conceived as a market analysis brochure with its own table of contents and a consistent layout system throughout."
-              },
-              "chips": []
-            },
-            {
-              "id": "Track 02 · Struktur",
-              "title": {
-                "de": "Navigation und Inhaltsverzeichnis",
-                "en": "Navigation and table of contents"
-              },
-              "text": {
-                "de": "Ein detailliertes Inhaltsverzeichnis zu Beginn sorgt für intuitive Navigation durch das mehrseitige Dokument, begleitet von kuratierter Bildauswahl, die den analytischen Charakter visuell unterstützt.",
-                "en": "A detailed table of contents at the start ensures intuitive navigation through the multi-page document, paired with curated imagery that visually supports the analytical character."
-              },
-              "chips": [
-                "InDesign"
-              ]
-            },
-            {
-              "id": "Track 03 · Datenvisualisierung",
-              "title": {
-                "de": "Von Zahlen zu Diagrammen",
-                "en": "From numbers to charts"
-              },
-              "text": {
-                "de": "Umfangreiche Datensätze zur Demografie, zum Konsumverhalten und zur Kundenzufriedenheit transformiert in klar lesbare Kreis-, Balken- und Liniendiagramme.",
-                "en": "Extensive datasets on demographics, consumer behavior and customer satisfaction transformed into clearly legible pie, bar and line charts."
-              },
-              "chips": [
-                "Illustrator"
-              ]
-            },
-            {
-              "id": "Track 04 · Ergebnis",
-              "title": {
-                "de": "Bestnote 100%",
-                "en": "Top grade 100%"
-              },
-              "text": {
-                "de": "Sauberes Rastersystem und klare visuelle Hierarchie für schnell erfassbare Ergebnisse. Im Rahmen meiner Ausbildung mit voller gestalterischer Freiheit umgesetzt und mit Bestnote (100%) bewertet.",
-                "en": "A clean grid system and clear visual hierarchy for quickly graspable results. Completed during my training with full creative freedom and graded at the top mark (100%)."
-              },
-              "chips": []
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "automation",
-      "eyebrow": {
-        "de": "04 · KI-Automatisierung",
-        "en": "04 · AI Automation"
-      },
       "title": {
-        "de": "KI-Automatisierung",
-        "en": "AI Automation"
+        "de": "Automatisierung",
+        "en": "Automation"
       },
       "intro": {
-        "de": "Selbst gebaute Bots und Workflows, die Publishing und Community-Interaktion automatisieren, von der Nachrichten-Pipeline bis zur Persona-Antwort in Echtzeit.",
-        "en": "Self-built bots and workflows that automate publishing and community interaction, from the news pipeline to persona replies in real time."
+        "de": "Ich verbinde APIs, eigene Skripte und n8n. Hier zeige ich, wie ich Quellen prüfe, doppelte Antworten vermeide und die Zahl der Aktionen pro Durchlauf begrenze.",
+        "en": "I connect APIs, custom scripts and n8n. These projects show how I check sources, prevent duplicate replies and limit actions per run."
       },
+      "eyebrow": "02",
       "items": [
         {
-          "id": "chelsea-news-bot",
+          "id": "julia-kallas-bot",
           "title": {
-            "de": "Chelsea News Bot",
-            "en": "Chelsea News Bot"
+            "de": "Instagram-Antworten",
+            "en": "Instagram replies"
           },
           "summary": {
-            "de": "Vollautomatische Nachrichten-Pipeline für Chelsea-News: 8 Quellen, KI-Textproduktion und ein selbst entwickelter Design-Engine, die jede Meldung wie ein handgemachtes Grafik-Design aussehen lässt, veröffentlicht ohne manuellen Eingriff auf Telegram.",
-            "en": "A fully automated news pipeline for Chelsea coverage: 8 sources, AI-written copy and a self-built design engine that makes every post look hand-designed, published without manual intervention on Telegram."
+            "de": "Mein n8n-Workflow beantwortet Kommentare und Nachrichten für Julia Kallas.",
+            "en": "My n8n workflow handles comments and messages for Julia Kallas."
           },
-          "cover": "assets/uploads/gallery/automation/cover-chelsea-news-bot.jpg",
+          "cover": "assets/uploads/gallery/automation/cover-julia-kallas-bot.jpg",
           "chips": [
             "n8n",
-            "Gemini API",
-            "Python",
+            "Claude API",
             "Google Sheets",
-            "Telegram API"
+            "Instagram API"
           ],
           "body": {
-            "de": "Ein Hobbyprojekt, kein kommerzieller Dienst: gebaut, weil manuelles Nachrichten-Publishing zu viel Zeit gekostet hat, die ich lieber in Inhalt statt in Routinearbeit stecke.",
-            "en": "A hobby project, not a commercial service: built because manual news publishing was eating up time I'd rather spend on content than on repetitive routine work."
+            "de": "Die Antworten sollen zur Stimme der Figur passen. Die redaktionelle Freigabe der Reels bleibt bei mir.",
+            "en": "Replies need to sound like the presenter. I retain editorial approval of the Reels."
           },
           "gallery": [
             {
-              "src": "assets/uploads/gallery/automation/news.jpg",
+              "src": "assets/uploads/gallery/automation/IG.jpg",
               "ar": "wide",
               "size": "full"
             }
           ],
           "tracks": [
             {
-              "id": "Track 01 · Problem",
+              "id": "Track 01 · Warum dieser Bot existiert",
               "title": {
-                "de": "Warum Automatisierung statt manuellem Publishing",
-                "en": "Why automation instead of manual publishing"
+                "de": "Eine virtuelle Persona braucht konsistente Interaktion",
+                "en": "A virtual persona needs consistent interaction"
               },
               "text": {
-                "de": "Acht Nachrichtenquellen gleichzeitig zu verfolgen (football.london, Sky Sports, The Guardian, ESPN und weitere), Artikel zu verfassen, ein Bild zu gestalten und es zu veröffentlichen, hat manuell pro Meldung deutlich zu lange gedauert, und war nicht rund um die Uhr leistbar. Der Bot übernimmt genau diese Kette, damit Veröffentlichungen schneller und regelmäßiger erscheinen, ohne dass ich ständig erreichbar sein muss.",
-                "en": "Tracking eight news sources at once (football.london, Sky Sports, The Guardian, ESPN and others), writing the copy, designing the image and publishing it manually took far too long per story, and wasn't sustainable around the clock. The bot takes over exactly that chain, so posts go out faster and more consistently without me needing to be available at all hours."
+                "de": "Julia Kallas ist eine vollständig KI-produzierte Persona, ihre Glaubwürdigkeit hängt davon ab, dass jede Interaktion zu ihrer Identität passt. Eine erkennbar generische oder kühle automatische Antwort würde die Illusion sofort durchbrechen, deshalb ist dieser Bot kein einfacher Auto-Responder, sondern ein eigens auf Julias Charakter trainiertes System.",
+                "en": "Julia Kallas is a fully AI-produced persona, her credibility depends on every interaction matching her identity. A visibly generic or cold automated reply would break the illusion immediately, which is why this bot isn't a simple auto-responder, it's a system specifically trained on Julia's character."
               },
               "chips": [
-                "8 Sources",
-                "Time Savings"
+                "AI Persona",
+                "Brand Consistency"
               ]
             },
             {
-              "id": "Track 02 · Aufnahme & Dedupe",
+              "id": "Track 02 · Erfassung",
               "title": {
-                "de": "Mehrquellen-Erfassung und Duplikat-Schutz",
-                "en": "Multi-source intake and duplicate protection"
+                "de": "Überwachung neuer Beiträge und Kommentare",
+                "en": "Monitoring new posts and comments"
               },
               "text": {
-                "de": "n8n fragt alle acht Quellen parallel ab statt sequenziell, das hält die Latenz zwischen Veröffentlichung und Erfassung niedrig. Jede neue Meldung wird gegen ein Verlaufsprotokoll in Google Sheets geprüft, bevor sie weiterverarbeitet wird, ohne diesen Schritt würde dieselbe Nachricht von mehreren Quellen mehrfach veröffentlicht werden, was Glaubwürdigkeit kostet.",
-                "en": "n8n polls all eight sources in parallel rather than sequentially, which keeps the lag between a story breaking and the bot catching it low. Every new story gets checked against a history log in Google Sheets before moving forward, without that step the same story picked up from multiple sources would get posted multiple times, which costs credibility."
+                "de": "Der Bot überwacht laufend Julias Instagram-Konto auf neue Medien und neue Kommentare, statt einmalig zu prüfen, weil Interaktionen über den Tag verteilt eintreffen und zeitnahe Antworten für die Wahrnehmung von Lebendigkeit entscheidend sind.",
+                "en": "The bot continuously monitors Julia's Instagram account for new media and new comments, rather than checking once, because interactions arrive spread across the day and timely replies are what makes the persona feel alive rather than scripted."
               },
               "chips": [
-                "n8n",
+                "Instagram API",
+                "Continuous Monitoring"
+              ]
+            },
+            {
+              "id": "Track 03 · Vermeidung von Wiederholung",
+              "title": {
+                "de": "Abgleich gegen den Antwortverlauf",
+                "en": "Checking against the reply history"
+              },
+              "text": {
+                "de": "Jeder neue Kommentar wird gegen ein in Google Sheets gespeichertes Verlaufsprotokoll abgeglichen, bevor eine Antwort generiert wird. Ohne diesen Schritt würde derselbe Kommentar bei mehreren Durchläufen wiederholt beantwortet, was sofort als automatisiert und damit unglaubwürdig auffallen würde.",
+                "en": "Every new comment gets checked against a history log stored in Google Sheets before a reply is generated. Without that step the same comment would get answered repeatedly across multiple runs, which would immediately read as automated and break the persona's credibility."
+              },
+              "chips": [
                 "Google Sheets",
                 "Deduplication"
               ]
             },
             {
-              "id": "Track 03 · Textproduktion",
+              "id": "Track 04 · Charaktertreue Antworten",
               "title": {
-                "de": "Redaktionelle Richtlinie statt freiem Generieren",
-                "en": "An editorial policy, not free-form generation"
+                "de": "Ein Prompt, der Julias Tonfall exakt abbildet",
+                "en": "A prompt that mirrors Julia's tone exactly"
               },
               "text": {
-                "de": "Gemini verfasst den Artikeltext nicht frei, sondern nach einer vorab festgelegten redaktionellen Richtlinie (Tonfall, Länge, was ausgelassen wird), damit das Ergebnis konsistent bleibt und nicht von Meldung zu Meldung im Stil schwankt. Diese Richtlinie ist der eigentliche Qualitätsfilter, das Modell liefert nur die Ausführung innerhalb fester Grenzen.",
-                "en": "Gemini doesn't write the copy freely, it follows a pre-defined editorial policy (tone, length, what to leave out), so the output stays consistent instead of drifting in style from story to story. That policy is the real quality filter, the model only handles execution within fixed boundaries."
+                "de": "Claude generiert Antworten über einen eigens auf Julias Persönlichkeit und Sprachstil trainierten Prompt, nicht über eine allgemeine Antwortvorlage. Die Anforderung ist höher als beim Chelsea Bot, dort spreche ich in meiner eigenen, bereits vorhandenen Stimme, hier muss eine vollständig konstruierte Identität konsistent bleiben.",
+                "en": "Claude generates replies through a prompt specifically trained on Julia's personality and speech style, not a general-purpose reply template. The bar here is higher than for the Chelsea Bot, there I'm speaking in my own already-existing voice, here a fully constructed identity has to stay consistent."
               },
               "chips": [
-                "Gemini API",
-                "Editorial Policy"
+                "Claude API",
+                "Persona Prompting"
               ]
             },
             {
-              "id": "Track 04 · Design Engine",
+              "id": "Track 05 · Begrenzung",
               "title": {
-                "de": "Ein eigener Template-Engine statt Text-auf-Bild",
-                "en": "A custom template engine instead of text-on-image"
+                "de": "Maximal drei Antworten pro Durchlauf",
+                "en": "A maximum of three replies per run"
               },
               "text": {
-                "de": "Statt Text simpel über ein Hintergrundbild zu legen, läuft jede Meldung durch einen selbst gebauten Python-Engine, der den Text in ein vordefiniertes visuelles Layout einsetzt, inklusive Typografie, Hierarchie und Markenfarben. Der Unterschied ist sichtbar: das Ergebnis sieht aus wie eine von Hand in Photoshop gestaltete Grafik, nicht wie automatisch generierter Text auf einem Foto.",
-                "en": "Instead of simply overlaying text on a background image, every story runs through a custom-built Python engine that places the text into a predefined visual layout, including typography, hierarchy and brand colors. The difference is visible: the result looks like a graphic hand-designed in Photoshop, not like auto-generated text dropped on a photo."
+                "de": "Die Obergrenze von drei Antworten pro Lauf ist enger gesetzt als beim Chelsea Bot, weil Julias Konto kleiner ist und ein plötzlicher Schwall identisch klingender Antworten schneller auffallen und unnatürlich wirken würde. Lieber häufigere, kleine Durchläufe als ein einzelner großer, der die Illusion einer echten Person riskiert.",
+                "en": "The cap of three replies per run is set tighter than on the Chelsea Bot, because Julia's account is smaller and a sudden burst of identical-sounding replies would stand out faster and read as unnatural. Frequent small runs are preferable to one large run that risks the illusion of a real person."
               },
               "chips": [
-                "Python",
-                "Custom Template Engine"
-              ]
-            },
-            {
-              "id": "Track 05 · Veröffentlichung",
-              "title": {
-                "de": "Automatische Veröffentlichung auf Telegram",
-                "en": "Automatic publishing to Telegram"
-              },
-              "text": {
-                "de": "Das fertige Design wird über die Telegram API direkt veröffentlicht, ohne weiteren manuellen Schritt. Telegram wurde als Kanal gewählt, weil das Publikum dort Nachrichtenupdates in Echtzeit erwartet, eine Verzögerung durch manuelles Posten würde den eigentlichen Vorteil (Aktualität) wieder aufheben.",
-                "en": "The finished design publishes directly through the Telegram API, no further manual step needed. Telegram was chosen as the channel because that audience expects real-time news updates, any delay from manual posting would cancel out the actual advantage of automation, which is timeliness."
-              },
-              "chips": [
-                "Telegram API"
+                "Rate Limiting",
+                "3 Replies per Run"
               ]
             }
           ]
@@ -1168,12 +956,12 @@
         {
           "id": "chelsea-bot",
           "title": {
-            "de": "Chelsea Bot",
-            "en": "Chelsea Bot"
+            "de": "Facebook-Kommentare",
+            "en": "Facebook comments"
           },
           "summary": {
-            "de": "Ein Interaktions-Bot, kein Publishing-Bot: beantwortet automatisch Kommentare auf der Facebook-Seite zu Chelsea- und Fußballinhalten, in meiner eigenen Stimme als Fan und Analyst, mit fester Obergrenze pro Lauf gegen Spam-Verhalten.",
-            "en": "An interaction bot, not a publishing bot: automatically replies to comments on the Facebook page for Chelsea and football content, in my own voice as a fan and analyst, with a hard cap per run against spam-like behavior."
+            "de": "Für meinen Fußballkanal habe ich Antworten auf Kommentare automatisiert.",
+            "en": "I automated comment replies for my football page."
           },
           "cover": "assets/uploads/gallery/automation/cover-chelsea-bot.jpg",
           "chips": [
@@ -1183,8 +971,8 @@
             "Facebook API"
           ],
           "body": {
-            "de": "Wie der News Bot ein Hobbyprojekt aus Zeitgründen entstanden, nicht als kommerzielle Dienstleistung.",
-            "en": "Like the News Bot, born out of a hobby and a time constraint, not a commercial service."
+            "de": "Der Workflow reagiert auf bestehende Diskussionen und erstellt keine eigenen Beiträge.",
+            "en": "I limited the workflow to existing discussions so that replies stay separate from new posts."
           },
           "gallery": [
             {
@@ -1272,107 +1060,108 @@
           ]
         },
         {
-          "id": "julia-kallas-bot",
+          "id": "chelsea-news-bot",
           "title": {
-            "de": "Julia Kallas Bot",
-            "en": "Julia Kallas Bot"
+            "de": "Chelsea-Nachrichten",
+            "en": "Chelsea news"
           },
           "summary": {
-            "de": "Der Interaktions-Layer für die KI-Persona Julia Kallas: beantwortet automatisch Kommentare und Nachrichten auf Instagram, exakt in Julias Stimme und Persönlichkeit, mit fester Obergrenze pro Lauf, damit die Illusion konsistent bleibt.",
-            "en": "The interaction layer for the AI persona Julia Kallas: automatically replies to comments and messages on Instagram, exactly in Julia's voice and personality, with a fixed cap per run to keep the illusion consistent."
+            "de": "Ein eigener Workflow für Fußballmeldungen aus mehreren Quellen.",
+            "en": "A personal workflow for football news from multiple sources."
           },
-          "cover": "assets/uploads/gallery/automation/cover-julia-kallas-bot.jpg",
+          "cover": "assets/uploads/gallery/automation/cover-chelsea-news-bot.jpg",
           "chips": [
             "n8n",
-            "Claude API",
+            "Gemini API",
+            "Python",
             "Google Sheets",
-            "Instagram API"
+            "Telegram API"
           ],
           "body": {
-            "de": "Direkt verbunden mit dem Julia-Kallas-Projekt im AI-Bereich: dieselbe Persona, jetzt mit einem System, das sie rund um die Uhr am Leben hält.",
-            "en": "Directly tied to the Julia Kallas project in the AI section: the same persona, now with a system that keeps her alive around the clock."
+            "de": "Um Meldungen einheitlich aufzubereiten, verbinde ich die Quellenauswahl mit einer Vorlage für Text und Bild.",
+            "en": "I connected source selection to a reusable text and image layout to give stories a consistent format."
           },
           "gallery": [
             {
-              "src": "assets/uploads/gallery/automation/IG.jpg",
+              "src": "assets/uploads/gallery/automation/news.jpg",
               "ar": "wide",
               "size": "full"
             }
           ],
           "tracks": [
             {
-              "id": "Track 01 · Warum dieser Bot existiert",
+              "id": "Track 01 · Problem",
               "title": {
-                "de": "Eine virtuelle Persona braucht konsistente Interaktion",
-                "en": "A virtual persona needs consistent interaction"
+                "de": "Warum Automatisierung statt manuellem Publishing",
+                "en": "Why automation instead of manual publishing"
               },
               "text": {
-                "de": "Julia Kallas ist eine vollständig KI-produzierte Persona, ihre Glaubwürdigkeit hängt davon ab, dass jede Interaktion zu ihrer Identität passt. Eine erkennbar generische oder kühle automatische Antwort würde die Illusion sofort durchbrechen, deshalb ist dieser Bot kein einfacher Auto-Responder, sondern ein eigens auf Julias Charakter trainiertes System.",
-                "en": "Julia Kallas is a fully AI-produced persona, her credibility depends on every interaction matching her identity. A visibly generic or cold automated reply would break the illusion immediately, which is why this bot isn't a simple auto-responder, it's a system specifically trained on Julia's character."
+                "de": "Acht Nachrichtenquellen gleichzeitig zu verfolgen (football.london, Sky Sports, The Guardian, ESPN und weitere), Artikel zu verfassen, ein Bild zu gestalten und es zu veröffentlichen, hat manuell pro Meldung deutlich zu lange gedauert, und war nicht rund um die Uhr leistbar. Der Bot übernimmt genau diese Kette, damit Veröffentlichungen schneller und regelmäßiger erscheinen, ohne dass ich ständig erreichbar sein muss.",
+                "en": "Tracking eight news sources at once (football.london, Sky Sports, The Guardian, ESPN and others), writing the copy, designing the image and publishing it manually took far too long per story, and wasn't sustainable around the clock. The bot takes over exactly that chain, so posts go out faster and more consistently without me needing to be available at all hours."
               },
               "chips": [
-                "AI Persona",
-                "Brand Consistency"
+                "8 Sources",
+                "Time Savings"
               ]
             },
             {
-              "id": "Track 02 · Erfassung",
+              "id": "Track 02 · Aufnahme & Dedupe",
               "title": {
-                "de": "Überwachung neuer Beiträge und Kommentare",
-                "en": "Monitoring new posts and comments"
+                "de": "Mehrquellen-Erfassung und Duplikat-Schutz",
+                "en": "Multi-source intake and duplicate protection"
               },
               "text": {
-                "de": "Der Bot überwacht laufend Julias Instagram-Konto auf neue Medien und neue Kommentare, statt einmalig zu prüfen, weil Interaktionen über den Tag verteilt eintreffen und zeitnahe Antworten für die Wahrnehmung von Lebendigkeit entscheidend sind.",
-                "en": "The bot continuously monitors Julia's Instagram account for new media and new comments, rather than checking once, because interactions arrive spread across the day and timely replies are what makes the persona feel alive rather than scripted."
+                "de": "n8n fragt alle acht Quellen parallel ab statt sequenziell, das hält die Latenz zwischen Veröffentlichung und Erfassung niedrig. Jede neue Meldung wird gegen ein Verlaufsprotokoll in Google Sheets geprüft, bevor sie weiterverarbeitet wird, ohne diesen Schritt würde dieselbe Nachricht von mehreren Quellen mehrfach veröffentlicht werden, was Glaubwürdigkeit kostet.",
+                "en": "n8n polls all eight sources in parallel rather than sequentially, which keeps the lag between a story breaking and the bot catching it low. Every new story gets checked against a history log in Google Sheets before moving forward, without that step the same story picked up from multiple sources would get posted multiple times, which costs credibility."
               },
               "chips": [
-                "Instagram API",
-                "Continuous Monitoring"
-              ]
-            },
-            {
-              "id": "Track 03 · Vermeidung von Wiederholung",
-              "title": {
-                "de": "Abgleich gegen den Antwortverlauf",
-                "en": "Checking against the reply history"
-              },
-              "text": {
-                "de": "Jeder neue Kommentar wird gegen ein in Google Sheets gespeichertes Verlaufsprotokoll abgeglichen, bevor eine Antwort generiert wird. Ohne diesen Schritt würde derselbe Kommentar bei mehreren Durchläufen wiederholt beantwortet, was sofort als automatisiert und damit unglaubwürdig auffallen würde.",
-                "en": "Every new comment gets checked against a history log stored in Google Sheets before a reply is generated. Without that step the same comment would get answered repeatedly across multiple runs, which would immediately read as automated and break the persona's credibility."
-              },
-              "chips": [
+                "n8n",
                 "Google Sheets",
                 "Deduplication"
               ]
             },
             {
-              "id": "Track 04 · Charaktertreue Antworten",
+              "id": "Track 03 · Textproduktion",
               "title": {
-                "de": "Ein Prompt, der Julias Tonfall exakt abbildet",
-                "en": "A prompt that mirrors Julia's tone exactly"
+                "de": "Redaktionelle Richtlinie statt freiem Generieren",
+                "en": "An editorial policy, not free-form generation"
               },
               "text": {
-                "de": "Claude generiert Antworten über einen eigens auf Julias Persönlichkeit und Sprachstil trainierten Prompt, nicht über eine allgemeine Antwortvorlage. Die Anforderung ist höher als beim Chelsea Bot, dort spreche ich in meiner eigenen, bereits vorhandenen Stimme, hier muss eine vollständig konstruierte Identität konsistent bleiben.",
-                "en": "Claude generates replies through a prompt specifically trained on Julia's personality and speech style, not a general-purpose reply template. The bar here is higher than for the Chelsea Bot, there I'm speaking in my own already-existing voice, here a fully constructed identity has to stay consistent."
+                "de": "Gemini verfasst den Artikeltext nicht frei, sondern nach einer vorab festgelegten redaktionellen Richtlinie (Tonfall, Länge, was ausgelassen wird), damit das Ergebnis konsistent bleibt und nicht von Meldung zu Meldung im Stil schwankt. Diese Richtlinie ist der eigentliche Qualitätsfilter, das Modell liefert nur die Ausführung innerhalb fester Grenzen.",
+                "en": "Gemini doesn't write the copy freely, it follows a pre-defined editorial policy (tone, length, what to leave out), so the output stays consistent instead of drifting in style from story to story. That policy is the real quality filter, the model only handles execution within fixed boundaries."
               },
               "chips": [
-                "Claude API",
-                "Persona Prompting"
+                "Gemini API",
+                "Editorial Policy"
               ]
             },
             {
-              "id": "Track 05 · Begrenzung",
+              "id": "Track 04 · Design Engine",
               "title": {
-                "de": "Maximal drei Antworten pro Durchlauf",
-                "en": "A maximum of three replies per run"
+                "de": "Ein eigener Template-Engine statt Text-auf-Bild",
+                "en": "A custom template engine instead of text-on-image"
               },
               "text": {
-                "de": "Die Obergrenze von drei Antworten pro Lauf ist enger gesetzt als beim Chelsea Bot, weil Julias Konto kleiner ist und ein plötzlicher Schwall identisch klingender Antworten schneller auffallen und unnatürlich wirken würde. Lieber häufigere, kleine Durchläufe als ein einzelner großer, der die Illusion einer echten Person riskiert.",
-                "en": "The cap of three replies per run is set tighter than on the Chelsea Bot, because Julia's account is smaller and a sudden burst of identical-sounding replies would stand out faster and read as unnatural. Frequent small runs are preferable to one large run that risks the illusion of a real person."
+                "de": "Statt Text simpel über ein Hintergrundbild zu legen, läuft jede Meldung durch einen selbst gebauten Python-Engine, der den Text in ein vordefiniertes visuelles Layout einsetzt, inklusive Typografie, Hierarchie und Markenfarben. Der Unterschied ist sichtbar: das Ergebnis sieht aus wie eine von Hand in Photoshop gestaltete Grafik, nicht wie automatisch generierter Text auf einem Foto.",
+                "en": "Instead of simply overlaying text on a background image, every story runs through a custom-built Python engine that places the text into a predefined visual layout, including typography, hierarchy and brand colors. The difference is visible: the result looks like a graphic hand-designed in Photoshop, not like auto-generated text dropped on a photo."
               },
               "chips": [
-                "Rate Limiting",
-                "3 Replies per Run"
+                "Python",
+                "Custom Template Engine"
+              ]
+            },
+            {
+              "id": "Track 05 · Veröffentlichung",
+              "title": {
+                "de": "Automatische Veröffentlichung auf Telegram",
+                "en": "Automatic publishing to Telegram"
+              },
+              "text": {
+                "de": "Das fertige Design wird über die Telegram API direkt veröffentlicht, ohne weiteren manuellen Schritt. Telegram wurde als Kanal gewählt, weil das Publikum dort Nachrichtenupdates in Echtzeit erwartet, eine Verzögerung durch manuelles Posten würde den eigentlichen Vorteil (Aktualität) wieder aufheben.",
+                "en": "The finished design publishes directly through the Telegram API, no further manual step needed. Telegram was chosen as the channel because that audience expects real-time news updates, any delay from manual posting would cancel out the actual advantage of automation, which is timeliness."
+              },
+              "chips": [
+                "Telegram API"
               ]
             }
           ]
@@ -1380,352 +1169,506 @@
       ]
     },
     {
-      "id": "football",
-      "eyebrow": {
-        "de": "05 · Proof · Reichweite",
-        "en": "05 · Proof · Reach"
-      },
+      "id": "design",
       "title": {
-        "de": "Eigenprojekte · Football Content",
-        "en": "Personal Projects · Football Content"
+        "de": "Grafik- und Mediendesign",
+        "en": "Graphic & Media Design"
       },
-      "intro": {
-        "de": "Seit Jahren produziere ich arabischsprachigen Fußball-Content in dokumentarischer Qualität: Skript, Schnitt, Thumbnails, Animationen und Publishing, alles aus einer Hand. Mein laufender Praxisbeweis für Full-Stack-Produktion mit Millionenreichweite.",
-        "en": "For years I have produced Arabic-language football content in documentary quality: script, edit, thumbnails, animations and publishing, all from one pair of hands. My ongoing real-world proof of full-stack production with reach in the millions."
-      },
+      "eyebrow": "03",
       "items": [
         {
-          "id": "color-grading",
+          "id": "cheetos-chips",
           "title": {
-            "de": "Farbkorrektur: Von Sony S-Log3 zum fertigen Look",
-            "en": "Color Grading: From Sony S-Log3 to the Finished Look"
+            "de": "Eine Marke, drei Sorten",
+            "en": "One snack brand, three flavours"
           },
           "summary": {
-            "de": "Ein Vorher/Nachher-Vergleich derselben Aufnahme: rohes S-Log3-Footage einer Sony-Kamera gegenüber dem fertig gegradeten Ergebnis in Premiere Pro. Bewege den Regler, um den Unterschied direkt zu sehen.",
-            "en": "A before/after comparison of the same shot: raw S-Log3 footage from a Sony camera against the finished, graded result in Premiere Pro. Drag the slider to see the difference directly."
+            "de": "Für eine Chipsserie habe ich ein Hauptlogo, Sortenzeichen und drei Verpackungen gestaltet.",
+            "en": "I designed a master logo, supporting marks and three packs for a snack range."
           },
-          "cover": "assets/uploads/gallery/football-colorgrade/cover-color-grading.jpg",
+          "cover": "assets/uploads/gallery/cheetos-chips/Pizza.png",
           "chips": [
-            "Sony S-Log3",
-            "Premiere Pro",
-            "Lumetri Color",
-            "Color Science",
-            "Lighting Design"
+            "Illustrator",
+            "Photoshop",
+            "Brand Identity",
+            "Packaging",
+            "Social Media"
           ],
           "body": {
-            "de": "Hinweis: Dieses Projekt ist keine kommerzielle Dienstleistung, sondern ein persönliches Hobby. Ich drehe und schneide Fußballinhalte in meiner Freizeit, weil ich Content-Produktion liebe, nicht als Geschäft. Jede Entscheidung unten ist technisch begründet, keine ist willkürlich.",
-            "en": "Note: this project is not a commercial service, it's a personal hobby. I shoot and edit football content in my free time because I love content production, not as a business. Every decision below is technically grounded, none of it is arbitrary."
+            "de": "Die Sorten müssen im Regal unterscheidbar bleiben. Das Hauptlogo verbindet die Serie, während eigene Schriftzüge und Farben Pizza, Zwiebel und die scharfe Variante kennzeichnen.",
+            "en": "Shoppers need to tell the flavours apart. I kept the master mark in place and changed the lettering and colours for pizza, onion and the spicy variety."
           },
+          "gallery": [
+            {
+              "src": "assets/uploads/gallery/cheetos-chips/Cheetos_package_Preview.jpg",
+              "ar": "4:3",
+              "size": "full"
+            },
+            {
+              "src": "assets/uploads/gallery/cheetos-chips/TeuflischScharf.png",
+              "ar": "1:1",
+              "size": "1"
+            },
+            {
+              "src": "assets/uploads/gallery/cheetos-chips/Zwiebel.png",
+              "ar": "1:1",
+              "size": "1"
+            }
+          ],
           "tracks": [
             {
-              "id": "Track 01 · Aufnahme",
+              "id": "Track 01 · Brief",
               "title": {
-                "de": "Warum S-Log3 statt eines normalen Profils",
-                "en": "Why S-Log3 instead of a standard profile"
+                "de": "Auftrag und Struktur",
+                "en": "Brief and structure"
               },
               "text": {
-                "de": "S-Log3 ist ein logarithmisches Gammaprofil von Sony, das den vollen Dynamikumfang des Sensors (rund 14+ Blendenstufen) in die Aufnahme presst, statt ihn wie ein Standardprofil schon im Rec.709-Kontrast \"wegzuschneiden\". Der Trade-off: das Rohbild sieht flach und blass aus, fast grau. Genau das ist beabsichtigt, denn jede Information, die in der Aufnahme steckt, bleibt für die Farbkorrektur verfügbar. Wer stattdessen mit einem fertigen Bildprofil dreht, hat in den Schatten und Lichtern oft schon Information verloren, bevor die Bearbeitung überhaupt beginnt.",
-                "en": "S-Log3 is a logarithmic gamma profile from Sony that compresses the sensor's full dynamic range (roughly 14+ stops) into the recording, instead of crushing it into Rec.709 contrast in-camera like a standard picture profile would. The trade-off: the raw image looks flat and pale, almost gray. That's intentional — every bit of information the sensor captured stays available for grading. Shooting with a baked-in picture profile instead often means losing detail in the shadows and highlights before editing has even started."
+                "de": "Master-Logo für die Dachmarke plus eigenständige Sub-Logos für drei Geschmacksrichtungen, jede mit eigener visueller Persönlichkeit innerhalb derselben Markenfamilie, ohne die Wiedererkennung der Hauptmarke zu verlieren.",
+                "en": "A master logo for the umbrella brand plus standalone sub-logos for three flavors, each with its own visual personality within the same brand family, without losing recognition of the main brand."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 02 · Sub-Logos",
+              "title": {
+                "de": "Drei Geschmackswelten",
+                "en": "Three flavor worlds"
+              },
+              "text": {
+                "de": "Pizza bekam ein freches Mashup-Maskottchen in Rot und Gold, verspielt und einladend. Teuflisch Scharf nutzt einen Teufel-Charakter in Blau-Schwarz mit Feuerrot, klar als Schärfe-Warnung lesbar. Zwiebel bricht bewusst mit dem Comic-Stil: ein Samurai-Zwiebel-Charakter in Gelb-Grün, ernster im Ton.",
+                "en": "Pizza got a playful mashup mascot in red and gold, fun and inviting. Teuflisch Scharf (Devilishly Hot) uses a devil character in blue-black with fiery red, reading clearly as a heat warning. Zwiebel (Onion) deliberately breaks from the comic style: a samurai onion character in yellow-green, more serious in tone."
               },
               "chips": [
-                "Sony S-Log3",
-                "Dynamic Range"
+                "Illustrator"
               ]
             },
             {
-              "id": "Track 02 · Kameraeinstellungen",
+              "id": "Track 03 · Verpackung",
               "title": {
-                "de": "Belichtung, Blende und Framerate bewusst gewählt",
-                "en": "Exposure, aperture and frame rate, chosen deliberately"
+                "de": "Tüten-Design",
+                "en": "Bag packaging"
               },
               "text": {
-                "de": "Bei Log-Material wird bewusst etwas überbelichtet (\"expose to the right\"), weil Log-Kurven in den Schatten stärker rauschen als in den Lichtern, das Rauschen lässt sich in der Post leichter aus überbelichteten als aus unterbelichteten Bereichen entfernen. Die Blende steuert dabei die Schärfentiefe: eine offenere Blende isoliert die Person im Vordergrund von einem unscharfen Hintergrund, was bei Interviewaufnahmen im Freien hilft, visuelle Unruhe zu reduzieren. Die Framerate richtet sich nach dem Verwendungszweck: 25 oder 50 fps für die übliche europäische Bildwiederholrate, höhere Werte nur, wenn eine Zeitlupe geplant ist, da unnötig hohe Framerates ohne Bedarf nur Speicherplatz und Schärfe (durch kürzere Verschlusszeiten) kosten.",
-                "en": "With Log footage, you deliberately overexpose a touch (\"expose to the right\"), because Log curves carry more noise in the shadows than in the highlights, and noise is far easier to clean out of overexposed footage than underexposed footage in post. Aperture controls depth of field: a wider aperture isolates the subject from a soft background, which helps reduce visual clutter on outdoor interview shots. Frame rate is chosen by intended use: 25 or 50fps for standard European playback, higher only when a slow-motion shot is planned, since unnecessarily high frame rates only cost storage and sharpness (through shorter shutter speeds) without benefit."
+                "de": "Vollständiges Verpackungsdesign jeder Tüte inklusive Markenführung, Geschmacksangabe und Produktillustration, abgestimmt auf die jeweilige Geschmackswelt.",
+                "en": "Full packaging design for each bag including brand lockup, flavor callout and product illustration, matched to its flavor world."
               },
               "chips": [
-                "Aperture",
-                "Frame Rate",
-                "Exposure"
+                "Illustrator",
+                "Photoshop"
               ]
             },
             {
-              "id": "Track 03 · Lichtsetzung",
+              "id": "Track 04 · Inszenierung",
               "title": {
-                "de": "Key Light, Fill Light und das Mischen von Tageslicht mit Kunstlicht",
-                "en": "Key light, fill light, and mixing daylight with artificial light"
+                "de": "Social-Media-Composings",
+                "en": "Social media composites"
               },
               "text": {
-                "de": "Das Key Light ist die Hauptlichtquelle, die Form und Kontrast im Gesicht definiert, bei Außenaufnahmen ist das oft die Sonne selbst oder ein Reflektor, der sie lenkt. Das Fill Light gleicht die Schatten aus, die das Key Light wirft, ohne sie ganz zu beseitigen, sonst wirkt das Bild flach. Schwieriger wird es, wenn Tageslicht (ca. 5600K, bläulich) mit künstlichem Licht (oft 3200K, warm) im selben Bild gemischt wird: ohne Abgleich entstehen Farbstiche, ein Gesicht kann auf einer Seite warm und auf der anderen kühl wirken. Die Lösung ist entweder, beide Lichtquellen auf dieselbe Farbtemperatur zu bringen (z. B. mit Farbfolien vor einer Kunstlichtquelle), oder den Unterschied bewusst als Stilmittel zu nutzen und ihn erst in der Farbkorrektur gezielt auszugleichen oder zu verstärken.",
-                "en": "Key light is the main light source shaping the contrast and form on a face, on outdoor shoots that's often the sun itself or a reflector redirecting it. Fill light softens the shadows the key light casts without removing them entirely, otherwise the image goes flat. The harder part is mixing daylight (around 5600K, cool/blue) with artificial light (often 3200K, warm) in the same frame: left unmatched, this creates color casts, a face can look warm on one side and cool on the other. The fix is either to bring both sources to the same color temperature (gel filters on the artificial source, for instance), or to use the mismatch deliberately as a style choice and balance or amplify it intentionally later in the grade."
+                "de": "Freistellen der fertigen Tüten und Compositing in realistische, zur Geschmacksrichtung passende Umgebungen (Pizzeria-Holzofen, Flammen und Chili, Zwiebelschneidebrett), fertig zum direkten Posten.",
+                "en": "Cutting out the finished bags and compositing them into realistic, flavor-matched environments (a wood-fired pizzeria, flames and chili, an onion cutting board), ready to post directly."
               },
               "chips": [
-                "Key Light",
-                "Fill Light",
-                "Color Temperature"
-              ]
-            },
-            {
-              "id": "Track 04 · Color Science",
-              "title": {
-                "de": "Warum Color Science mehr ist als \"schöner machen\"",
-                "en": "Why color science is more than just \"making it pretty\""
-              },
-              "text": {
-                "de": "Color Science beschreibt, wie eine Kamera Licht in Farbwerte übersetzt, jeder Sensor und jedes Log-Profil hat eine eigene Farbcharakteristik. Der erste Schritt in der Bearbeitung ist deshalb nie der kreative Look, sondern die technische Normalisierung: ein LUT (Lookup Table), der für genau dieses Kameraprofil gebaut ist, übersetzt das Log-Signal zurück in einen realistischen, ausgewogenen Ausgangspunkt. Erst danach beginnt das eigentliche Grading, die kreative Entscheidung über Stimmung, Kontrast und Farbtonalität, weil sie auf einer technisch korrekten Basis aufbaut statt auf einem zufällig wirkenden Rohbild.",
-                "en": "Color science describes how a camera translates light into color values, every sensor and every Log profile has its own color character. The first step in editing is therefore never the creative look, it's technical normalization: a LUT (lookup table) built specifically for that camera profile translates the Log signal back into a realistic, balanced starting point. Only after that does the actual grading begin, the creative decision about mood, contrast and color tonality, because it's built on a technically correct base instead of a randomly flat raw image."
-              },
-              "chips": [
-                "LUT",
-                "Lumetri Color"
-              ]
-            },
-            {
-              "id": "Track 05 · Grading",
-              "title": {
-                "de": "Vom flachen Log-Bild zum fertigen Look in Premiere Pro",
-                "en": "From flat Log image to finished look in Premiere Pro"
-              },
-              "text": {
-                "de": "In Premiere Pro läuft die Korrektur in Lumetri Color in klarer Reihenfolge: zuerst die technische Basiskorrektur (Weißabgleich, Belichtung, Kontrast über die Kurven), dann die kreative Schicht (Farbräder für Schatten/Mitten/Lichter, Sättigung, Vignette). Hautton bleibt dabei die wichtigste Referenz, jede Korrektur wird gegen einen natürlich wirkenden Hautton geprüft, denn ein Zuschauer erkennt einen falschen Hautton sofort, selbst ohne die Abweichung benennen zu können. Das Ergebnis im Vergleichsregler oben ist genau dieser Prozess in einem Schritt sichtbar gemacht: ein Bild, das im Rohzustand absichtlich \"langweilig\" aussieht, und ein Bild, das gezielt zu einem fertigen, konsistenten Look geführt wurde.",
-                "en": "In Premiere Pro the correction runs through Lumetri Color in a clear order: first the technical base correction (white balance, exposure, contrast via the curves), then the creative layer (color wheels for shadows/mids/highlights, saturation, vignette). Skin tone stays the most important reference throughout, every correction gets checked against a natural-looking skin tone, because a viewer spots a wrong skin tone instantly even without being able to name what's off. The slider above makes that exact process visible in one step: an image that's deliberately \"boring\" in its raw state, and an image that's been deliberately carried to a finished, consistent look."
-              },
-              "chips": [
-                "Premiere Pro",
-                "Lumetri Color",
-                "Skin Tone"
+                "Photoshop"
               ]
             }
           ]
         },
         {
-          "id": "football-youtube",
+          "id": "passion-cafe",
           "title": {
-            "de": "YouTube-Analysen · Taktische Breakdowns",
-            "en": "YouTube Breakdowns · Tactical Analysis"
+            "de": "Passion Cafe",
+            "en": "Passion Cafe"
           },
           "summary": {
-            "de": "Arabischsprachige Fußball-Analyse im Querformat: Recherche, Skript, Schnitt, Thumbnail und Veröffentlichung, alles aus einer Hand. Ein Hobbyprojekt, das ich in meiner Freizeit produziere, weil ich Content-Erstellung liebe, nicht als Geschäft.",
-            "en": "Arabic-language football analysis in widescreen format: research, script, edit, thumbnail and publishing, all from one pair of hands. A hobby project I produce in my free time because I love content creation, not as a business."
+            "de": "Ein eigenständiger Markenauftritt für eine Spezialitätenrösterei.",
+            "en": "A visual identity for a specialty coffee roastery."
           },
-          "cover": "assets/uploads/gallery/football-colorgrade/cover-youtube-analytics.jpg",
+          "cover": "assets/uploads/passioncafe-brand-cover.png",
           "chips": [
-            "YouTube",
-            "Premiere Pro",
-            "After Effects",
-            "Analytics"
+            "Illustrator",
+            "Photoshop",
+            "Brand Identity",
+            "Packaging"
           ],
           "body": {
-            "de": "Beispiel: eine Halbzeitbilanz zum Chelsea-Transferfenster, mit derselben dokumentarischen Sorgfalt produziert wie jede andere Episode.",
-            "en": "Example: a mid-season review of Chelsea's transfer window, produced with the same documentary-level care as every other episode."
-          },
-          "video": "https://www.youtube.com/embed/JZPRQQ6n7Y8",
-          "link": {
-            "url": "https://www.youtube.com/@saleem.rishah",
-            "label_de": "YouTube @saleem.rishah ↗",
-            "label_en": "YouTube @saleem.rishah ↗"
+            "de": "Auf einem schmalen Becher bleibt wenig Platz. Ich habe Bildzeichen, Schrift und Farbpalette aufeinander abgestimmt und das Zusammenspiel auf zwei Bechern gezeigt.",
+            "en": "A narrow cup leaves little room for a brand. I designed the mark, typography and palette together and showed how they work across two cup designs."
           },
           "tracks": [
             {
-              "id": "Track 01 · Format",
+              "id": "Track 01 · Brief",
               "title": {
-                "de": "Warum Querformat und warum Arabisch",
-                "en": "Why widescreen, and why Arabic"
+                "de": "Auftrag und Zielsetzung",
+                "en": "Brief and objective"
               },
               "text": {
-                "de": "Das Querformat 16:9 ist die native Auflösung für YouTube-Wiedergabe auf TV, Desktop und in der mobilen App im Querformat, dort findet Langform-Sehverhalten überwiegend statt. Die Sprache Arabisch ist keine Lokalisierungsentscheidung, sondern die Zielgruppe selbst: arabischsprachige Chelsea- und Premier-League-Fans, eine Community mit hoher Wiedergabedauer für taktische Tiefenanalyse, aber wenig vergleichbarem Angebot in dieser Qualität und Sprache.",
-                "en": "Widescreen 16:9 is the native resolution for YouTube playback on TV, desktop, and the mobile app in landscape, where long-form viewing behavior mostly happens. Arabic isn't a localization choice, it's the audience itself: Arabic-speaking Chelsea and Premier League fans, a community with high watch-time appetite for tactical deep-dives but comparatively little supply at this quality and in this language."
+                "de": "Vollständige visuelle Identität für eine Spezialitätenrösterei, gedacht für Kaffeekenner statt Massenpublikum, mit Anspruch auf handwerkliche Glaubwürdigkeit statt Kaffeehaus-Klischee.",
+                "en": "A complete visual identity for a specialty coffee roastery, built for connoisseurs rather than a mass audience, aiming for craft credibility instead of coffee-house cliche."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 02 · Konzept",
+              "title": {
+                "de": "Monogramm-Entwicklung",
+                "en": "Monogram development"
+              },
+              "text": {
+                "de": "Das P verschmilzt auf raffinierte Weise mit der Silhouette einer dampfenden Tasse und organischen Bohnenformen zu einem einzigen, eindeutigen Bildzeichen.",
+                "en": "The P fuses, in a refined way, with the silhouette of a steaming cup and organic bean shapes into a single, unmistakable mark."
               },
               "chips": [
-                "16:9",
-                "Audience"
+                "Illustrator"
               ]
             },
             {
-              "id": "Track 02 · Technische Specs",
+              "id": "Track 03 · Farbe & Typografie",
               "title": {
-                "de": "Auflösung, Framerate und Audio nach YouTube-Vorgaben",
-                "en": "Resolution, frame rate and audio to YouTube spec"
+                "de": "Palette und Schriftsystem",
+                "en": "Palette and type system"
               },
               "text": {
-                "de": "Export erfolgt in 1080p (oder 4K bei Bedarf) mit H.264, 25 oder 50 fps passend zur Quellaufnahme, da ein Framerate-Wechsel in der Post zu Ruckeln oder unnötigem Interpolations-Artefakt führt. Audio wird auf -14 LUFS normalisiert, dem von YouTube verwendeten Referenzwert, damit die Lautstärke nicht automatisch abgesenkt wird und im Vergleich zu anderen Kanälen konsistent bleibt. Das Thumbnail wird separat in 1280×720 exportiert, hochkontrastig und mit großer, gut lesbarer Typografie, weil es auf kleinen mobilen Vorschaubildern funktionieren muss.",
-                "en": "Export runs at 1080p (or 4K when warranted) in H.264, 25 or 50fps matching the source footage, because changing frame rate in post causes stutter or unnecessary interpolation artifacts. Audio is normalized to -14 LUFS, YouTube's reference loudness target, so the platform doesn't auto-duck the volume and it stays consistent against other channels. The thumbnail is exported separately at 1280×720, high-contrast with large, legible type, because it has to read clearly at small mobile preview sizes."
+                "de": "Bewusst reduzierte, monochrome braune Palette für die Röststufen, kombiniert mit einer eleganten Serifenschrift für Wärme und Verwurzelung in der Kaffeekultur.",
+                "en": "A deliberately restrained, monochrome brown palette for the roast levels, paired with an elegant serif typeface for warmth and roots in coffee culture."
               },
-              "chips": [
-                "1080p/4K",
-                "-14 LUFS",
-                "Thumbnail 1280×720"
-              ]
+              "chips": []
             },
             {
-              "id": "Track 03 · Struktur & Retention",
+              "id": "Track 04 · Anwendung",
               "title": {
-                "de": "Aufbau für Verweildauer, nicht nur für den Klick",
-                "en": "Structure built for retention, not just the click"
+                "de": "Skalierung auf Produkten",
+                "en": "Scaling across products"
               },
               "text": {
-                "de": "Die ersten 15 Sekunden enthalten immer den stärksten Aussagepunkt der Episode (den sogenannten Hook), weil YouTube Analytics zeigt, dass der größte Zuschauerabfall in genau diesem Fenster passiert. Danach folgt eine klare Kapitelstruktur, jedes Kapitel beantwortet eine einzelne, im Titel angedeutete Frage, statt offen zu mäandern. Über YouTube Studio wird die Audience-Retention-Kurve jeder Episode geprüft: Einbrüche an bestimmten Zeitstempeln zeigen, welche Abschnitte zu lang oder zu redundant waren, und fließen direkt in den Schnitt der nächsten Episode ein.",
-                "en": "The first 15 seconds always carry the episode's strongest point (the hook), because YouTube Analytics consistently shows the steepest audience drop happens exactly in that window. After that comes a clear chapter structure, each chapter answers one specific question hinted at in the title, instead of wandering openly. The audience retention curve for every episode gets checked in YouTube Studio: drops at specific timestamps reveal which sections ran too long or felt redundant, and that directly informs how the next episode gets cut."
+                "de": "Test und Feinschliff des Logos auf Tassen, Verpackungen und Ladenfronten, damit Linienführung im Kleinen und Wiedererkennung im Großen gleichzeitig funktionieren. Das Ergebnis: eine organische, zugleich anspruchsvolle visuelle Sprache.",
+                "en": "Testing and refining the logo across cups, packaging and storefronts so linework holds up small and recognition holds up large, at the same time. The result: an organic yet sophisticated visual language."
               },
               "chips": [
-                "Hook",
-                "Retention Curve",
-                "YouTube Studio"
-              ]
-            },
-            {
-              "id": "Track 04 · Algorithmus & Veröffentlichung",
-              "title": {
-                "de": "Wie der Empfehlungsalgorithmus funktioniert und wie ich danach plane",
-                "en": "How the recommendation algorithm works, and how I plan around it"
-              },
-              "text": {
-                "de": "YouTubes Algorithmus priorisiert Click-Through-Rate (wie viele Zuschauer auf das Thumbnail klicken, wenn sie es sehen) und durchschnittliche Wiedergabedauer, beide Werte zusammen entscheiden, wie oft ein Video weiter vorgeschlagen wird. Veröffentlichungszeiten richten sich nach den Aktivitätsspitzen der Zielgruppe in der Golfregion und der Levante (typischerweise Abendstunden nach lokaler Zeit), nicht nach einer pauschalen Faustregel. Titel und Beschreibung folgen einem festen Muster: Schlüsselwort vorne, klare Erwartung, keine Clickbait-Übertreibung, weil ein Erwartungsbruch die Watch-Time im Nachhinein senkt und damit die Reichweite des nächsten Videos schwächt.",
-                "en": "YouTube's algorithm prioritizes click-through rate (how many viewers click the thumbnail when they see it) and average view duration, together those two numbers determine how often a video keeps getting surfaced. Publish times are set around the audience's actual activity peaks in the Gulf region and the Levant (typically evening hours local time), not a generic rule of thumb. Titles and descriptions follow a fixed pattern: keyword up front, a clear and accurate expectation, no clickbait exaggeration, because a broken expectation lowers watch-time after the fact and weakens how far the next video reaches."
-              },
-              "chips": [
-                "CTR",
-                "Watch Time",
-                "Publish Timing"
-              ]
-            },
-            {
-              "id": "Track 05 · Wettbewerbsanalyse",
-              "title": {
-                "de": "Benchmarking gegenüber ähnlichen Kanälen",
-                "en": "Benchmarking against similar channels"
-              },
-              "text": {
-                "de": "Die eigene Performance wird regelmäßig gegen vergleichbare arabischsprachige Fußballkanäle benchmarkt, unter anderem über die Insights in Facebook Business Suite, die Reichweite und Interaktion im Vergleich zu ähnlichen Seiten zeigen. Stärken liegen meist in der inhaltlichen Tiefe und der visuellen Qualität, während andere Kanäle oft auf reine Veröffentlichungsfrequenz setzen, daraus ergibt sich die bewusste Entscheidung, auf Qualität statt Quantität zu setzen statt täglich zu posten.",
-                "en": "Performance gets benchmarked regularly against comparable Arabic-language football channels, including through the insights in Facebook Business Suite, which show reach and engagement relative to similar pages. Strengths usually show up in content depth and visual quality, while other channels often lean on raw publishing frequency, which is what drives the deliberate choice to prioritize quality over quantity instead of posting daily."
-              },
-              "chips": [
-                "Benchmarking",
-                "Facebook Business Suite"
+                "Photoshop"
               ]
             }
           ]
         },
         {
-          "id": "football-social",
+          "id": "print-editorial",
           "title": {
-            "de": "AI-Klon-Reels (Englisch, Hochformat)",
-            "en": "AI Clone Reels (English, Vertical)"
+            "de": "Drei Editorial-Studien",
+            "en": "Three editorial studies"
           },
           "summary": {
-            "de": "Kurzform-Taktikclips auf Englisch, vorgetragen von einem AI-Klon meiner selbst, Bild via HeyGen, Stimme via ElevenLabs, geschnitten in Premiere Pro und After Effects. Wie das YouTube-Format ein Hobbyprojekt aus Leidenschaft für Content-Produktion, kein kommerzieller Auftrag.",
-            "en": "Short-form tactical clips in English, presented by an AI clone of myself, face via HeyGen, voice via ElevenLabs, edited in Premiere Pro and After Effects. Like the YouTube format, this is a hobby project driven by a passion for content production, not a commercial assignment."
+            "de": "Drei freie Layoutstudien aus meiner Weiterbildung.",
+            "en": "Three independent print studies from my professional training."
           },
-          "cover": "assets/uploads/gallery/football-colorgrade/cover-ai-clone-reels.jpg",
+          "cover": "assets/uploads/print-exercises-cover.png",
           "chips": [
-            "HeyGen",
-            "ElevenLabs",
-            "Premiere Pro",
-            "After Effects"
+            "InDesign",
+            "Illustrator",
+            "Photoshop",
+            "Typography",
+            "Editorial Layout"
           ],
           "body": {
-            "de": "Beispiel: ein 9:16-Clip über Enzo Marescas Taktik, präsentiert vom AI-Klon für ein englischsprachiges Kurzform-Publikum auf TikTok, Reels und Shorts.",
-            "en": "Example: a 9:16 clip on Enzo Maresca's tactics, presented by the AI clone for an English-speaking short-form audience on TikTok, Reels and Shorts."
-          },
-          "video": "https://www.youtube.com/embed/zmD-jQdIhkk",
-          "link": {
-            "url": "https://www.tiktok.com/@saleemrisheh",
-            "label_de": "TikTok @saleemrisheh ↗",
-            "label_en": "TikTok @saleemrisheh ↗"
+            "de": "Text und Bild konkurrieren auf der Seite. Ich habe Schriftgrößen, Spalten und Bildflächen variiert, um den Blick von der Überschrift in den Text zu führen.",
+            "en": "Text and photographs compete for space. I varied type sizes, columns and image placement to guide the eye from headline to body copy."
           },
           "tracks": [
             {
-              "id": "Track 01 · Der AI-Klon",
+              "id": "Studie 01 · Nike Magazin",
               "title": {
-                "de": "Kein Auftritt vor der Kamera, ein Klon meiner selbst",
-                "en": "Not a camera appearance, a clone of myself"
+                "de": "Magazin-Cover-Nachbau",
+                "en": "Magazine cover recreation"
               },
               "text": {
-                "de": "Wichtig vorab: Die Person, die in diesen Clips spricht, bin technisch nicht ich live vor der Kamera, sondern ein AI-generierter Klon meines Gesichts und meiner Stimme. Das Gesicht entsteht über HeyGen aus einem kurzen Referenzvideo von mir, die Plattform erzeugt daraus eine fotorealistische, lippensynchrone Video-Persona für beliebigen neuen Text. Die Stimme wird separat über ElevenLabs geklont, ein eigenes Stimmenmodell aus aufgenommenen Sprachproben, das jeden neuen Skripttext in meiner Stimme synthetisiert. Beide Klone werden anschließend in der Post zusammengeführt.",
-                "en": "Important context up front: the person speaking in these clips isn't, technically, me live on camera, it's an AI-generated clone of my face and voice. The face is built through HeyGen from a short reference video of me, the platform generates a photorealistic, lip-synced video persona from that for any new script text. The voice is cloned separately through ElevenLabs, a dedicated voice model trained on recorded speech samples that synthesizes any new script in my voice. Both clones get combined together afterward in post."
+                "de": "Nachbau einer Magazinseite für ein fiktives Nike-Sports-Cover im DIN-A4-Format. Fokus auf präziser Typografie-Nachbildung, korrektem CMYK-Farbmanagement für den Druck und exaktem Treffen einer bestehenden Bildsprache anhand einer niedrig aufgelösten Quelle.",
+                "en": "Recreating a magazine page for a fictional Nike Sports cover in DIN A4 format. Focus on precise typography matching, correct CMYK color management for print, and accurately hitting an existing visual language based on a low-resolution source."
               },
               "chips": [
-                "HeyGen",
-                "Face Clone"
+                "InDesign",
+                "Photoshop"
               ]
             },
             {
-              "id": "Track 02 · Warum ein Klon",
+              "id": "Studie 02 · InDesign-Lehrmagazin",
               "title": {
-                "de": "Der technische Grund: Tempo und Skalierung",
-                "en": "The technical reason: speed and scale"
+                "de": "Editorial-Rastersystem",
+                "en": "Editorial grid system"
               },
               "text": {
-                "de": "Kurzform-Plattformen verlangen hohe Veröffentlichungsfrequenz, um in der Empfehlungslogik relevant zu bleiben. Ein Klon-Workflow entkoppelt die Produktionszeit von Drehterminen, Skripte lassen sich schreiben und vertonen, ohne dass jedes Mal ein neuer Dreh mit Kamera, Licht und Ton nötig ist. Das ist eine bewusste technische Entscheidung für Konsistenz und Tempo, kein Ersatz für die echte Präsenz in den Querformat-Dokumentationen, wo ich tatsächlich selbst vor der Kamera stehe.",
-                "en": "Short-form platforms demand high publishing frequency to stay relevant in the recommendation logic. A clone workflow decouples production time from filming sessions, scripts can be written and voiced without a fresh shoot involving camera, lighting and sound every time. That's a deliberate technical choice for consistency and speed, not a replacement for the real, in-person presence in the widescreen documentaries, where I genuinely stand in front of the camera myself."
+                "de": "Editorial-Layout für ein fiktives Fachmagazin, das Einsteiger in InDesign unterrichtet. Aufbau eines konsistenten Rastersystems über ein-, zwei- und dreispaltige Layouts, klare typografische Hierarchie, bewusster Einsatz von Weißraum.",
+                "en": "An editorial layout for a fictional trade magazine teaching InDesign beginners. Building a consistent grid system across one, two and three column layouts, a clear typographic hierarchy, and deliberate use of whitespace."
               },
               "chips": [
-                "Production Speed",
-                "Consistency"
+                "InDesign",
+                "Typography"
               ]
             },
             {
-              "id": "Track 03 · Stimme: ElevenLabs",
+              "id": "Studie 03 · Zahlen GmbH",
               "title": {
-                "de": "Wie die Stimmklonung funktioniert",
-                "en": "How the voice clone actually works"
+                "de": "Daten-Infoblatt",
+                "en": "Data infosheet"
               },
               "text": {
-                "de": "ElevenLabs trainiert aus einigen Minuten saubereren Sprachaufnahmen ein Modell, das Tonfall, Sprechrhythmus und Akzentfärbung erfasst. Jeder neue Skripttext wird dann text-to-speech über dieses Modell erzeugt, statt jede Zeile selbst einzusprechen. Entscheidend ist die Nachbearbeitung: Tempo, Betonung und Pausen werden manuell pro Satz angepasst, eine unbearbeitete Sprachsynthese klingt monoton, das Nachjustieren ist der Schritt, der den Unterschied zwischen „hörbar synthetisch“ und „klingt wie ein echtes Voiceover“ ausmacht.",
-                "en": "ElevenLabs trains a model from a few minutes of clean voice recordings, capturing tone, speech rhythm and accent character. Every new script line then gets generated as text-to-speech through that model, instead of recording each line live. The decisive part is the post-processing: pacing, emphasis and pauses get manually adjusted per sentence, an unedited synthesis output sounds flat, that manual tuning is what separates “audibly synthetic” from “sounds like a real voiceover.”"
+                "de": "Mehrseitiges Infoblatt für die fiktive \"Zahlen GmbH\": eine Marktanalyse-Broschüre mit Kreis-, Balken- und Liniendiagrammen, eigenem Inhaltsverzeichnis und durchgehendem Layout-System. Schwerpunkt: abstrakte Zahlen in klar lesbare, visuell konsistente Grafiken übersetzen.",
+                "en": "A multi-page infosheet for the fictional \"Zahlen GmbH\": a market analysis brochure with pie, bar and line charts, its own table of contents, and a consistent layout system throughout. Focus: translating abstract numbers into clearly legible, visually consistent graphics."
               },
               "chips": [
-                "ElevenLabs",
-                "Voice Clone",
-                "TTS"
+                "InDesign",
+                "Illustrator"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zahlen-gmbh",
+          "title": {
+            "de": "Umfragedaten im Vergleich",
+            "en": "Comparing survey results"
+          },
+          "summary": {
+            "de": "Für die fiktive Zahlen GmbH gestaltete ich ein mehrseitiges Infoblatt als Übungsprojekt.",
+            "en": "I designed a multi-page information sheet for a fictional research firm, Zahlen GmbH, as a training exercise."
+          },
+          "cover": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-mockup.cover.jpg",
+          "chips": [
+            "InDesign",
+            "Illustrator",
+            "Editorial Layout",
+            "Data Visualization"
+          ],
+          "body": {
+            "de": "Damit sich Werte über mehrere Seiten vergleichen lassen, habe ich Diagramme mit gleichbleibenden Überschriften und Zahlenformaten kombiniert.",
+            "en": "To make figures comparable across pages, I paired diagrams with a consistent hierarchy of headings, labels and values."
+          },
+          "gallery": [
+            {
+              "src": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-mockup.png",
+              "ar": "16:9",
+              "size": "full"
+            }
+          ],
+          "link": {
+            "url": "assets/uploads/gallery/zahlen-gmbh/zahlen-gmbh-infoblatt.pdf",
+            "label_de": "PDF ansehen",
+            "label_en": "PDF ansehen"
+          },
+          "tracks": [
+            {
+              "id": "Track 01 · Brief",
+              "title": {
+                "de": "Auftrag und Zielsetzung",
+                "en": "Brief and objective"
+              },
+              "text": {
+                "de": "Mehrseitiges Infoblatt für die fiktive \"Zahlen GmbH\", gedacht als Marktanalyse-Broschüre mit eigenem Inhaltsverzeichnis und durchgehendem Layout-System.",
+                "en": "A multi-page infosheet for the fictional \"Zahlen GmbH,\" conceived as a market analysis brochure with its own table of contents and a consistent layout system throughout."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 02 · Struktur",
+              "title": {
+                "de": "Navigation und Inhaltsverzeichnis",
+                "en": "Navigation and table of contents"
+              },
+              "text": {
+                "de": "Ein detailliertes Inhaltsverzeichnis zu Beginn sorgt für intuitive Navigation durch das mehrseitige Dokument, begleitet von kuratierter Bildauswahl, die den analytischen Charakter visuell unterstützt.",
+                "en": "A detailed table of contents at the start ensures intuitive navigation through the multi-page document, paired with curated imagery that visually supports the analytical character."
+              },
+              "chips": [
+                "InDesign"
               ]
             },
             {
-              "id": "Track 04 · Schnitt: Premiere & After Effects",
+              "id": "Track 03 · Datenvisualisierung",
               "title": {
-                "de": "Vom HeyGen-Render zum fertigen vertikalen Clip",
-                "en": "From HeyGen render to finished vertical clip"
+                "de": "Von Zahlen zu Diagrammen",
+                "en": "From numbers to charts"
               },
               "text": {
-                "de": "Der HeyGen-Export kommt als flacher Talking-Head-Clip, in Premiere Pro wird er in das 9:16-Format eingepasst, mit Taktiktafeln, Statistik-Einblendungen und B-Roll aus dem Spielmaterial kombiniert. After Effects übernimmt die Bewegtgrafiken: animierte Pfeile für Laufwege, eingeblendete Spielerstatistiken, Lower Thirds. Untertitel werden grundsätzlich fest eingebrannt, weil ein Großteil der Kurzform-Zuschauer mit ausgeschaltetem Ton scrollt, ohne eingebrannte Untertitel würde die Kernaussage in genau diesem Konsumverhalten verloren gehen.",
-                "en": "The HeyGen export comes out as a flat talking-head clip, in Premiere Pro it gets fit into the 9:16 frame, combined with tactic boards, stat overlays and B-roll from match footage. After Effects handles the motion graphics: animated arrows for player runs, on-screen stat callouts, lower thirds. Subtitles are always burned in, because a large share of short-form viewers scroll with sound off, without burned-in captions the core point would get lost entirely in that exact viewing behavior."
+                "de": "Umfangreiche Datensätze zur Demografie, zum Konsumverhalten und zur Kundenzufriedenheit transformiert in klar lesbare Kreis-, Balken- und Liniendiagramme.",
+                "en": "Extensive datasets on demographics, consumer behavior and customer satisfaction transformed into clearly legible pie, bar and line charts."
               },
               "chips": [
-                "Premiere Pro",
-                "After Effects",
-                "Burned-in Captions"
+                "Illustrator"
               ]
             },
             {
-              "id": "Track 05 · Plattform-Specs",
+              "id": "Track 04 · Ergebnis",
               "title": {
-                "de": "Auflösung, Framerate und Audio je Plattform",
-                "en": "Resolution, frame rate and audio per platform"
+                "de": "Das fertige Infoblatt",
+                "en": "The finished information sheet"
               },
               "text": {
-                "de": "Export erfolgt durchgehend in 1080×1920 (9:16), H.264, 30 fps, dem von TikTok, Instagram Reels und YouTube Shorts gemeinsam unterstützten Standard, damit eine einzige Exportdatei auf allen drei Plattformen ohne Qualitätsverlust funktioniert. Audio wird auf -16 bis -14 LUFS normalisiert, abgestimmt auf mobile Lautsprecher-Wiedergabe, der häufigsten Wiedergabeumgebung für dieses Format. Die ersten 1-2 Sekunden enthalten immer eine visuelle oder textliche Kernaussage, da auf diesen Plattformen die Wischgeschwindigkeit, mit der ein Zuschauer weiterscrollt, der entscheidende Frühindikator für den Algorithmus ist.",
-                "en": "Export runs consistently at 1080×1920 (9:16), H.264, 30fps, the standard shared by TikTok, Instagram Reels and YouTube Shorts, so a single export file works across all three without quality loss. Audio is normalized to -16 to -14 LUFS, tuned for mobile speaker playback, the most common listening environment for this format. The first 1-2 seconds always carry a visual or text-based core message, because on these platforms the scroll-away speed is the earliest signal the algorithm reads."
+                "de": "Vom Inhaltsverzeichnis bis zu den Diagrammen habe ich das Raster beibehalten. So bleibt die Orientierung beim Themenwechsel erhalten. Im PDF ist die vollständige Seitenfolge zu sehen.",
+                "en": "I carried the grid from the contents page through the charts. Readers can move between topics without having to relearn the layout on each page. The full PDF shows the sequence."
+              },
+              "chips": []
+            }
+          ]
+        },
+        {
+          "id": "physio-praxis",
+          "title": {
+            "de": "Brand Identity für eine Physiotherapie-Privatpraxis",
+            "en": "Brand Identity for a Private Physiotherapy Practice"
+          },
+          "summary": {
+            "de": "Eine ganzheitliche Markenidentität für eine moderne Privatpraxis für Physiotherapie und Personal Training. Im Zentrum steht ein abstraktes, fließend konstruiertes Logo, das die kollaborative Beziehung zwischen Therapeut und Patient symbolisiert.",
+            "en": "A holistic brand identity for a modern private physiotherapy and personal training practice. At its center is an abstract, fluidly constructed logo that symbolizes the collaborative relationship between therapist and patient."
+          },
+          "cover": "assets/uploads/physio-brand-cover.png",
+          "chips": [
+            "Illustrator",
+            "Photoshop",
+            "Brand Identity",
+            "Logo Design"
+          ],
+          "body": {
+            "de": "Für diese moderne Privatpraxis für Physiotherapie und Personal Training war die Aufgabe eine ganzheitliche Markenidentität, die sich bewusst von sterilen, klinischen Designs abhebt.",
+            "en": "For this modern private physiotherapy and personal training practice, the brief was a holistic brand identity that deliberately stands apart from sterile, clinical design."
+          },
+          "gallery": [
+            {
+              "src": "assets/uploads/11.jpg",
+              "ar": "auto",
+              "size": "2"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "Track 01 · Brief",
+              "title": {
+                "de": "Auftrag und Zielsetzung",
+                "en": "Brief and objective"
+              },
+              "text": {
+                "de": "Ganzheitliche Markenidentität für eine private Physiotherapie- und Personal-Training-Praxis, mit dem Ziel, Wärme und Nähe statt klinischer Kälte zu vermitteln. Eine Physiotherapie-Praxis lebt von Vertrauen, nicht von kühler Distanz.",
+                "en": "A holistic brand identity for a private physiotherapy and personal training practice, aiming for warmth and closeness instead of clinical coldness. A physiotherapy practice runs on trust, not cool distance."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 02 · Konzept",
+              "title": {
+                "de": "Logo-Entwicklung",
+                "en": "Logo development"
+              },
+              "text": {
+                "de": "Zwei untrennbar fließend verbundene, abstrakte Figuren symbolisieren die kollaborative Beziehung zwischen Therapeut und Patient während des Heilungsprozesses.",
+                "en": "Two inseparably, fluidly connected, abstract figures symbolize the collaborative relationship between therapist and patient during the healing process."
               },
               "chips": [
-                "1080×1920",
-                "30fps",
-                "Mobile Audio"
+                "Illustrator"
               ]
             },
             {
-              "id": "Track 06 · Wettbewerbsanalyse",
+              "id": "Track 03 · Farbe & Typografie",
               "title": {
-                "de": "Was ähnliche Konten richtig und falsch machen",
-                "en": "What similar accounts get right and wrong"
+                "de": "Palette und Schriftsystem",
+                "en": "Palette and type system"
               },
               "text": {
-                "de": "Vergleichbare englischsprachige Taktik-Kurzclips analysiere ich regelmäßig über die TikTok- und Reels-eigenen Analytics: Profile mit hoher Bindung kombinieren meist eine klare visuelle Marke (Wiedererkennbares Intro, feste Farbgebung) mit kurzen, einzelfokussierten Aussagen statt mehrerer Punkte pro Clip. Häufige Schwäche bei ähnlichen Kanälen ist ein zu langer Einstieg vor dem eigentlichen Taktikpunkt, genau das fließt als bewusste Gegenmaßnahme in Track 05 oben ein.",
-                "en": "I analyze comparable English-language tactical short clips regularly through TikTok's and Reels' own analytics: high-retention accounts usually combine a clear visual brand (a recognizable intro, consistent color treatment) with short, single-focus statements instead of cramming several points into one clip. A common weakness among similar accounts is a slow wind-up before the actual tactical point lands, which is exactly the deliberate countermeasure built into Track 05 above."
+                "de": "Tiefes Burgunderrot für Vitalität, professionelles Marineblau für Stabilität, klare serifenlose Typografie für medizinische Glaubwürdigkeit und Lesbarkeit über alle Medien.",
+                "en": "Deep burgundy for vitality, professional navy for stability, clear sans-serif type for medical credibility and legibility across every medium."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 04 · Anwendung",
+              "title": {
+                "de": "Vom Praxisschild zur Visitenkarte",
+                "en": "From practice sign to business card"
+              },
+              "text": {
+                "de": "Konsistente Anwendung über Praxisschild, Visitenkarte und digitale Touchpoints. Das Ergebnis: ein modernes, vertrauensvolles Corporate Design mit warmer, einladender Ausstrahlung, ohne an fachlicher Seriosität zu verlieren.",
+                "en": "Consistent application across the practice sign, business card and digital touchpoints. The result: a modern, trustworthy corporate design with a warm, welcoming character that never loses professional seriousness."
               },
               "chips": [
-                "TikTok Analytics",
-                "Reels Analytics",
-                "Benchmarking"
+                "Photoshop"
               ]
+            }
+          ]
+        },
+        {
+          "id": "alpha-zone",
+          "title": {
+            "de": "Logo-Design für Alpha Zone General Trading and Contracting Co",
+            "en": "Logo Design for Alpha Zone General Trading and Contracting Co"
+          },
+          "summary": {
+            "de": "Ein Wortmarken-Logo für ein Handels- und Bauunternehmen, das zwei Geschäftsfelder gleichzeitig abbilden musste: gewerblichen Hochbau und privaten Wohnungsbau.",
+            "en": "A wordmark logo for a trading and construction company that needed to represent two business lines at once: commercial high-rise construction and private home building."
+          },
+          "cover": "assets/uploads/alpha-zone-mockup.jpg",
+          "chips": [
+            "Illustrator",
+            "Photoshop",
+            "Logo Design"
+          ],
+          "body": {
+            "de": "Alpha Zone General Trading and Contracting Co braucht ein einziges, kohärentes Markenzeichen für zwei sehr unterschiedliche Geschäftsfelder.",
+            "en": "Alpha Zone General Trading and Contracting Co needed a single, coherent mark for two quite different business lines."
+          },
+          "gallery": [
+            {
+              "src": "assets/uploads/3.jpg",
+              "ar": "auto",
+              "size": "2"
+            }
+          ],
+          "tracks": [
+            {
+              "id": "Track 01 · Brief",
+              "title": {
+                "de": "Auftrag und Herausforderung",
+                "en": "Brief and challenge"
+              },
+              "text": {
+                "de": "Ein einziges Markenzeichen für zwei Geschäftsfelder: gewerblicher Hochbau und privater Wohnungsbau, ohne dass eines der beiden visuell untergeht.",
+                "en": "One single mark for two business lines: commercial high-rise construction and private home building, without either field disappearing visually."
+              },
+              "chips": []
+            },
+            {
+              "id": "Track 02 · Konzept",
+              "title": {
+                "de": "Verschachtelte Silhouette",
+                "en": "Nested silhouette"
+              },
+              "text": {
+                "de": "Ein Gewerbegebäude und ein Wohnhaus mit Satteldach werden ineinander verschachtelt zu einer einzigen, eindeutigen Bildmarke. Die metallisch-dunkle, reliefartige Oberfläche signalisiert die Solidität, die ein Bauunternehmen im B2B-Kontext braucht.",
+                "en": "A commercial building and a gable-roofed house are nested together into a single, unmistakable mark. The dark, metallic relief-style surface signals the solidity a construction company needs in a B2B context."
+              },
+              "chips": [
+                "Illustrator"
+              ]
+            },
+            {
+              "id": "Track 03 · Material & Typografie",
+              "title": {
+                "de": "Oberfläche und Schrift",
+                "en": "Finish and type"
+              },
+              "text": {
+                "de": "Metallisch-dunkle, reliefartige 3D-Oberfläche für Solidität, kombiniert mit kräftiger serifenloser Blockschrift für Lesbarkeit auf Baustellenschildern und Fahrzeugen.",
+                "en": "A dark, metallic relief-style 3D surface for solidity, paired with bold sans-serif block type for legibility on job-site signs and vehicle livery."
+              },
+              "chips": [
+                "Photoshop"
+              ]
+            },
+            {
+              "id": "Track 04 · Skalierung",
+              "title": {
+                "de": "Vom Favicon zur Fassade",
+                "en": "From favicon to facade"
+              },
+              "text": {
+                "de": "Test des Logos über den gesamten Größenbereich, vom winzigen Favicon bis zur großformatigen Anwendung auf einer Gebäudefassade. Das Ergebnis ist eine klare, unternehmerisch ernste Bildmarke, die ein diversifiziertes Bauunternehmen in einem Zeichen zusammenfasst.",
+                "en": "Testing the logo across the full size range, from a tiny favicon up to large-format application on a building facade. The result is a clear, business-serious mark that summarizes a diversified construction company in a single sign."
+              },
+              "chips": []
             }
           ]
         }

@@ -1,13 +1,18 @@
 {
-  "order": 10,
-  "title_de": "Visuelle Identität für eine Spezialitätenrösterei",
-  "title_en": "Visual Identity for a Specialty Coffee Roastery",
-  "summary_de": "Eine maßgeschneiderte visuelle Identität für Passion Cafe, eine Destination für Kaffeekenner und Liebhaber der Röstkunst. Zentrales Element: ein meisterhaft konstruiertes Monogramm, das den Buchstaben P mit der Silhouette einer dampfenden Kaffeetasse verbindet.",
-  "summary_en": "A tailored visual identity for Passion Cafe, a destination for coffee connoisseurs and lovers of the roasting craft. Central element: a masterfully constructed monogram that fuses the letter P with the silhouette of a steaming coffee cup.",
+  "order": 6,
+  "title_de": "Passion Cafe",
+  "title_en": "Passion Cafe",
+  "summary_de": "Ein eigenständiger Markenauftritt für eine Spezialitätenrösterei.",
+  "summary_en": "A visual identity for a specialty coffee roastery.",
   "cover": "assets/uploads/passioncafe-brand-cover.png",
-  "chips": ["Illustrator", "Photoshop", "Brand Identity", "Packaging"],
-  "body_de": "Passion Cafe ist eine exklusive Destination für Kaffeekenner. Die Aufgabe war eine vollständige visuelle Identität, die handwerkliche Wärme transportiert, ohne in Kaffeehaus-Klischees zu verfallen.",
-  "body_en": "Passion Cafe is an exclusive destination for coffee connoisseurs. The brief called for a complete visual identity that carries craft warmth without falling into coffee-house cliches.",
+  "chips": [
+    "Illustrator",
+    "Photoshop",
+    "Brand Identity",
+    "Packaging"
+  ],
+  "body_de": "Auf einem schmalen Becher bleibt wenig Platz. Ich habe Bildzeichen, Schrift und Farbpalette aufeinander abgestimmt und das Zusammenspiel auf zwei Bechern gezeigt.",
+  "body_en": "A narrow cup leaves little room for a brand. I designed the mark, typography and palette together and showed how they work across two cup designs.",
   "gallery": [],
   "link_url": "",
   "link_label": "",
@@ -26,7 +31,9 @@
       "title_en": "Monogram development",
       "text_de": "Das P verschmilzt auf raffinierte Weise mit der Silhouette einer dampfenden Tasse und organischen Bohnenformen zu einem einzigen, eindeutigen Bildzeichen.",
       "text_en": "The P fuses, in a refined way, with the silhouette of a steaming cup and organic bean shapes into a single, unmistakable mark.",
-      "chips": ["Illustrator"]
+      "chips": [
+        "Illustrator"
+      ]
     },
     {
       "id": "Track 03 · Farbe & Typografie",
@@ -42,7 +49,9 @@
       "title_en": "Scaling across products",
       "text_de": "Test und Feinschliff des Logos auf Tassen, Verpackungen und Ladenfronten, damit Linienführung im Kleinen und Wiedererkennung im Großen gleichzeitig funktionieren. Das Ergebnis: eine organische, zugleich anspruchsvolle visuelle Sprache.",
       "text_en": "Testing and refining the logo across cups, packaging and storefronts so linework holds up small and recognition holds up large, at the same time. The result: an organic yet sophisticated visual language.",
-      "chips": ["Photoshop"]
+      "chips": [
+        "Photoshop"
+      ]
     }
   ]
 }

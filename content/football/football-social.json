@@ -1,9 +1,9 @@
 {
-  "order": 20,
-  "title_de": "AI-Klon-Reels (Englisch, Hochformat)",
-  "title_en": "AI Clone Reels (English, Vertical)",
-  "summary_de": "Kurzform-Taktikclips auf Englisch, vorgetragen von einem AI-Klon meiner selbst, Bild via HeyGen, Stimme via ElevenLabs, geschnitten in Premiere Pro und After Effects. Wie das YouTube-Format ein Hobbyprojekt aus Leidenschaft für Content-Produktion, kein kommerzieller Auftrag.",
-  "summary_en": "Short-form tactical clips in English, presented by an AI clone of myself, face via HeyGen, voice via ElevenLabs, edited in Premiere Pro and After Effects. Like the YouTube format, this is a hobby project driven by a passion for content production, not a commercial assignment.",
+  "order": 2,
+  "title_de": "Taktik im Hochformat auf Englisch",
+  "title_en": "Tactics in English, in portrait",
+  "summary_de": "Für meine englischen Kurzvideos verdichte ich eine taktische Frage auf einen Clip im Format 9:16.",
+  "summary_en": "For my English shorts I narrow each edit to a single tactical question in a 9:16 frame.",
   "cover": "assets/uploads/gallery/football-colorgrade/cover-ai-clone-reels.jpg",
   "chips": [
     "HeyGen",
@@ -11,8 +11,8 @@
     "Premiere Pro",
     "After Effects"
   ],
-  "body_de": "Beispiel: ein 9:16-Clip über Enzo Marescas Taktik, präsentiert vom AI-Klon für ein englischsprachiges Kurzform-Publikum auf TikTok, Reels und Shorts.",
-  "body_en": "Example: a 9:16 clip on Enzo Maresca's tactics, presented by the AI clone for an English-speaking short-form audience on TikTok, Reels and Shorts.",
+  "body_de": "Im Clip geht es um Enzo Marescas Spielidee. Die KI-Version meiner Stimme führt durch die Szene. Ich setze den Schnitt auf den beschriebenen Spielzug und lasse im Ton Platz für die Erklärung. Auch der Moderator ist ein KI-Abbild von mir.",
+  "body_en": "This clip looks at Enzo Maresca’s tactics. A clone of my voice introduces the point. I cut to the play as the narration reaches it and leave room in the mix for the explanation. The presenter is also an AI version of me.",
   "video": "https://www.youtube.com/embed/zmD-jQdIhkk",
   "aspect_ratio": "9:16",
   "media_width": "small",
